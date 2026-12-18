@@ -1,0 +1,588 @@
+/usr/libexec
+filepath	mode	fileowner	filegroup	cksum	installdate	type	version	manpage	source
+/usr/libexec/ASPCarryLog	-rwxr-xr-x 	502	20	3503071537	2026-12-10 22:42:20	public.unix-executable	NULL	ASPCarryLog(8)	NULL
+/usr/libexec/AdvancedCommandsMigrator	-rwxr-xr-x 	502	20	924452376	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/AirPlayXPCHelper	-rwxr-xr-x 	502	20	2799770498	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/AppleQEMUGuestAgent	-rwxr-xr-x 	502	20	4190522510	2026-12-10 22:42:20	public.unix-executable	NULL	AppleQEMUGuestAgent(8)	NULL
+/usr/libexec/AppleVirtualPlatformHIDBridge	-rwxr-xr-x 	502	20	1893234354	2026-12-10 22:42:20	public.unix-executable	NULL	AppleVirtualPlatformHIDBridge(8)	NULL
+/usr/libexec/ApplicationFirewall/Firewall	-rwxr-xr-x 	502	20	3690734357	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/ApplicationFirewall/socketfilterfw	-rwxr-xr-x 	502	20	2953411499	2026-12-10 22:42:20	public.unix-executable	NULL	socketfilterfw(8)	NULL
+/usr/libexec/ApplicationFirewall/socketfilterhelper	-rwxr-xr-x 	502	20	2373420123	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/AssetCache/AssetCache	-rwxr-xr-x 	502	20	1712288260	2026-12-10 22:42:20	public.unix-executable	NULL	AssetCache(8)	NULL
+/usr/libexec/AssetCacheAgent/AssetCacheAgent	-rwxr-xr-x 	502	20	794238004	2026-12-10 22:42:20	public.unix-executable	NULL	AssetCacheAgent(8)	NULL
+/usr/libexec/CSCSupportd	-rwxr-xr-x 	502	20	1669299253	2026-12-10 22:42:20	public.unix-executable	NULL	CSCSupportd(8)	NULL
+/usr/libexec/ContainerMigrationService	-rwxr-xr-x 	502	20	520003771	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/ContinuityCaptureAgent	-rwxr-xr-x 	502	20	665264675	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/DataDetectorsLocalSources	-rwxr-xr-x 	502	20	848742713	2026-12-10 22:42:20	public.unix-executable	854	DataDetectorsLocalSources(8)	NULL
+/usr/libexec/DataDetectorsSourceAccess	-rwxr-xr-x 	502	20	4178842795	2026-12-10 22:42:20	public.unix-executable	854	DataDetectorsSourceAccess(8)	NULL
+/usr/libexec/DumpPanic	-rwxr-xr-x 	502	20	1851341161	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/DumpPanicRecoveryOS	-rwxr-xr-x 	502	20	1551131709	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/FDERecoveryAgent	-rwxr-xr-x 	502	20	144116572	2026-12-10 22:42:20	public.unix-executable	NULL	FDERecoveryAgent(8)	NULL
+/usr/libexec/GamePolicyAgent	-rwxr-xr-x 	502	20	3318256037	2026-12-10 22:42:20	public.unix-executable	4.2.1	GamePolicyAgent(8)	NULL
+/usr/libexec/IOAccelMemoryInfoCollector	-rwxr-xr-x 	502	20	169685494	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/IOMFB_bics_daemon	-rwxr-xr-x 	502	20	4039562558	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/InternetSharing	-r-xr-xr-x 	502	20	1901408424	2026-12-10 22:42:20	public.unix-executable	408.60.6	InternetSharing(8)	NULL
+/usr/libexec/KeychainStasher	-rwxr-xr-x 	502	20	1626216940	2026-12-10 22:42:20	public.unix-executable	62460.61.3		NULL
+/usr/libexec/MSUEarlyBootTask	-rwxr-xr-x 	502	20	3929260667	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/MTLAssetUpgraderD	-rwxr-xr-x 	502	20	2273891448	2026-12-10 22:42:20	public.unix-executable	NULL	MTLAssetUpgraderD(8)	NULL
+/usr/libexec/MiniTerm.app/Contents/MacOS/MiniTerm	-rwxr-xr-x 	502	20	565230568	2026-12-10 22:42:20	com.apple.application-bundle	1.9		NULL
+/usr/libexec/MobileAssetEarlyBootTask	-rwxr-xr-x 	502	20	2310261831	2026-12-10 22:42:20	public.unix-executable	2215.60.11		NULL
+/usr/libexec/MobileGestaltHelper	-rwxr-xr-x 	502	20	1180159464	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/MobileStorageMounter	-rwxr-xr-x 	502	20	1297862081	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/NANDTaskScheduler	-rwxr-xr-x 	502	20	2927783433	2026-12-10 22:42:20	public.unix-executable	NULL	NANDTaskScheduler(8)	NULL
+/usr/libexec/NRDUpdated	-rwxr-xr-x 	502	20	1009584319	2026-12-10 22:42:20	public.unix-executable	NULL	NRDUpdated(8)	NULL
+/usr/libexec/NVMeAgent	-rwxr-xr-x 	502	20	3286460086	2026-12-10 22:42:20	public.unix-executable	NULL	NVMeAgent(8)	NULL
+/usr/libexec/PerfPowerServices	-rwxr-xr-x 	502	20	2452468877	2026-12-10 22:42:20	public.unix-executable	3486.61.3	PerfPowerServices(8)	NULL
+/usr/libexec/PerfPowerServicesExtended	-rwxr-xr-x 	502	20	94197030	2026-12-10 22:42:20	public.unix-executable	3486.61.3	PerfPowerServicesExtended(8)	NULL
+/usr/libexec/PlistBuddy	-rwxr-xr-x 	502	20	2655609647	2026-12-10 22:42:20	public.unix-executable	NULL	PlistBuddy(8)	NULL
+/usr/libexec/PowerUIAgent	-rwxr-xr-x 	502	20	4209166788	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/ReportMemoryException	-rwxr-xr-x 	502	20	3443067471	2026-12-10 22:42:20	public.unix-executable	NULL	ReportMemoryException(8)	NULL
+/usr/libexec/SidecarDisplayAgent	-rwxr-xr-x 	502	20	187078767	2026-12-10 22:42:20	public.unix-executable	414.2.5.1	SidecarDisplayAgent(8)	NULL
+/usr/libexec/SidecarRelay	-rwxr-xr-x 	502	20	2664400814	2026-12-10 22:42:20	public.unix-executable	414.2.5.1	SidecarRelay(8)	NULL
+/usr/libexec/SmartCardServices/drivers/ifd-ccid.bundle/Contents/MacOS/libccid.dylib	-rwxr-xr-x 	502	20	475963752	2026-12-10 22:42:20	com.apple.mach-o-dylib	0.0.0		NULL
+/usr/libexec/StorageDEHelper	-rwxr-xr-x 	502	20	3113668857	2026-12-10 22:42:20	public.unix-executable	NULL	StorageDEHelper(8)	NULL
+/usr/libexec/TouchBarServer	-rwxr-xr-x 	502	20	2736099425	2026-12-10 22:42:20	public.unix-executable	298.1.2	TouchBarServer(8)	NULL
+/usr/libexec/TrustKitResources/preprocessing.js	-rw-r--r-- 	502	20	3515105045	2026-12-10 22:42:20	com.netscape.javascript-source			NULL
+/usr/libexec/TrustKitResourcesV2/preprocessing.js	-rw-r--r-- 	502	20	3515105045	2026-12-10 22:42:20	com.netscape.javascript-source			NULL
+/usr/libexec/UserEventAgent	-rwxr-xr-x 	502	20	1553035089	2026-12-10 22:42:20	public.unix-executable	362.60.2	UserEventAgent(8)	NULL
+/usr/libexec/ValidUpdater	-rwxr-xr-x 	502	20	1855462902	2026-12-10 22:42:20	public.unix-executable	NULL	ValidUpdater(8)	NULL
+/usr/libexec/adprivacyd	-rwxr-xr-x 	502	20	3172700513	2026-12-10 22:42:20	public.unix-executable	1	adprivacyd(8)	NULL
+/usr/libexec/agentmanagerd	-rwxr-xr-x 	502	20	1302497552	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/aidearlyboot	-rwxr-xr-x 	502	20	1841623679	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/airportd	-rwxr-xr-x 	502	20	3068203581	2026-12-10 22:42:20	public.unix-executable	19180.3	airportd(8)	NULL
+/usr/libexec/alwaysonexclavesd	-rwxr-xr-x 	502	20	1373063257	2026-12-10 22:42:20	public.unix-executable	66.60.5	alwaysonexclavesd(8)	NULL
+/usr/libexec/amfid	-rwxr-xr-x 	502	20	1110235385	2026-12-10 22:42:20	public.unix-executable	NULL	amfid(8)	NULL
+/usr/libexec/amsdstat	-rwxr-xr-x 	502	20	3908471347	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/aned	-rwxr-xr-x 	502	20	1845628952	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/aneuserd	-rwxr-xr-x 	502	20	207427470	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/aonsensed	-rwxr-xr-x 	502	20	538593526	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_access_compat.so	-rwxr-xr-x 	502	20	604334051	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_actions.so	-rwxr-xr-x 	502	20	764022237	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_alias.so	-rwxr-xr-x 	502	20	628981417	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_allowmethods.so	-rwxr-xr-x 	502	20	2637997702	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_asis.so	-rwxr-xr-x 	502	20	837140236	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_auth_basic.so	-rwxr-xr-x 	502	20	605872611	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_auth_digest.so	-rwxr-xr-x 	502	20	4011258367	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_auth_form.so	-rwxr-xr-x 	502	20	1014384168	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_authn_anon.so	-rwxr-xr-x 	502	20	2724810037	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_authn_core.so	-rwxr-xr-x 	502	20	1897388	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_authn_dbd.so	-rwxr-xr-x 	502	20	2704939819	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_authn_dbm.so	-rwxr-xr-x 	502	20	2083698514	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_authn_file.so	-rwxr-xr-x 	502	20	592864224	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_authn_socache.so	-rwxr-xr-x 	502	20	219041171	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_authnz_ldap.so	-rwxr-xr-x 	502	20	842325945	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_authnz_od_apple.so	-r-xr-xr-x 	502	20	2083274175	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_authz_core.so	-rwxr-xr-x 	502	20	724706591	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_authz_dbd.so	-rwxr-xr-x 	502	20	473674173	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_authz_dbm.so	-rwxr-xr-x 	502	20	2545760895	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_authz_groupfile.so	-rwxr-xr-x 	502	20	3435030852	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_authz_host.so	-rwxr-xr-x 	502	20	2300716214	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_authz_owner.so	-rwxr-xr-x 	502	20	1644543497	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_authz_user.so	-rwxr-xr-x 	502	20	3371809247	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_autoindex.so	-rwxr-xr-x 	502	20	2425712401	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_buffer.so	-rwxr-xr-x 	502	20	753307926	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_cache.so	-rwxr-xr-x 	502	20	2042790798	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_cache_disk.so	-rwxr-xr-x 	502	20	3431115666	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_cache_socache.so	-rwxr-xr-x 	502	20	3915362764	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_cgi.so	-rwxr-xr-x 	502	20	4155888854	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_cgid.so	-rwxr-xr-x 	502	20	2875102992	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_charset_lite.so	-rwxr-xr-x 	502	20	3494178943	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_data.so	-rwxr-xr-x 	502	20	866952227	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_dav.so	-rwxr-xr-x 	502	20	2325792788	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_dav_fs.so	-rwxr-xr-x 	502	20	2110901735	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_dav_lock.so	-rwxr-xr-x 	502	20	3217307185	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_dbd.so	-rwxr-xr-x 	502	20	3639993085	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_deflate.so	-rwxr-xr-x 	502	20	3423003381	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_dialup.so	-rwxr-xr-x 	502	20	480618402	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_dir.so	-rwxr-xr-x 	502	20	3329917357	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_dumpio.so	-rwxr-xr-x 	502	20	1600175817	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_echo.so	-rwxr-xr-x 	502	20	2571411068	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_env.so	-rwxr-xr-x 	502	20	3983158981	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_expires.so	-rwxr-xr-x 	502	20	3585885538	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_ext_filter.so	-rwxr-xr-x 	502	20	3420114049	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_file_cache.so	-rwxr-xr-x 	502	20	4041231458	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_filter.so	-rwxr-xr-x 	502	20	2290643089	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_headers.so	-rwxr-xr-x 	502	20	838191191	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_heartbeat.so	-rwxr-xr-x 	502	20	2042061478	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_heartmonitor.so	-rwxr-xr-x 	502	20	3924021452	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_hfs_apple.so	-rwxr-xr-x 	502	20	206926957	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_http2.so	-rwxr-xr-x 	502	20	1216860480	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_imagemap.so	-rwxr-xr-x 	502	20	1767951771	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_include.so	-rwxr-xr-x 	502	20	1108100596	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_info.so	-rwxr-xr-x 	502	20	1862326099	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_lbmethod_bybusyness.so	-rwxr-xr-x 	502	20	2019046012	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_lbmethod_byrequests.so	-rwxr-xr-x 	502	20	920861486	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_lbmethod_bytraffic.so	-rwxr-xr-x 	502	20	1021545386	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_lbmethod_heartbeat.so	-rwxr-xr-x 	502	20	1572960280	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_ldap.so	-rwxr-xr-x 	502	20	2324702271	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_log_config.so	-rwxr-xr-x 	502	20	692260981	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_log_debug.so	-rwxr-xr-x 	502	20	3623081783	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_log_forensic.so	-rwxr-xr-x 	502	20	2525474741	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_logio.so	-rwxr-xr-x 	502	20	704706718	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_macro.so	-rwxr-xr-x 	502	20	1375061638	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_mime.so	-rwxr-xr-x 	502	20	3628355623	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_mime_magic.so	-rwxr-xr-x 	502	20	3215351343	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_mpm_event.so	-rwxr-xr-x 	502	20	4242006216	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_mpm_prefork.so	-rwxr-xr-x 	502	20	3719527373	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_mpm_worker.so	-rwxr-xr-x 	502	20	292528931	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_negotiation.so	-rwxr-xr-x 	502	20	3947104820	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_perl.so	-rwxr-xr-x 	502	20	1092919374	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_proxy.so	-rwxr-xr-x 	502	20	1787350227	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_proxy_ajp.so	-rwxr-xr-x 	502	20	1644141003	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_proxy_balancer.so	-rwxr-xr-x 	502	20	2025621385	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_proxy_connect.so	-rwxr-xr-x 	502	20	2365460505	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_proxy_express.so	-rwxr-xr-x 	502	20	2380928128	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_proxy_fcgi.so	-rwxr-xr-x 	502	20	870055042	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_proxy_fdpass.so	-rwxr-xr-x 	502	20	1095922464	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_proxy_ftp.so	-rwxr-xr-x 	502	20	3362953640	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_proxy_hcheck.so	-rwxr-xr-x 	502	20	2816498293	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_proxy_html.so	-rwxr-xr-x 	502	20	1677392499	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_proxy_http.so	-rwxr-xr-x 	502	20	2209915692	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_proxy_scgi.so	-rwxr-xr-x 	502	20	2793501484	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_proxy_uwsgi.so	-rwxr-xr-x 	502	20	1692658630	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_proxy_wstunnel.so	-rwxr-xr-x 	502	20	177793376	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_ratelimit.so	-rwxr-xr-x 	502	20	1122605249	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_reflector.so	-rwxr-xr-x 	502	20	691835529	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_remoteip.so	-rwxr-xr-x 	502	20	1263910818	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_reqtimeout.so	-rwxr-xr-x 	502	20	3913157642	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_request.so	-rwxr-xr-x 	502	20	1467385184	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_rewrite.so	-rwxr-xr-x 	502	20	806132994	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_sed.so	-rwxr-xr-x 	502	20	1247751306	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_session.so	-rwxr-xr-x 	502	20	2385531303	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_session_cookie.so	-rwxr-xr-x 	502	20	3160522939	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_session_dbd.so	-rwxr-xr-x 	502	20	1309053763	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_setenvif.so	-rwxr-xr-x 	502	20	550178972	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_slotmem_plain.so	-rwxr-xr-x 	502	20	3097125145	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_slotmem_shm.so	-rwxr-xr-x 	502	20	4236296963	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_socache_dbm.so	-rwxr-xr-x 	502	20	3195297349	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_socache_memcache.so	-rwxr-xr-x 	502	20	2009981908	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_socache_redis.so	-rwxr-xr-x 	502	20	383836620	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_socache_shmcb.so	-rwxr-xr-x 	502	20	1914154462	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_speling.so	-rwxr-xr-x 	502	20	3632595638	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_ssl.so	-rwxr-xr-x 	502	20	4264518423	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_status.so	-rwxr-xr-x 	502	20	3498912137	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_substitute.so	-rwxr-xr-x 	502	20	1978553171	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_unique_id.so	-rwxr-xr-x 	502	20	2062886402	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_unixd.so	-rwxr-xr-x 	502	20	2392683819	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_userdir.so	-rwxr-xr-x 	502	20	2450054828	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_usertrack.so	-rwxr-xr-x 	502	20	1819970488	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_version.so	-rwxr-xr-x 	502	20	1324225326	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_vhost_alias.so	-rwxr-xr-x 	502	20	1775467001	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_watchdog.so	-rwxr-xr-x 	502	20	3246581728	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apache2/mod_xml2enc.so	-rwxr-xr-x 	502	20	2717518849	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/apfsd	-rwxr-xr-x 	502	20	2499926616	2026-12-10 22:42:20	public.unix-executable	NULL	apfsd(8)	NULL
+/usr/libexec/appleaccountd	-rwxr-xr-x 	502	20	1955135925	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/appledepthd	-rwxr-xr-x 	502	20	877361496	2026-12-10 22:42:20	public.unix-executable	1	appledepthd(8)	NULL
+/usr/libexec/appleh13camerad	-rwxr-xr-x 	502	20	1335738843	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/appleh16camerad	-rwxr-xr-x 	502	20	3643737502	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/appleidsetupd	-rwxr-xr-x 	502	20	4163224250	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/applekeystored	-rwxr-xr-x 	502	20	1290551871	2026-12-10 22:42:20	public.unix-executable	NULL	applekeystored(8)	NULL
+/usr/libexec/applessdstatistics	-rwxr-xr-x 	502	20	472676671	2026-12-10 22:42:20	public.unix-executable	NULL	applessdstatistics(8)	NULL
+/usr/libexec/arkitd	-rwxr-xr-x 	502	20	3061897161	2026-12-10 22:42:20	public.unix-executable	781.60.1.0.1	arkitd(8)	NULL
+/usr/libexec/asktod	-rwxr-xr-x 	502	20	2180074111	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/assessmentagent	-rwxr-xr-x 	502	20	3896758895	2026-12-10 22:42:20	public.unix-executable	12.0.0	assessmentagent(8)	NULL
+/usr/libexec/assetsubscriptiond	-rwxr-xr-x 	502	20	1768745190	2026-12-10 22:42:20	public.unix-executable	1	assetsubscriptiond(8)	NULL
+/usr/libexec/atcrtcomm	-rwxr-xr-x 	502	20	3965540759	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/atrun	-rwxr-xr-x 	502	20	661359053	2026-12-10 22:42:20	public.unix-executable	1071.40.9	atrun(8)	https://github.com/apple-oss-distributions/system_cmds
+/usr/libexec/attach_automation_image	-rwxr-xr-x 	502	20	324765640	2026-12-10 22:42:20	public.unix-executable	9	attach_automation_image(8)	NULL
+/usr/libexec/attentionawarenessd	-rwxr-xr-x 	502	20	2257522551	2026-12-10 22:42:20	public.unix-executable	265.60.4.0.3	attentionawarenessd(8)	NULL
+/usr/libexec/audinstaller	-rwxr-xr-x 	502	20	3468088774	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/audioanalyticsd	-rwxr-xr-x 	502	20	3487440826	2026-12-10 22:42:20	public.unix-executable	1	audioanalyticsd(8)	NULL
+/usr/libexec/audiomxd	-rwxr-xr-x 	502	20	3568017536	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/authopen	-r-sr-xr-x 	502	20	2254793083	2026-12-10 22:42:20	public.unix-executable	NULL	authopen(1)	NULL
+/usr/libexec/autofsd	-rwxr-xr-x 	502	20	459323201	2026-12-10 22:42:20	public.unix-executable	NULL	autofsd(8)	NULL
+/usr/libexec/automation_trampoline	-rwxr-xr-x 	502	20	1900324823	2026-12-10 22:42:20	public.unix-executable	9	automation_trampoline(8)	NULL
+/usr/libexec/automountd	-rwxr-xr-x 	502	20	3194391249	2026-12-10 22:42:20	public.unix-executable	NULL	automountd(8)	NULL
+/usr/libexec/avconferenced	-rwxr-xr-x 	502	20	1437267796	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/backgroundassets.user	-rwxr-xr-x 	502	20	1307027586	2026-12-10 22:42:20	public.unix-executable			NULL
+/usr/libexec/betaenrollmentagent	-rwxr-xr-x 	502	20	1742561762	2026-12-10 22:42:20	public.unix-executable	1	betaenrollmentagent(1)	NULL
+/usr/libexec/betaenrollmentd	-rwxr-xr-x 	502	20	2268475989	2026-12-10 22:42:20	public.unix-executable	1	betaenrollmentd(1)	NULL
+/usr/libexec/biomesyncd	-rwxr-xr-x 	502	20	1326459049	2026-12-10 22:42:20	public.unix-executable	259.6	biomesyncd(8)	NULL
+/usr/libexec/biometrickitd	-rwxr-xr-x 	502	20	1891544684	2026-12-10 22:42:20	public.unix-executable	NULL	biometrickitd(8)	NULL
+/usr/libexec/bluetoothuserd	-rwxr-xr-x 	502	20	1436531052	2026-12-10 22:42:20	public.unix-executable	NULL	bluetoothuserd(8)	NULL
+/usr/libexec/bootinstalld	-rwxr-xr-x 	502	20	1460841096	2026-12-10 22:42:20	public.unix-executable	NULL	bootinstalld(8)	NULL
+/usr/libexec/bootpd	-rwxr-xr-x 	502	20	3998048985	2026-12-10 22:42:20	public.unix-executable	557.60.4	bootpd(8)	NULL
+/usr/libexec/bubbled	-rwxr-xr-x 	502	20	1489607482	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/callverificationd	-rwxr-xr-x 	502	20	481943982	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/cameracaptured	-rwxr-xr-x 	502	20	2465618128	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/cameraispd	-rwxr-xr-x 	502	20	3741207646	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/cameraispdarwinsimd	-rwxr-xr-x 	502	20	3692656055	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/captiveagent	-rwxr-xr-x 	502	20	448130102	2026-12-10 22:42:20	public.unix-executable	545.60.2	captiveagent(8)	NULL
+/usr/libexec/cc_fips_test	-rwxr-xr-x 	502	20	71902256	2026-12-10 22:42:20	public.unix-executable	NULL	cc_fips_test(1)	NULL
+/usr/libexec/centaurid	-rwxr-xr-x 	502	20	3574481508	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/checkLocalKDC	-rwxr-xr-x 	502	20	2122949447	2026-12-10 22:42:20	public.unix-executable	NULL	checkLocalKDC(1)	NULL
+/usr/libexec/chkpasswd	-rwxr-xr-x 	502	20	2761666489	2026-12-10 22:42:20	public.unix-executable	1071.40.9	chkpasswd(8)	https://github.com/apple-oss-distributions/system_cmds
+/usr/libexec/ciphermld	-rwxr-xr-x 	502	20	3886048459	2026-12-10 22:42:20	public.unix-executable	1	ciphermld(8)	NULL
+/usr/libexec/clocksyncd	-rwxr-xr-x 	502	20	2503399770	2026-12-10 22:42:20	public.unix-executable	NULL	clocksyncd(1)	NULL
+/usr/libexec/colorsync.displayservices	-rwxr-xr-x 	502	20	2568083103	2026-12-10 22:42:20	public.unix-executable		colorsync.displayservices(8)	NULL
+/usr/libexec/colorsyncd	-rwxr-xr-x 	502	20	2613850974	2026-12-10 22:42:20	public.unix-executable	NULL	colorsyncd(8)	NULL
+/usr/libexec/com.apple.cmio.videodriverkithostextension.systemextension/Contents/MacOS/com.apple.cmio.videodriverkithostextension	-rwxr-xr-x 	502	20	358803100	2026-12-10 22:42:20	public.unix-executable			NULL
+/usr/libexec/companiond	-rwxr-xr-x 	502	20	3707728875	2026-12-10 22:42:20	public.unix-executable	NULL	companiond(8)	NULL
+/usr/libexec/configd	-rwxr-xr-x 	502	20	2191645659	2026-12-10 22:42:20	public.unix-executable	1453.61.1	configd(8)	https://github.com/apple-oss-distributions/configd
+/usr/libexec/configureLocalKDC	-rwxr-xr-x 	502	20	1674509665	2026-12-10 22:42:20	public.unix-executable	in	configureLocalKDC(1)	NULL
+/usr/libexec/containermanagerd	-rwxr-xr-x 	502	20	2285996317	2026-12-10 22:42:20	public.unix-executable	833.61.1	containermanagerd(8)	NULL
+/usr/libexec/containermanagerd_system	-rwxr-xr-x 	502	20	1175322100	2026-12-10 22:42:20	public.unix-executable	833.61.1	containermanagerd_system(8)	NULL
+/usr/libexec/corebrightnessd	-rwxr-xr-x 	502	20	2911850560	2026-12-10 22:42:20	public.unix-executable	NULL	corebrightnessd(8)	NULL
+/usr/libexec/corebrightnessdiag	-rwxr-xr-x 	502	20	587510418	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/corecaptured	-rwxr-xr-x 	502	20	3276828957	2026-12-10 22:42:20	public.unix-executable	NULL	corecaptured(8)	NULL
+/usr/libexec/coredatad	-rwxr-xr-x 	502	20	3477811157	2026-12-10 22:42:20	public.unix-executable	NULL	coredatad(8)	NULL
+/usr/libexec/coreduetd	-rwxr-xr-x 	502	20	974069579	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/coreidvd	-rwxr-xr-x 	502	20	4230955555	2026-12-10 22:42:20	public.unix-executable	9.206	coreidvd(8)	NULL
+/usr/libexec/corercd	-rwxr-xr-x 	502	20	2426086001	2026-12-10 22:42:20	public.unix-executable	277.60.2		NULL
+/usr/libexec/corerepaird	-rwxr-xr-x 	502	20	3463814511	2026-12-10 22:42:20	public.unix-executable	1307.60.23		NULL
+/usr/libexec/corestoraged	-rwxr-xr-x 	502	20	1332335933	2026-12-10 22:42:20	public.unix-executable	NULL	corestoraged(8)	NULL
+/usr/libexec/corestoragehelperd	-rwxr-xr-x 	502	20	2283579927	2026-12-10 22:42:20	public.unix-executable	26		NULL
+/usr/libexec/countryd	-rwxr-xr-x 	502	20	2622777831	2026-12-10 22:42:20	public.unix-executable	74	countryd(8)	NULL
+/usr/libexec/create_automation_image_overlay	-rwxr-xr-x 	502	20	1095630521	2026-12-10 22:42:20	public.unix-executable	9	create_automation_image_overlay(8)	NULL
+/usr/libexec/cryptexd	-rwxr-xr-x 	502	20	1967384980	2026-12-10 22:42:20	public.unix-executable	761.60.9	cryptexd(8)	NULL
+/usr/libexec/dasd	-rwxr-xr-x 	502	20	3997522906	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/datastored	-rwxr-xr-x 	502	20	831662115	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/dbtelemetryd	-rwxr-xr-x 	502	20	2386589319	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/devicerecoverytool	-rwxr-xr-x 	502	20	2149349807	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/dhcp6d	-rwxr-xr-x 	502	20	43809960	2026-12-10 22:42:20	public.unix-executable	557.60.4	dhcp6d(8)	NULL
+/usr/libexec/diagnosticd	-rwxr-xr-x 	502	20	369966946	2026-12-10 22:42:20	public.unix-executable	1966.60.8	diagnosticd(8)	NULL
+/usr/libexec/diagnosticextensionsd	-rwxr-xr-x 	502	20	3556627762	2026-12-10 22:42:20	public.unix-executable	NULL	diagnosticextensionsd(8)	NULL
+/usr/libexec/diagnosticspushd	-rwxr-xr-x 	502	20	2670842483	2026-12-10 22:42:20	public.unix-executable	1	diagnosticspushd(8)	NULL
+/usr/libexec/dirhelper	-rwxr-xr-x 	502	20	1481256461	2026-12-10 22:42:20	public.unix-executable	129	dirhelper(8)	NULL
+/usr/libexec/dirs_cleaner	-r-xr-xr-x 	502	20	391237402	2026-12-10 22:42:20	public.unix-executable	NULL	dirs_cleaner(8)	NULL
+/usr/libexec/diskarbitrationd	-rwxr-xr-x 	502	20	925574697	2026-12-10 22:42:20	public.unix-executable	NULL	diskarbitrationd(8)	NULL
+/usr/libexec/diskimagesiod	-rwxr-xr-x 	502	20	1929073901	2026-12-10 22:42:20	public.unix-executable	NULL	diskimagesiod(8)	NULL
+/usr/libexec/diskimagespawner	-rwxr-xr-x 	502	20	3640115710	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/diskmanagementstartup	-rwxr-xr-x 	502	20	2871015192	2026-12-10 22:42:20	public.unix-executable	NULL	diskmanagementstartup(8)	NULL
+/usr/libexec/displaypolicyd	-rwxr-xr-x 	502	20	3306305623	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/dmd	-rwxr-xr-x 	502	20	3810120422	2026-12-10 22:42:20	public.unix-executable	269.60.2		NULL
+/usr/libexec/dprivacyd	-rwxr-xr-x 	502	20	74393032	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/dtfetchsymbolsd	-rwxr-xr-x 	502	20	411070793	2026-12-10 22:42:20	public.unix-executable	35	dtfetchsymbolsd(1)	NULL
+/usr/libexec/dtrace/log_unnest_badness.d	-rwxr-xr-x 	502	20	3808973648	2026-12-10 22:42:20	public.dtrace-script	NULL		NULL
+/usr/libexec/dtrace/smbtrace.d	-rwxr-xr-x 	502	20	3472280847	2026-12-10 22:42:20	public.dtrace-script	NULL		NULL
+/usr/libexec/dtrace/suspicious_task_vm_info_count.d	-rwxr-xr-x 	502	20	944011309	2026-12-10 22:42:20	public.dtrace-script	NULL		NULL
+/usr/libexec/dtrace/vm_map_delete_permanent.d	-rwxr-xr-x 	502	20	3223591473	2026-12-10 22:42:20	public.dtrace-script	NULL		NULL
+/usr/libexec/dtrace/vm_map_delete_permanent_deny.d	-rwxr-xr-x 	502	20	2979672681	2026-12-10 22:42:20	public.dtrace-script	NULL		NULL
+/usr/libexec/dtrace/vm_map_delete_permanent_prot_none.d	-rwxr-xr-x 	502	20	3460693293	2026-12-10 22:42:20	public.dtrace-script	NULL		NULL
+/usr/libexec/dtrace/vm_object_ownership.d	-rwxr-xr-x 	502	20	3945285735	2026-12-10 22:42:20	public.dtrace-script	NULL		NULL
+/usr/libexec/duetexpertd	-rwxr-xr-x 	502	20	3891687739	2026-12-10 22:42:20	public.unix-executable	678.2.6.0.1		NULL
+/usr/libexec/efi-dump-logs	-rwxr-xr-x 	502	20	1673424852	2026-12-10 22:42:20	public.unix-executable	in		NULL
+/usr/libexec/eligibilityd	-rwxr-xr-x 	502	20	1155880465	2026-12-10 22:42:20	public.unix-executable	446.61.2	eligibilityd(8)	NULL
+/usr/libexec/endpointsecurityd	-rwxr-xr-x 	502	20	971409852	2026-12-10 22:42:20	public.unix-executable	NULL	endpointsecurityd(8)	NULL
+/usr/libexec/enhancedloggingd	-rwxr-xr-x 	502	20	1087921139	2026-12-10 22:42:20	public.unix-executable	NULL	enhancedloggingd(8)	NULL
+/usr/libexec/eoshostd	-rwxr-xr-x 	502	20	457739024	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/fairplaydeviceidentityd	-rwxr-xr-x 	502	20	2441287701	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/fax/coverpage.py	-rwxr-xr-x 	502	20	1410039266	2026-12-10 22:42:20	public.python-script			NULL
+/usr/libexec/feedback/appearance.py	-rwxr-xr-x 	502	20	1002937535	2026-12-10 22:42:20	public.python-script			NULL
+/usr/libexec/feedback/fb_collect	-rwxr-xr-x 	502	20	3132332649	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/feedback/filevault.py	-rwxr-xr-x 	502	20	2871394501	2026-12-10 22:42:20	public.python-script			NULL
+/usr/libexec/feedback/sleepwake.sh	-rwxr-xr-x 	502	20	728817095	2026-12-10 22:42:20	public.shell-script			NULL
+/usr/libexec/feedback/systriage.rb	-rwxr-xr-x 	502	20	4067130308	2026-12-10 22:42:20	public.ruby-script			NULL
+/usr/libexec/feedbackd	-rwxr-xr-x 	502	20	1178301454	2026-12-10 22:42:20	public.unix-executable	1	feedbackd(8)	NULL
+/usr/libexec/filevaultd	-rwxr-xr-x 	502	20	2021473017	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/findmybeaconingd	-rwxr-xr-x 	502	20	2955840270	2026-12-10 22:42:20	public.unix-executable	NULL	findmybeaconingd(8)	NULL
+/usr/libexec/findmydevice-user-agent	-rwxr-xr-x 	502	20	158785281	2026-12-10 22:42:20	public.unix-executable	NULL	findmydevice-user-agent(8)	NULL
+/usr/libexec/findmydeviced	-rwxr-xr-x 	502	20	2352098960	2026-12-10 22:42:20	public.unix-executable	NULL	findmydeviced(8)	NULL
+/usr/libexec/findmylocateagent	-rwxr-xr-x 	502	20	1470185010	2026-12-10 22:42:20	public.unix-executable	NULL	findmylocateagent(8)	NULL
+/usr/libexec/fpassetmanagerd	-rwxr-xr-x 	502	20	3368227775	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/frauddefensed	-rwxr-xr-x 	502	20	652681262	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/fskit_agent	-rwxr-xr-x 	502	20	2725781547	2026-12-10 22:42:20	public.unix-executable	NULL	fskit_agent(8)	NULL
+/usr/libexec/fskit_helper	-rwxr-xr-x 	502	20	2041008627	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/fskitd	-rwxr-xr-x 	502	20	2794952607	2026-12-10 22:42:20	public.unix-executable	NULL	fskitd(8)	NULL
+/usr/libexec/ftp-proxy	-r-xr-xr-x 	502	20	1849508653	2026-12-10 22:42:20	public.unix-executable	NULL	ftp-proxy(8)	NULL
+/usr/libexec/gamecontrolleragentd	-rwxr-xr-x 	502	20	421858952	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/gamecontrollerd	-rwxr-xr-x 	502	20	1013999274	2026-12-10 22:42:20	public.unix-executable	NULL	gamecontrollerd(8)	NULL
+/usr/libexec/gamed	-rwxr-xr-x 	502	20	2468549175	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/gamepolicyd	-rwxr-xr-x 	502	20	3436908640	2026-12-10 22:42:20	public.unix-executable	4.2.1	gamepolicyd(8)	NULL
+/usr/libexec/gamesaved	-rwxr-xr-x 	502	20	2068559408	2026-12-10 22:42:20	public.unix-executable	102.2.1		NULL
+/usr/libexec/getPPDVersion	-rwxr-xr-x 	502	20	220652948	2026-12-10 22:42:20	public.unix-executable	3.0		NULL
+/usr/libexec/getty	-rwxr-xr-x 	502	20	3782819073	2026-12-10 22:42:20	public.unix-executable	1071.40.9	getty(8)	https://github.com/apple-oss-distributions/system_cmds
+/usr/libexec/gputoolsserviced	-rwxr-xr-x 	502	20	159686185	2026-12-10 22:42:20	public.unix-executable	2027.2.5	gputoolsserviced(8)	NULL
+/usr/libexec/griddatad	-rwxr-xr-x 	502	20	3196398981	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/handwritingd	-rwxr-xr-x 	502	20	1911712470	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/hidd	-rwxr-xr-x 	502	20	1029912804	2026-12-10 22:42:20	public.unix-executable	NULL	hidd(8)	NULL
+/usr/libexec/historicalaudiod	-rwxr-xr-x 	502	20	2465839893	2026-12-10 22:42:20	public.unix-executable	NULL	historicalaudiod(8)	NULL
+/usr/libexec/hybridsearchd	-rwxr-xr-x 	502	20	1211765424	2026-12-10 22:42:20	public.unix-executable	NULL	hybridsearchd(8)	NULL
+/usr/libexec/icloudmailagent	-rwxr-xr-x 	502	20	4065524876	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/icloudwebd	-rwxr-xr-x 	502	20	104141586	2026-12-10 22:42:20	public.unix-executable	NULL	icloudwebd(8)	NULL
+/usr/libexec/ifcstart	-rwxr-xr-x 	502	20	3602381723	2026-12-10 22:42:20	public.unix-executable	NULL	ifcstart(8)	NULL
+/usr/libexec/inboxupdaterd	-rwxr-xr-x 	502	20	3300886053	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/init_exclavekit	-rwxr-xr-x 	502	20	3619770603	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/init_featureflags	-rwxr-xr-x 	502	20	2859213605	2026-12-10 22:42:20	public.unix-executable	111		NULL
+/usr/libexec/inputanalyticsd	-rwxr-xr-x 	502	20	223209332	2026-12-10 22:42:20	public.unix-executable	154.2.7	inputanalyticsd(8)	NULL
+/usr/libexec/installer-core	-rwxr-xr-x 	502	20	3414526318	2026-12-10 22:42:20	public.unix-executable	604.0.1	installer-core(8)	NULL
+/usr/libexec/intelligentroutingd	-rwxr-xr-x 	502	20	3302062998	2026-12-10 22:42:20	public.unix-executable	NULL	intelligentroutingd(8)	NULL
+/usr/libexec/ioupsd	-rwxr-xr-x 	502	20	1437970247	2026-12-10 22:42:20	public.unix-executable	NULL	ioupsd(8)	NULL
+/usr/libexec/ippusbd	-rwxr-xr-x 	502	20	2797349019	2026-12-10 22:42:20	public.unix-executable	NULL	ippusbd(8)	NULL
+/usr/libexec/java_home	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326	java_home(1)	NULL
+/usr/libexec/jetsam_priority	-rwxr-xr-x 	502	20	3725770580	2026-12-10 22:42:20	public.unix-executable	10353		NULL
+/usr/libexec/kcgend	-rwxr-xr-x 	502	20	3497325968	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/kcproxy	-rwxr-xr-x 	502	20	1500031175	2026-12-10 22:42:20	public.unix-executable	55349.60.2	kcproxy(8)	NULL
+/usr/libexec/kdumpd	-r-xr-xr-x 	502	20	3828931041	2026-12-10 22:42:20	public.unix-executable	NULL	kdumpd(8)	NULL
+/usr/libexec/kernelmanager_helper	-rwxr-xr-x 	502	20	3988050448	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/kernelmanagerd	-rwxr-xr-x 	502	20	2004465470	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/keybagd	-rwxr-xr-x 	502	20	679602989	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/keyboardservicesd	-rwxr-xr-x 	502	20	3538503224	2026-12-10 22:42:20	public.unix-executable	153		NULL
+/usr/libexec/keychainsharingmessagingd	-rwxr-xr-x 	502	20	4091246812	2026-12-10 22:42:20	public.unix-executable	62460.61.3		NULL
+/usr/libexec/knowledge-agent	-rwxr-xr-x 	502	20	1691112010	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/kuncd	-rwxr-xr-x 	502	20	184747355	2026-12-10 22:42:20	public.unix-executable	NULL	kuncd(8)	NULL
+/usr/libexec/languageassetd	-rwxr-xr-x 	502	20	690178514	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/lightsoutmanagementd	-rwxr-xr-x 	502	20	2488814336	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/linkd	-rwxr-xr-x 	502	20	122480524	2026-12-10 22:42:20	public.unix-executable	NULL	linkd(1)	NULL
+/usr/libexec/locate.bigram	-rwxr-xr-x 	502	20	2291161515	2026-12-10 22:42:20	public.unix-executable			NULL
+/usr/libexec/locate.code	-rwxr-xr-x 	502	20	2528712806	2026-12-10 22:42:20	public.unix-executable	NULL	locate.code(8)	NULL
+/usr/libexec/locate.concatdb	-rwxr-xr-x 	502	20	521028687	2026-12-10 22:42:20	public.shell-script			NULL
+/usr/libexec/locate.mklocatedb	-rwxr-xr-x 	502	20	867722391	2026-12-10 22:42:20	public.shell-script			NULL
+/usr/libexec/locate.updatedb	-rwxr-xr-x 	502	20	4290526831	2026-12-10 22:42:20	public.shell-script		locate.updatedb(8)	NULL
+/usr/libexec/locationaccessstored	-rwxr-xr-x 	502	20	2718797199	2026-12-10 22:42:20	public.unix-executable	3188.0.11.3.1		NULL
+/usr/libexec/locationd	-rwxr-xr-x 	502	20	17745359	2026-12-10 22:42:20	public.unix-executable	3188.0.11.3.1	locationd(8)	NULL
+/usr/libexec/logd	-rwxr-xr-x 	502	20	3133693902	2026-12-10 22:42:20	public.unix-executable	1966.60.8	logd(8)	NULL
+/usr/libexec/logd_helper	-rwxr-xr-x 	502	20	500867912	2026-12-10 22:42:20	public.unix-executable	1966.60.8	logd_helper(8)	NULL
+/usr/libexec/logd_reporter	-rwxr-xr-x 	502	20	2626364078	2026-12-10 22:42:20	public.unix-executable	1966.60.8	logd_reporter(8)	NULL
+/usr/libexec/loginitemregisterd	-rwxr-xr-x 	502	20	4140975565	2026-12-10 22:42:20	public.unix-executable	3298.60.20	loginitemregisterd(8)	NULL
+/usr/libexec/logkextloadsd	-rwxr-xr-x 	502	20	101957346	2026-12-10 22:42:20	public.unix-executable	NULL	logkextloadsd(8)	NULL
+/usr/libexec/lsd	-rwxr-xr-x 	502	20	2075235220	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/makewhatis	-rwxr-xr-x 	502	20	2801333783	2026-12-10 22:42:20	public.unix-executable	69	makewhatis(8)	NULL
+/usr/libexec/makewhatis.local	-rwxr-xr-x 	502	20	33715407	2026-12-10 22:42:20	public.shell-script		makewhatis.local(8)	NULL
+/usr/libexec/managedappsd	-rwxr-xr-x 	502	20	2582189803	2026-12-10 22:42:20	public.unix-executable	1	managedappsd(8)	NULL
+/usr/libexec/managedeventsd	-rwxr-xr-x 	502	20	2812400836	2026-12-10 22:42:20	public.unix-executable	1	managedeventsd(8)	NULL
+/usr/libexec/mc_notifier	-rwxr-xr-x 	502	20	2370640701	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/mcxalr	-rwxr-xr-x 	502	20	1605980753	2026-12-10 22:42:20	public.unix-executable	NULL	mcxalr(1)	NULL
+/usr/libexec/mdmclient	-rwxr-xr-x 	502	20	1504844286	2026-12-10 22:42:20	public.unix-executable	NULL	mdmclient(1)	NULL
+/usr/libexec/mediacontinuityd	-rwxr-xr-x 	502	20	2182833120	2026-12-10 22:42:20	public.unix-executable	1	mediacontinuityd(8)	NULL
+/usr/libexec/metrickitd	-rwxr-xr-x 	502	20	300599600	2026-12-10 22:42:20	public.unix-executable	NULL	metrickitd(8)	NULL
+/usr/libexec/micactivityd	-rwxr-xr-x 	502	20	743813505	2026-12-10 22:42:20	public.unix-executable	NULL	micactivityd(8)	NULL
+/usr/libexec/microstackshot	-rwxr-xr-x 	502	20	975620435	2026-12-10 22:42:20	public.unix-executable	515.40.2	microstackshot(8)	NULL
+/usr/libexec/migrateLocalKDC	-rwxr-xr-x 	502	20	2096185845	2026-12-10 22:42:20	public.unix-executable	in	migrateLocalKDC(1)	NULL
+/usr/libexec/milod	-rwxr-xr-x 	502	20	1221598745	2026-12-10 22:42:20	public.unix-executable	NULL	milod(8)	NULL
+/usr/libexec/misagent	-rwxr-xr-x 	502	20	4052977810	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/mlhostd	-rwxr-xr-x 	502	20	3939680672	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/mlruntimed	-rwxr-xr-x 	502	20	2633728580	2026-12-10 22:42:20	public.unix-executable	113		NULL
+/usr/libexec/mmaintenanced	-rwxr-xr-x 	502	20	1974408211	2026-12-10 22:42:20	public.unix-executable	NULL	mmaintenanced(1)	NULL
+/usr/libexec/mobile_obliterator	-rwxr-xr-x 	502	20	1306635585	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/mobile_storage_proxy	-rwxr-xr-x 	502	20	2720729002	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/mobileactivationd	-rwxr-xr-x 	502	20	1134845440	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/mobileassetd	-rwxr-xr-x 	502	20	1156984582	2026-12-10 22:42:20	public.unix-executable	2215.60.11		NULL
+/usr/libexec/mobilerepaird	-rwxr-xr-x 	502	20	4061976556	2026-12-10 22:42:20	public.unix-executable	1307.60.23		NULL
+/usr/libexec/modelmanagerd	-rwxr-xr-x 	502	20	3537213874	2026-12-10 22:42:20	public.unix-executable	1	modelmanagerd(8)	NULL
+/usr/libexec/mount_url	-rwxr-xr-x 	502	20	3308064813	2026-12-10 22:42:20	public.unix-executable	NULL	mount_url(8)	NULL
+/usr/libexec/msutil	-rwxr-xr-x 	502	20	3992665410	2026-12-10 22:42:20	public.unix-executable	120		NULL
+/usr/libexec/multiversed	-rwxr-xr-x 	502	20	1932797197	2026-12-10 22:42:20	public.unix-executable	120		NULL
+/usr/libexec/natpmpd	-r-xr-xr-x 	502	20	1477984722	2026-12-10 22:42:20	public.unix-executable	NULL	natpmpd(8)	NULL
+/usr/libexec/naturallanguaged	-rwxr-xr-x 	502	20	2258267261	2026-12-10 22:42:20	public.unix-executable	1	naturallanguaged(8)	NULL
+/usr/libexec/neagent	-rwxr-xr-x 	502	20	1671729696	2026-12-10 22:42:20	public.unix-executable	NULL	neagent(8)	NULL
+/usr/libexec/nearbyd	-rwxr-xr-x 	502	20	3966255759	2026-12-10 22:42:20	public.unix-executable	NULL	nearbyd(8)	NULL
+/usr/libexec/nehelper	-rwxr-xr-x 	502	20	526028268	2026-12-10 22:42:20	public.unix-executable	NULL	nehelper(8)	NULL
+/usr/libexec/nesessionmanager	-rwxr-xr-x 	502	20	716863467	2026-12-10 22:42:20	public.unix-executable	NULL	nesessionmanager(8)	NULL
+/usr/libexec/netbootdisk	-rwxr-xr-x 	502	20	3962588381	2026-12-10 22:42:20	public.unix-executable	557.60.4	netbootdisk(8)	NULL
+/usr/libexec/networkserviceproxy	-rwxr-xr-x 	502	20	3289719776	2026-12-10 22:42:20	public.unix-executable	NULL	networkserviceproxy(8)	NULL
+/usr/libexec/nexusd	-rwxr-xr-x 	502	20	1125765012	2026-12-10 22:42:20	public.unix-executable	NULL	nexusd(8)	NULL
+/usr/libexec/nfcd	-rwxr-xr-x 	502	20	3119624110	2026-12-10 22:42:20	public.unix-executable	372.5	nfcd(8)	NULL
+/usr/libexec/nlcd	-rwxr-xr-x 	502	20	814774141	2026-12-10 22:42:20	public.unix-executable	NULL	nlcd(8)	NULL
+/usr/libexec/notification_proxy	-rwxr-xr-x 	502	20	3383059232	2026-12-10 22:42:20	public.unix-executable	NULL	notification_proxy(8)	NULL
+/usr/libexec/nsurlsessiond	-rwxr-xr-x 	502	20	3567309317	2026-12-10 22:42:20	public.unix-executable	3896.300.71.1.4	nsurlsessiond(8)	NULL
+/usr/libexec/ntalkd	-rwxr-xr-x 	502	20	3483039283	2026-12-10 22:42:20	public.unix-executable	310		NULL
+/usr/libexec/od_user_homes	-rwxr-xr-x 	502	20	88728968	2026-12-10 22:42:20	public.unix-executable	NULL	od_user_homes(8)	NULL
+/usr/libexec/odproxyd	-rwxr-xr-x 	502	20	3941060506	2026-12-10 22:42:20	public.unix-executable	33	odproxyd(8)	NULL
+/usr/libexec/online-auth-agent	-rwxr-xr-x 	502	20	439868253	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/opendirectoryd	-rwxr-xr-x 	502	20	1216567816	2026-12-10 22:42:20	public.unix-executable	1003.60.2	opendirectoryd(8)	NULL
+/usr/libexec/osaapplet	-rwxr-xr-x 	502	20	3231800866	2026-12-10 22:42:20	public.unix-executable	NULL	osaapplet(8)	NULL
+/usr/libexec/ospredictiond	-rwxr-xr-x 	502	20	3042004522	2026-12-10 22:42:20	public.unix-executable	1	ospredictiond(1)	NULL
+/usr/libexec/otherbsd	-rwxr-xr-x 	502	20	2384553270	2026-12-10 22:42:20	public.unix-executable	3298.60.20	otherbsd(8)	NULL
+/usr/libexec/path_helper	-rwxr-xr-x 	502	20	1937253828	2026-12-10 22:42:20	public.unix-executable	336.40.1	path_helper(8)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/libexec/pboard	-rwxr-xr-x 	502	20	2599831204	2026-12-10 22:42:20	public.unix-executable	5027.2.9	pboard(8)	NULL
+/usr/libexec/pcapd	-rwxr-xr-x 	502	20	2374017115	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/pcsstatus	-rwxr-xr-x 	502	20	2080252828	2026-12-10 22:42:20	public.unix-executable	1303.60.5	pcsstatus(1)	NULL
+/usr/libexec/peakpowermanagerd	-rwxr-xr-x 	502	20	1862917453	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/perfpowermetricd	-rwxr-xr-x 	502	20	2019864230	2026-12-10 22:42:20	public.unix-executable	3486.61.3	perfpowermetricd(1)	NULL
+/usr/libexec/pfd	-rwxr-xr-x 	502	20	3418001193	2026-12-10 22:42:20	public.unix-executable	NULL	pfd(8)	NULL
+/usr/libexec/pkd	-rwxr-xr-x 	502	20	4230671386	2026-12-10 22:42:20	public.unix-executable	NULL	pkd(8)	NULL
+/usr/libexec/pkreporter	-rwxr-xr-x 	502	20	1850872835	2026-12-10 22:42:20	public.unix-executable	NULL	pkreporter(8)	NULL
+/usr/libexec/pmudiagnose/pmudiagnose	-rwxr-xr-x 	502	20	1346804783	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/postfix/anvil	-rwxr-xr-x 	502	20	3213793117	2026-12-10 22:42:20	public.unix-executable	NULL	anvil(8)	NULL
+/usr/libexec/postfix/bind_unix_socket	-rwxr-xr-x 	502	20	4178808114	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/postfix/bounce	-rwxr-xr-x 	502	20	2125596019	2026-12-10 22:42:20	public.unix-executable	NULL	bounce(5)	NULL
+/usr/libexec/postfix/cleanup	-rwxr-xr-x 	502	20	111164702	2026-12-10 22:42:20	public.unix-executable	NULL	cleanup(8)	NULL
+/usr/libexec/postfix/discard	-rwxr-xr-x 	502	20	3583823796	2026-12-10 22:42:20	public.unix-executable	NULL	discard(8)	NULL
+/usr/libexec/postfix/dnsblog	-rwxr-xr-x 	502	20	3626119617	2026-12-10 22:42:20	public.unix-executable	NULL	dnsblog(8)	NULL
+/usr/libexec/postfix/error	-rwxr-xr-x 	502	20	3910150349	2026-12-10 22:42:20	public.unix-executable	NULL	error(8)	NULL
+/usr/libexec/postfix/flush	-rwxr-xr-x 	502	20	1890675436	2026-12-10 22:42:20	public.unix-executable	NULL	flush(8)	NULL
+/usr/libexec/postfix/greylist.pl	-rwxr-xr-x 	502	20	854928943	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/libexec/postfix/lmtp	-rwxr-xr-x 	502	20	652078013	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/postfix/local	-rwxr-xr-x 	502	20	3444516779	2026-12-10 22:42:20	public.unix-executable	NULL	local(8)	NULL
+/usr/libexec/postfix/master	-rwxr-xr-x 	502	20	4134370203	2026-12-10 22:42:20	public.unix-executable	NULL	master(5)	NULL
+/usr/libexec/postfix/mk_postfix_spool.sh	-rwxr-xr-x 	502	20	823249479	2026-12-10 22:42:20	public.shell-script			NULL
+/usr/libexec/postfix/nqmgr	-rwxr-xr-x 	502	20	1532893482	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/postfix/oqmgr	-rwxr-xr-x 	502	20	1704911186	2026-12-10 22:42:20	public.unix-executable	NULL	oqmgr(8)	NULL
+/usr/libexec/postfix/pickup	-rwxr-xr-x 	502	20	2609531683	2026-12-10 22:42:20	public.unix-executable	NULL	pickup(8)	NULL
+/usr/libexec/postfix/pipe	-rwxr-xr-x 	502	20	254650198	2026-12-10 22:42:20	public.unix-executable	NULL	pipe(8)	NULL
+/usr/libexec/postfix/post-install	-rwxr-xr-x 	502	20	1934572346	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/postfix/postfix-script	-rwxr-xr-x 	502	20	3855916019	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/postfix/postfix-tls-script	-rwxr-xr-x 	502	20	3602160467	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/postfix/postfix-wrapper	-rwxr-xr-x 	502	20	40742770	2026-12-10 22:42:20	public.unix-executable	NULL	postfix-wrapper(5)	NULL
+/usr/libexec/postfix/postfixsetup	-rwxr-xr-x 	502	20	3927288640	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/postfix/postmulti-script	-rwxr-xr-x 	502	20	3832428328	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/postfix/postscreen	-rwxr-xr-x 	502	20	212620114	2026-12-10 22:42:20	public.unix-executable	NULL	postscreen(8)	NULL
+/usr/libexec/postfix/proxymap	-rwxr-xr-x 	502	20	2867640789	2026-12-10 22:42:20	public.unix-executable	NULL	proxymap(8)	NULL
+/usr/libexec/postfix/qmgr	-rwxr-xr-x 	502	20	2441346988	2026-12-10 22:42:20	public.unix-executable	NULL	qmgr(8)	NULL
+/usr/libexec/postfix/qmqp-sink	-rwxr-xr-x 	502	20	3344270042	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/postfix/qmqp-source	-rwxr-xr-x 	502	20	956506398	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/postfix/qmqpd	-rwxr-xr-x 	502	20	2370933322	2026-12-10 22:42:20	public.unix-executable	NULL	qmqpd(8)	NULL
+/usr/libexec/postfix/scache	-rwxr-xr-x 	502	20	1583355997	2026-12-10 22:42:20	public.unix-executable	NULL	scache(8)	NULL
+/usr/libexec/postfix/set_credentials.sh	-rwxr-xr-x 	502	20	998256682	2026-12-10 22:42:20	public.shell-script			NULL
+/usr/libexec/postfix/showq	-rwxr-xr-x 	502	20	3825900282	2026-12-10 22:42:20	public.unix-executable	NULL	showq(8)	NULL
+/usr/libexec/postfix/smtp	-rwxr-xr-x 	502	20	297101828	2026-12-10 22:42:20	public.unix-executable	NULL	smtp(8)	NULL
+/usr/libexec/postfix/smtp-sink	-rwxr-xr-x 	502	20	761434593	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/postfix/smtp-source	-rwxr-xr-x 	502	20	3404891895	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/postfix/smtpd	-rwxr-xr-x 	502	20	2842169858	2026-12-10 22:42:20	public.unix-executable	NULL	smtpd(8)	NULL
+/usr/libexec/postfix/spawn	-rwxr-xr-x 	502	20	930557535	2026-12-10 22:42:20	public.unix-executable	NULL	spawn(8)	NULL
+/usr/libexec/postfix/tlsmgr	-rwxr-xr-x 	502	20	166319714	2026-12-10 22:42:20	public.unix-executable	NULL	tlsmgr(8)	NULL
+/usr/libexec/postfix/tlsproxy	-rwxr-xr-x 	502	20	3506603990	2026-12-10 22:42:20	public.unix-executable	NULL	tlsproxy(8)	NULL
+/usr/libexec/postfix/trivial-rewrite	-rwxr-xr-x 	502	20	292032934	2026-12-10 22:42:20	public.unix-executable	NULL	trivial-rewrite(8)	NULL
+/usr/libexec/postfix/verify	-rwxr-xr-x 	502	20	4231443863	2026-12-10 22:42:20	public.unix-executable	NULL	verify(8)	NULL
+/usr/libexec/postfix/virtual	-rwxr-xr-x 	502	20	552056838	2026-12-10 22:42:20	public.unix-executable	NULL	virtual(5)	NULL
+/usr/libexec/powerdatad	-rwxr-xr-x 	502	20	649420893	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/powerexperienced	-rwxr-xr-x 	502	20	1667313075	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/powerlogHelperd	-rwxr-xr-x 	502	20	2328604532	2026-12-10 22:42:20	public.unix-executable	3486.61.3	powerlogHelperd(8)	NULL
+/usr/libexec/prng_seedctl	-rwxr-xr-x 	502	20	933839000	2026-12-10 22:42:20	public.unix-executable	NULL	prng_seedctl(1)	NULL
+/usr/libexec/proactived	-rwxr-xr-x 	502	20	2187705548	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/proactiveeventtrackerd	-rwxr-xr-x 	502	20	3049406012	2026-12-10 22:42:20	public.unix-executable	425	proactiveeventtrackerd(8)	NULL
+/usr/libexec/productutil	-rwxr-xr-x 	502	20	1784314081	2026-12-10 22:42:20	public.unix-executable	883	productutil(8)	NULL
+/usr/libexec/promotedcontentd	-rwxr-xr-x 	502	20	3747106517	2026-12-10 22:42:20	public.unix-executable	1.1		NULL
+/usr/libexec/ptpcamerad	-rwxr-xr-x 	502	20	1056196332	2026-12-10 22:42:20	public.unix-executable	NULL	ptpcamerad(8)	NULL
+/usr/libexec/rapportd	-rwxr-xr-x 	502	20	502002955	2026-12-10 22:42:20	public.unix-executable	NULL	rapportd(8)	NULL
+/usr/libexec/relatived	-rwxr-xr-x 	502	20	1413009026	2026-12-10 22:42:20	public.unix-executable	1.0	relatived(8)	NULL
+/usr/libexec/remindd	-rwxr-xr-x 	502	20	3843841105	2026-12-10 22:42:20	public.unix-executable	NULL	remindd(8)	NULL
+/usr/libexec/remotecompositorclientd	-rwxr-xr-x 	502	20	724137252	2026-12-10 22:42:20	public.unix-executable	467.0.8		NULL
+/usr/libexec/remotectl	-rwxr-xr-x 	502	20	3531748059	2026-12-10 22:42:20	public.unix-executable	245.60.3		NULL
+/usr/libexec/remoted	-rwxr-xr-x 	502	20	1374512764	2026-12-10 22:42:20	public.unix-executable	245.60.3	remoted(8)	NULL
+/usr/libexec/remotesoftwareupdated	-rwxr-xr-x 	502	20	518558713	2026-12-10 22:42:20	public.unix-executable	NULL	remotesoftwareupdated(8)	NULL
+/usr/libexec/replayd	-rwxr-xr-x 	502	20	2836485571	2026-12-10 22:42:20	public.unix-executable	1	replayd(8)	NULL
+/usr/libexec/reset-ssh-configuration	-rwxr-xr-x 	502	20	3307556447	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/retimerd	-rwxr-xr-x 	502	20	3481464288	2026-12-10 22:42:20	public.unix-executable	NULL	retimerd(8)	NULL
+/usr/libexec/rootless-init	-rwxr-xr-x 	502	20	3200750672	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/rosetta/debugserver	-rwxr-xr-x 	502	20	4251475970	2026-12-10 22:42:20	public.unix-executable	1.0    		NULL
+/usr/libexec/rosetta/oahd	-rwxr-xr-x 	502	20	958731146	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/rosetta/oahd-helper	-rwxr-xr-x 	502	20	737329655	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/rosetta/oahd-root-helper	-rwxr-xr-x 	502	20	3858336005	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/rosetta/runtime	-rwxr-xr-x 	502	20	863434929	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/rosetta/translate_tool	-rwxr-xr-x 	502	20	2342286162	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/routined	-rwxr-xr-x 	502	20	1993572755	2026-12-10 22:42:20	public.unix-executable	NULL	routined(8)	NULL
+/usr/libexec/rpc.rquotad	-rwxr-xr-x 	502	20	1251661319	2026-12-10 22:42:20	public.unix-executable		rpc.rquotad(8)	NULL
+/usr/libexec/rpcsvchost	-rwxr-xr-x 	502	20	3075136810	2026-12-10 22:42:20	public.unix-executable	684.60.1	rpcsvchost(8)	NULL
+/usr/libexec/rtcreportingd	-rwxr-xr-x 	502	20	803203042	2026-12-10 22:42:20	public.unix-executable	NULL	rtcreportingd(8)	NULL
+/usr/libexec/runningboardd	-rwxr-xr-x 	502	20	3709588538	2026-12-10 22:42:20	public.unix-executable	1084.60.3	runningboardd(8)	NULL
+/usr/libexec/sandboxd	-rwxr-xr-x 	502	20	2973744707	2026-12-10 22:42:20	public.unix-executable	NULL	sandboxd(8)	NULL
+/usr/libexec/scsid	-rwxr-xr-x 	502	20	3034404037	2026-12-10 22:42:20	public.unix-executable	NULL	scsid(8)	NULL
+/usr/libexec/searchpartyd	-rwxr-xr-x 	502	20	3066045533	2026-12-10 22:42:20	public.unix-executable	NULL	searchpartyd(8)	NULL
+/usr/libexec/searchpartyuseragent	-rwxr-xr-x 	502	20	4260404486	2026-12-10 22:42:20	public.unix-executable	NULL	searchpartyuseragent(8)	NULL
+/usr/libexec/secd	-rwxr-xr-x 	502	20	2908719129	2026-12-10 22:42:20	public.unix-executable	62460.61.3	secd(8)	NULL
+/usr/libexec/secinitd	-rwxr-xr-x 	502	20	3149817888	2026-12-10 22:42:20	public.unix-executable	NULL	secinitd(8)	NULL
+/usr/libexec/security-checksystem	-rwxr-xr-x 	502	20	2541864407	2026-12-10 22:42:20	public.unix-executable	NULL	security-checksystem(8)	NULL
+/usr/libexec/security-sysdiagnose	-rwxr-xr-x 	502	20	620074158	2026-12-10 22:42:20	public.unix-executable	62460.61.3	security-sysdiagnose(1)	NULL
+/usr/libexec/security_authtrampoline	-rws--x--x 	502	20	1343537800	2026-12-10 22:42:20	public.unix-executable	55107.0.1	security_authtrampoline(8)	NULL
+/usr/libexec/securityd_system	-rwxr-xr-x 	502	20	3521698287	2026-12-10 22:42:20	public.unix-executable	62460.61.3	securityd_system(8)	NULL
+/usr/libexec/securityuploadd	-rwxr-xr-x 	502	20	2790472300	2026-12-10 22:42:20	public.unix-executable	62460.61.3	securityuploadd(8)	NULL
+/usr/libexec/seld	-rwxr-xr-x 	502	20	225051756	2026-12-10 22:42:20	public.unix-executable	372.5	seld(8)	NULL
+/usr/libexec/sensingpredictd	-rwxr-xr-x 	502	20	2459655912	2026-12-10 22:42:20	public.unix-executable	NULL	sensingpredictd(8)	NULL
+/usr/libexec/seputil	-rwxr-xr-x 	502	20	358222115	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/seserviced	-rwxr-xr-x 	502	20	429449700	2026-12-10 22:42:20	public.unix-executable	NULL	seserviced(1)	NULL
+/usr/libexec/sftp-server	-rwxr-xr-x 	502	20	3341267218	2026-12-10 22:42:20	public.unix-executable	369.61.1	sftp-server(8)	NULL
+/usr/libexec/sharereportingd	-rwxr-xr-x 	502	20	625326585	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/sharingd	-rwxr-xr-x 	502	20	3449700182	2026-12-10 22:42:20	public.unix-executable	NULL	sharingd(8)	NULL
+/usr/libexec/signpost_reporter	-rwxr-xr-x 	502	20	1649789882	2026-12-10 22:42:20	public.unix-executable	NULL	signpost_reporter(8)	NULL
+/usr/libexec/siriknowledged	-rwxr-xr-x 	502	20	2513109826	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/siriusergroundingd	-rwxr-xr-x 	502	20	228414634	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/slapconfig-keygen	-rwxr-xr-x 	502	20	1896374385	2026-12-10 22:42:20	public.unix-executable	369.61.1		NULL
+/usr/libexec/slapd	-rwxr-xr-x 	502	20	1530436214	2026-12-10 22:42:20	public.unix-executable	NULL	slapd(8)	NULL
+/usr/libexec/smb-migrate-preferences	-rwxr-xr-x 	502	20	4091755289	2026-12-10 22:42:20	public.unix-executable	684.60.1		NULL
+/usr/libexec/smb-sync-preferences	-rwxr-xr-x 	502	20	3097217059	2026-12-10 22:42:20	public.unix-executable	684.60.1	smb-sync-preferences(8)	NULL
+/usr/libexec/smcDiagnose	-rwxr-xr-x 	502	20	1048655737	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/smcupdater	-rwxr-xr-x 	502	20	3220643681	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/smd	-rwxr-xr-x 	502	20	2338588954	2026-12-10 22:42:20	public.unix-executable	3298.60.20	smd(8)	NULL
+/usr/libexec/snmpd	-rwxr-xr-x 	502	20	3409515630	2026-12-10 22:42:20	public.unix-executable	NULL	snmpd(8)	NULL
+/usr/libexec/spatialpreviewd	-rwxr-xr-x 	502	20	4140568912	2026-12-10 22:42:20	public.unix-executable	34.40.2.0.1		NULL
+/usr/libexec/spinandd	-rwxr-xr-x 	502	20	1751417144	2026-12-10 22:42:20	public.unix-executable	NULL	spinandd(8)	NULL
+/usr/libexec/spindump_agent	-rwxr-xr-x 	502	20	3538133418	2026-12-10 22:42:20	public.unix-executable	454.4	spindump_agent(8)	NULL
+/usr/libexec/sportsd	-rwxr-xr-x 	502	20	1947293184	2026-12-10 22:42:20	public.unix-executable	240		NULL
+/usr/libexec/spotlightknowledged.graph	-rwxr-xr-x 	502	20	2107763006	2026-12-10 22:42:20	public.unix-executable			NULL
+/usr/libexec/spotlightknowledged.importer	-rwxr-xr-x 	502	20	132428067	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/spotlightknowledged.updater	-rwxr-xr-x 	502	20	3625990361	2026-12-10 22:42:20	public.unix-executable			NULL
+/usr/libexec/srp-mdns-proxy	-rwxr-xr-x 	502	20	2031138812	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/ssh-apple-pkcs11	-rwxr-xr-x 	502	20	659543645	2026-12-10 22:42:20	public.unix-executable	369.61.1		NULL
+/usr/libexec/ssh-keysign	-rwxr-xr-x 	502	20	1710780301	2026-12-10 22:42:20	public.unix-executable	369.61.1	ssh-keysign(8)	NULL
+/usr/libexec/ssh-pkcs11-helper	-rwxr-xr-x 	502	20	1201103181	2026-12-10 22:42:20	public.unix-executable	369.61.1	ssh-pkcs11-helper(8)	NULL
+/usr/libexec/ssh-sk-helper	-rwxr-xr-x 	502	20	397589562	2026-12-10 22:42:20	public.unix-executable	369.61.1	ssh-sk-helper(8)	NULL
+/usr/libexec/sshd-auth	-rwxr-xr-x 	502	20	3811251664	2026-12-10 22:42:20	public.unix-executable	369.61.1		NULL
+/usr/libexec/sshd-keygen-wrapper	-rwxr-xr-x 	502	20	3141189078	2026-12-10 22:42:20	public.unix-executable	369.61.1		NULL
+/usr/libexec/sshd-session	-rwxr-xr-x 	502	20	989588686	2026-12-10 22:42:20	public.unix-executable	369.61.1		NULL
+/usr/libexec/startupdiskhelper	-rwxr-xr-x 	502	20	454003311	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/storagekitd	-rwxr-xr-x 	502	20	2633075368	2026-12-10 22:42:20	public.unix-executable	NULL	storagekitd(8)	NULL
+/usr/libexec/studentd	-rwxr-xr-x 	502	20	530695477	2026-12-10 22:42:20	public.unix-executable	NULL	studentd(8)	NULL
+/usr/libexec/swcd	-rwxr-xr-x 	502	20	2080059380	2026-12-10 22:42:20	public.unix-executable	NULL	swcd(8)	NULL
+/usr/libexec/swift/swift-backtrace	-rwxr-xr-x 	502	20	2139573902	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/swiftuitraced	-rwxr-xr-x 	502	20	1922468568	2026-12-10 22:42:20	public.unix-executable	NULL	swiftuitraced(8)	NULL
+/usr/libexec/swtransparency-sysdiagnose	-rwxr-xr-x 	502	20	1418116797	2026-12-10 22:42:20	public.unix-executable	NULL	swtransparency-sysdiagnose(1)	NULL
+/usr/libexec/swtransparencyd	-rwxr-xr-x 	502	20	3996712334	2026-12-10 22:42:20	public.unix-executable	NULL	swtransparencyd(8)	NULL
+/usr/libexec/symptomsd	-rwxr-xr-x 	502	20	1589235076	2026-12-10 22:42:20	public.unix-executable	2394.60.12	symptomsd(8)	NULL
+/usr/libexec/symptomsd-diag	-rwxr-xr-x 	502	20	2793178054	2026-12-10 22:42:20	public.unix-executable	4		NULL
+/usr/libexec/symptomsd-distributed	-rwxr-xr-x 	502	20	2790863208	2026-12-10 22:42:20	public.unix-executable	NULL	symptomsd-distributed(8)	NULL
+/usr/libexec/sysdiagnose_helper	-rwxr-xr-x 	502	20	1134996100	2026-12-10 22:42:20	public.unix-executable	1598.60.7	sysdiagnose_helper(8)	NULL
+/usr/libexec/sysdiagnosed	-rwxr-xr-x 	502	20	2981882673	2026-12-10 22:42:20	public.unix-executable	1598.60.7	sysdiagnosed(8)	NULL
+/usr/libexec/sysmond	-rwxr-xr-x 	502	20	3317885513	2026-12-10 22:42:20	public.unix-executable	135	sysmond(8)	NULL
+/usr/libexec/syspolicyd	-rwxr-xr-x 	502	20	2925423713	2026-12-10 22:42:20	public.unix-executable	823.60.4	syspolicyd(8)	NULL
+/usr/libexec/sysstatuscheck	-rwxr-xr-x 	502	20	1531038282	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/systemstats_boot	-rwxr-xr-x 	502	20	1666192729	2026-12-10 22:42:20	public.unix-executable	515.40.2	systemstats_boot(8)	NULL
+/usr/libexec/tailspind	-rwxr-xr-x 	502	20	4202362499	2026-12-10 22:42:20	public.unix-executable	268.1	tailspind(8)	NULL
+/usr/libexec/taskgated	-rwxr-xr-x 	502	20	1706303643	2026-12-10 22:42:20	public.unix-executable	55186	taskgated(8)	NULL
+/usr/libexec/taskgated-helper	-rwxr-xr-x 	502	20	2058319025	2026-12-10 22:42:20	public.unix-executable	NULL	taskgated-helper(8)	NULL
+/usr/libexec/teslad	-rwxr-xr-x 	502	20	2530448521	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/testmanagerd	-rwxr-xr-x 	502	20	899706414	2026-12-10 22:42:20	public.unix-executable	25513.1		NULL
+/usr/libexec/textcomposerd	-rwxr-xr-x 	502	20	4134431242	2026-12-10 22:42:20	public.unix-executable	1	textcomposerd(8)	NULL
+/usr/libexec/textcontextd	-rwxr-xr-x 	502	20	4211664846	2026-12-10 22:42:20	public.unix-executable	41.14		NULL
+/usr/libexec/textunderstandingd	-rwxr-xr-x 	502	20	1275701514	2026-12-10 22:42:20	public.unix-executable	195.5	textunderstandingd(8)	NULL
+/usr/libexec/tftpd	-rwxr-xr-x 	502	20	1676813980	2026-12-10 22:42:20	public.unix-executable	310	tftpd(8)	NULL
+/usr/libexec/thermalmonitord	-rwxr-xr-x 	502	20	2703972485	2026-12-10 22:42:20	public.unix-executable	2087.60.6		NULL
+/usr/libexec/timed	-rwxr-xr-x 	502	20	3669490169	2026-12-10 22:42:20	public.unix-executable	340.0.14	timed(8)	NULL
+/usr/libexec/tipsd	-rwxr-xr-x 	502	20	1592721373	2026-12-10 22:42:20	public.unix-executable	866.3.3		NULL
+/usr/libexec/tmp_cleaner	-rwxr-xr-x 	502	20	33643414	2026-12-10 22:42:20	public.unix-executable	NULL	tmp_cleaner(8)	NULL
+/usr/libexec/toolkitd	-rwxr-xr-x 	502	20	1196925894	2026-12-10 22:42:20	public.unix-executable	NULL	toolkitd(1)	NULL
+/usr/libexec/tracd	-rwxr-xr-x 	502	20	167208834	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/transparency-sysdiagnose	-rwxr-xr-x 	502	20	1557868273	2026-12-10 22:42:20	public.unix-executable	NULL	transparency-sysdiagnose(1)	NULL
+/usr/libexec/transparencyStaticKey	-rwxr-xr-x 	502	20	1598172421	2026-12-10 22:42:20	public.unix-executable	NULL	transparencyStaticKey(8)	NULL
+/usr/libexec/transparencyd	-rwxr-xr-x 	502	20	710221889	2026-12-10 22:42:20	public.unix-executable	NULL	transparencyd(8)	NULL
+/usr/libexec/triald	-rwxr-xr-x 	502	20	1063675166	2026-12-10 22:42:20	public.unix-executable	511.2.4		NULL
+/usr/libexec/triald_system	-rwxr-xr-x 	502	20	983963539	2026-12-10 22:42:20	public.unix-executable	511.2.4		NULL
+/usr/libexec/trustd	-rwxr-xr-x 	502	20	1419042696	2026-12-10 22:42:20	public.unix-executable	62460.61.3	trustd(8)	NULL
+/usr/libexec/trustdFileHelper	-rwxr-xr-x 	502	20	3886637391	2026-12-10 22:42:20	public.unix-executable	62460.61.3	trustdFileHelper(8)	NULL
+/usr/libexec/tvremoted	-rwxr-xr-x 	502	20	80128065	2026-12-10 22:42:20	public.unix-executable	NULL	tvremoted(8)	NULL
+/usr/libexec/tzd	-rwxr-xr-x 	502	20	1114639966	2026-12-10 22:42:20	public.unix-executable	16		NULL
+/usr/libexec/tzinit	-rwxr-xr-x 	502	20	182168434	2026-12-10 22:42:20	public.unix-executable	90		NULL
+/usr/libexec/tzlinkd	-rwxr-xr-x 	502	20	598911494	2026-12-10 22:42:20	public.unix-executable	78		NULL
+/usr/libexec/tznotify	-rwxr-xr-x 	502	20	2537895237	2026-12-10 22:42:20	public.unix-executable	90		NULL
+/usr/libexec/uarpassetmanagerd	-rwxr-xr-x 	502	20	4059134388	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/uarpd	-rwxr-xr-x 	502	20	539919017	2026-12-10 22:42:20	public.unix-executable	NULL	uarpd(8)	NULL
+/usr/libexec/uarphidd	-rwxr-xr-x 	502	20	4222025099	2026-12-10 22:42:20	public.unix-executable	NULL	uarphidd(8)	NULL
+/usr/libexec/uarppersonalizationd	-rwxr-xr-x 	502	20	2847108598	2026-12-10 22:42:20	public.unix-executable	NULL	uarppersonalizationd(8)	NULL
+/usr/libexec/undoServerAppDNSPrefs	-rwxr-xr-x 	502	20	2965553308	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/upsshutdown	-rwxr-xr-x 	502	20	584752282	2026-12-10 22:42:20	public.unix-executable	NULL	upsshutdown(8)	NULL
+/usr/libexec/usbctelemetryd	-rwxr-xr-x 	502	20	2269835170	2026-12-10 22:42:20	public.unix-executable	NULL	usbctelemetryd(8)	NULL
+/usr/libexec/usbcupdater	-rwxr-xr-x 	502	20	3479577275	2026-12-10 22:42:20	public.unix-executable	NULL	usbcupdater(8)	NULL
+/usr/libexec/usbnotificationagent	-rwxr-xr-x 	502	20	1927685042	2026-12-10 22:42:20	public.unix-executable	NULL	usbnotificationagent(8)	NULL
+/usr/libexec/usbpowerd	-rwxr-xr-x 	502	20	2062401393	2026-12-10 22:42:20	public.unix-executable	NULL	usbpowerd(8)	NULL
+/usr/libexec/usermanagerd	-rwxr-xr-x 	502	20	2880720481	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/usermanagerhelper	-rwxr-xr-x 	502	20	2007979288	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/videosubscriptionsd	-rwxr-xr-x 	502	20	523717040	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/wallpaperexportd	-rwxr-xr-x 	502	20	1044675809	2026-12-10 22:42:20	public.unix-executable	313.2.6		NULL
+/usr/libexec/warmd	-rwxr-xr-x 	502	20	2662473595	2026-12-10 22:42:20	public.unix-executable	92		NULL
+/usr/libexec/warmd_agent	-rwxr-xr-x 	502	20	1980571306	2026-12-10 22:42:20	public.unix-executable	350	warmd_agent(8)	NULL
+/usr/libexec/watchdogd	-rwxr-xr-x 	502	20	3037108659	2026-12-10 22:42:20	public.unix-executable	NULL	watchdogd(8)	NULL
+/usr/libexec/wfs/webdavsharing_mapper	-rwxr-xr-x 	502	20	2123834831	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/wfs/webdavsharing_virtual_root	-rwxr-xr-x 	502	20	1254681366	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/wifiFirmwareLoader	-rwxr-xr-x 	502	20	291059092	2026-12-10 22:42:20	public.unix-executable	NULL	wifiFirmwareLoader(8)	NULL
+/usr/libexec/wifianalyticsd	-rwxr-xr-x 	502	20	165780184	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/libexec/wifip2pd	-rwxr-xr-x 	502	20	757906820	2026-12-10 22:42:20	public.unix-executable	NULL	wifip2pd(8)	NULL
+/usr/libexec/wifivelocityd	-rwxr-xr-x 	502	20	3688896136	2026-12-10 22:42:20	public.unix-executable	NULL	wifivelocityd(8)	NULL
+/usr/libexec/wspd	-rwxr-xr-x 	502	20	908423465	2026-12-10 22:42:20	public.unix-executable	684.60.1	wspd(8)	NULL
+/usr/libexec/x11-select	-rwxr-xr-x 	502	20	2408625613	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/libexec/xartstorageremoted	-rwxr-xr-x 	502	20	3367409502	2026-12-10 22:42:20	public.unix-executable	NULL	xartstorageremoted(8)	NULL
+/usr/libexec/xpcproxy	-rwxr-xr-x 	502	20	1112604139	2026-12-10 22:42:20	public.unix-executable	3298.60.20	xpcproxy(8)	NULL
+/usr/libexec/xpcroleaccountd	-rwxr-xr-x 	502	20	3212575124	2026-12-10 22:42:20	public.unix-executable	3298.60.20		NULL
+/usr/libexec/xprotectd	-rwxr-xr-x 	502	20	2532221537	2026-12-10 22:42:20	public.unix-executable	NULL	xprotectd(8)	NULL
+/usr/libexec/xscertd	-rwxr-xr-x 	502	20	1539187822	2026-12-10 22:42:20	public.unix-executable	NULL	xscertd(8)	NULL
+/usr/libexec/xscertd-helper	-rwxr-xr-x 	502	20	2181499901	2026-12-10 22:42:20	public.unix-executable	NULL	xscertd-helper(8)	NULL

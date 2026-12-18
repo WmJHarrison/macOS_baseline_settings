@@ -1,0 +1,52 @@
+/sbin
+filepath	mode	fileowner	filegroup	cksum	installdate	type	version	manpage	source
+/sbin/apfs_unlockfv	-rwxr-xr-x 	502	20	147711258	2026-12-10 22:42:20	public.unix-executable	NULL	apfs_unlockfv(8)	NULL
+/sbin/disklabel	-rwxr-xr-x 	502	20	3959456043	2026-12-10 22:42:20	public.unix-executable	NULL	disklabel(8)	NULL
+/sbin/dmesg	-rwxr-xr-x 	502	20	3542324	2026-12-10 22:42:20	public.unix-executable	1071.40.9	dmesg(8)	https://github.com/apple-oss-distributions/system_cmds
+/sbin/dynamic_pager	-rwxr-xr-x 	502	20	1646482306	2026-12-10 22:42:20	public.unix-executable	1071.40.9	dynamic_pager(8)	https://github.com/apple-oss-distributions/system_cmds
+/sbin/fibreconfig	-rwxr-xr-x 	502	20	2628381029	2026-12-10 22:42:20	public.unix-executable	NULL	fibreconfig(8)	NULL
+/sbin/fsck	-r-xr-xr-x 	502	20	3989018684	2026-12-10 22:42:20	public.unix-executable	NULL	fsck(8)	https://github.com/apple-oss-distributions/diskdev_cmds
+/sbin/fsck_cs	-rwxr-xr-x 	502	20	1419642176	2026-12-10 22:42:20	public.unix-executable	NULL	fsck_cs(8)	NULL
+/sbin/fsck_fskit	-r-xr-xr-x 	502	20	1352144874	2026-12-10 22:42:20	public.unix-executable	NULL	fsck_fskit(8)	https://github.com/apple-oss-distributions/diskdev_cmds
+/sbin/fstyp	-r-xr-xr-x 	502	20	2666185149	2026-12-10 22:42:20	public.unix-executable	NULL	fstyp(8)	https://github.com/apple-oss-distributions/diskdev_cmds
+/sbin/fstyp_hfs	-r-xr-xr-x 	502	20	1051870452	2026-12-10 22:42:20	public.unix-executable	753.60.5	fstyp_hfs(8)	NULL
+/sbin/fstyp_msdos	-r-xr-xr-x 	502	20	2544927295	2026-12-10 22:42:20	public.unix-executable	NULL	fstyp_msdos(8)	NULL
+/sbin/fstyp_ntfs	-r-xr-xr-x 	502	20	1716537339	2026-12-10 22:42:20	public.unix-executable	NULL	fstyp_ntfs(8)	NULL
+/sbin/fstyp_udf	-r-xr-xr-x 	502	20	437757657	2026-12-10 22:42:20	public.unix-executable	NULL	fstyp_udf(8)	NULL
+/sbin/halt	-rwxr-xr-x 	502	20	2430242516	2026-12-10 22:42:20	public.unix-executable	1071.40.9	halt(8)	NULL
+/sbin/ifconfig	-r-xr-xr-x 	502	20	2707739670	2026-12-10 22:42:20	public.unix-executable	NULL	ifconfig(8)	https://github.com/apple-oss-distributions/network_cmds
+/sbin/kextload	-rwxr-xr-x 	502	20	2571590384	2026-12-10 22:42:20	public.unix-executable	NULL	kextload(8)	https://github.com/apple-oss-distributions/kext_tools
+/sbin/kextunload	-rwxr-xr-x 	502	20	1567265377	2026-12-10 22:42:20	public.unix-executable	NULL	kextunload(8)	https://github.com/apple-oss-distributions/kext_tools
+/sbin/launchd	-rwxr-xr-x 	502	20	1236747385	2026-12-10 22:42:20	public.unix-executable	3298.60.20	launchd(8)	NULL
+/sbin/md5	-rwxr-xr-x 	502	20	1798311697	2026-12-10 22:42:20	public.unix-executable	201	md5(1)	https://github.com/apple-oss-distributions/text_cmds
+/sbin/md5sum	-rwxr-xr-x 	502	20	2633673111	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/sbin/mknod	-rwxr-xr-x 	502	20	3250531117	2026-12-10 22:42:20	public.unix-executable	487.60.2	mknod(8)	https://github.com/apple-oss-distributions/file_cmds
+/sbin/mount	-r-xr-xr-x 	502	20	2644155490	2026-12-10 22:42:20	public.unix-executable	NULL	mount(8)	https://github.com/apple-oss-distributions/diskdev_cmds
+/sbin/mount_9p	-rwxr-xr-x 	502	20	1975053513	2026-12-10 22:42:20	public.unix-executable	NULL	mount_9p(8)	NULL
+/sbin/mount_devfs	-r-xr-xr-x 	502	20	4018897999	2026-12-10 22:42:20	public.unix-executable	NULL		https://github.com/apple-oss-distributions/diskdev_cmds
+/sbin/mount_fdesc	-r-xr-xr-x 	502	20	386099035	2026-12-10 22:42:20	public.unix-executable	NULL	mount_fdesc(8)	https://github.com/apple-oss-distributions/diskdev_cmds
+/sbin/mount_nfs	-rwxr-xr-x 	502	20	1316183743	2026-12-10 22:42:20	public.unix-executable	NULL	mount_nfs(8)	https://github.com/apple-oss-distributions/NFS
+/sbin/mount_smbfs	-r-xr-xr-x 	502	20	1703708757	2026-12-10 22:42:20	public.unix-executable	NULL	mount_smbfs(8)	https://github.com/apple-oss-distributions/SMBClient
+/sbin/mount_webdav	-rwxr-xr-x 	502	20	3381277284	2026-12-10 22:42:20	public.unix-executable	NULL	mount_webdav(8)	NULL
+/sbin/mpioutil	-rwxr-xr-x 	502	20	2849836530	2026-12-10 22:42:20	public.unix-executable	NULL	mpioutil(1)	NULL
+/sbin/newfs_fskit	-r-xr-xr-x 	502	20	2690514571	2026-12-10 22:42:20	public.unix-executable	NULL	newfs_fskit(8)	https://github.com/apple-oss-distributions/diskdev_cmds
+/sbin/nfsd	-rwxr-xr-x 	502	20	2838342442	2026-12-10 22:42:20	public.unix-executable	NULL	nfsd(8)	https://github.com/apple-oss-distributions/NFS
+/sbin/nologin	-rwxr-xr-x 	502	20	795096981	2026-12-10 22:42:20	public.unix-executable	1071.40.9	nologin(5)	https://github.com/apple-oss-distributions/system_cmds
+/sbin/pfctl	-r-xr-xr-x 	502	20	132059241	2026-12-10 22:42:20	public.unix-executable	NULL	pfctl(8)	NULL
+/sbin/ping	-r-xr-xr-x 	502	20	3333231930	2026-12-10 22:42:20	public.unix-executable	NULL	ping(8)	https://github.com/apple-oss-distributions/network_cmds
+/sbin/ping6	-r-xr-xr-x 	502	20	1093179118	2026-12-10 22:42:20	public.unix-executable	NULL	ping6(8)	https://github.com/apple-oss-distributions/network_cmds
+/sbin/quotacheck	-r-xr-xr-x 	502	20	3622647674	2026-12-10 22:42:20	public.unix-executable	NULL	quotacheck(8)	https://github.com/apple-oss-distributions/diskdev_cmds
+/sbin/reboot	-rwxr-xr-x 	502	20	3472372384	2026-12-10 22:42:20	public.unix-executable	1071.40.9		https://github.com/apple-oss-distributions/system_cmds
+/sbin/route	-r-xr-xr-x 	502	20	4203445020	2026-12-10 22:42:20	public.unix-executable	NULL	route(4)	https://github.com/apple-oss-distributions/network_cmds
+/sbin/sha1	-rwxr-xr-x 	502	20	2633673111	2026-12-10 22:42:20	public.unix-executable	201	sha1(n)	NULL
+/sbin/sha1sum	-rwxr-xr-x 	502	20	2633673111	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/sbin/sha224	-rwxr-xr-x 	502	20	1798311697	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/sbin/sha224sum	-rwxr-xr-x 	502	20	2633673111	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/sbin/sha256	-rwxr-xr-x 	502	20	1798311697	2026-12-10 22:42:20	public.unix-executable	201	sha256(n)	NULL
+/sbin/sha256sum	-rwxr-xr-x 	502	20	2633673111	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/sbin/sha384	-rwxr-xr-x 	502	20	2633673111	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/sbin/sha384sum	-rwxr-xr-x 	502	20	2633673111	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/sbin/sha512	-rwxr-xr-x 	502	20	2633673111	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/sbin/sha512sum	-rwxr-xr-x 	502	20	1798311697	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/sbin/shutdown	-rwxr-xr-x 	502	20	2680134358	2026-12-10 22:42:20	public.unix-executable	1071.40.9	shutdown(8)	https://github.com/apple-oss-distributions/system_cmds
+/sbin/umount	-r-xr-xr-x 	502	20	1559087599	2026-12-10 22:42:20	public.unix-executable	NULL	umount(8)	https://github.com/apple-oss-distributions/diskdev_cmds

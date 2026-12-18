@@ -1,0 +1,19 @@
+Set User ID on Execute
+File	Hash	Owner	Description	
+/usr/bin/top	3458ada1b8677ed82639ce824b3cfed5cd68b929815c4de00e8648e35d74ec4b	0	display sorted information about processes
+/usr/bin/atq	b669e41b911e3d6238a425ccafdcd73b913a9d456622b32ff33f8e46c80ed33f	0	
+/usr/bin/crontab	d791874744f96091a97527e3c9401ca9ff48e167cfb3dde2ba049306ece6f9dc	0	maintain crontab files for individual users (V3)
+/usr/bin/atrm	b669e41b911e3d6238a425ccafdcd73b913a9d456622b32ff33f8e46c80ed33f	0	
+/usr/bin/newgrp	28dfada6d121e9fe60ea890046cff722c3ef879a14ec38acd40a3b3c02d38b04	0	change to a new group
+/usr/bin/su	4a4176d0763b0b9ac7d38876df96a15201d75f058c695f722ac3a331ca39504a	0	substitute user identity
+/usr/bin/batch	b669e41b911e3d6238a425ccafdcd73b913a9d456622b32ff33f8e46c80ed33f	0	
+/usr/bin/at	72363462958f1f75e04ed09449c3f55f10c9006ed447726acd72d726cbf5e6d7	0	queue, examine or delete jobs for later execution
+/usr/bin/quota	715387b72f1d1d6c683140c85bfa8aea89d06362df85ec4b3ee6972bcf9ad679	0	display disk usage and limits
+/usr/bin/sudo	211d90c2c1c9e790024d83f584d51e8a92eb9f0533713a8be6244926d6f29d75	0	execute a command as another user
+/usr/bin/login	c0ca3c26dd144bd29de546d18f9e86f67e841098fba8af4e90b231eb337192fa	0	log into the computer
+/usr/libexec/security_authtrampoline	4620ebd3ad33e2f1d2a601d1a6f0f1cd7d33c6ddad42c8266673fa896e69fe0a	0	Trampoline used by AuthorizationExecuteWithPrivileges from Security.framework
+/usr/libexec/authopen	e3126ffdbf12a41e8979dd3d961a529777953072040929fc46235e0992fd9f66	0	open file with authorization
+/usr/sbin/traceroute6	317e6588157ba96bc6fdc6cd5cf1a5dd8e7de6bd783dc0991051b2d8702074b9	0	print the route IPv6 packets will take to a network node
+/usr/sbin/traceroute	383dfbfd8980774914f50b9aa3fc8180cde54f91ee8b29fee0328687fa23eb49	0	print the route packets take to network host
+/bin/ps	26397554d5707e4e509108ea0f86a6e8b4a4f3fcfaf7159378c54e1882a563a7	0	process status
+/System/Library/CoreServices/RemoteManagement/ARDAgent.app/Contents/MacOS/ARDAgent	eff1ba067fdf3140597be293db4af1a46cce68e6e673c02aec1808748d70c0d8	0	Apple Remote Desktop Agent

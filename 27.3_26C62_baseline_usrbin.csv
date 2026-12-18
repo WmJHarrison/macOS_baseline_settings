@@ -1,0 +1,1314 @@
+/usr/bin
+filepath	mode	fileowner	filegroup	cksum	installdate	type	version	manpage	source
+/usr/bin/AssetCacheLocatorUtil	-rwxr-xr-x 	502	20	2035394820	2026-12-10 22:42:20	public.unix-executable	NULL	AssetCacheLocatorUtil(8)	NULL
+/usr/bin/AssetCacheManagerUtil	-rwxr-xr-x 	502	20	1032985956	2026-12-10 22:42:20	public.unix-executable	NULL	AssetCacheManagerUtil(8)	NULL
+/usr/bin/AssetCacheTetheratorUtil	-rwxr-xr-x 	502	20	1558517567	2026-12-10 22:42:20	public.unix-executable	NULL	AssetCacheTetheratorUtil(8)	NULL
+/usr/bin/DeRez	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/GetFileInfo	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/IOAccelMemory	-rwxr-xr-x 	502	20	878949546	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/IOMFBDiagnose	-rwxr-xr-x 	502	20	2694804848	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/IOMFB_FDR_Loader	-rwxr-xr-x 	502	20	2659628442	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/IOSDebug	-rwxr-xr-x 	502	20	1389630832	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/ResMerger	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/Rez	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/SafeEjectGPU	-rwxr-xr-x 	502	20	1390507653	2026-12-10 22:42:20	public.unix-executable	44	SafeEjectGPU(8)	NULL
+/usr/bin/SetFile	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/SplitForks	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/aa	-rwxr-xr-x 	502	20	2906367337	2026-12-10 22:42:20	public.unix-executable	NULL	aa(1)	NULL
+/usr/bin/actool	-rwxr-xr-x 	502	20	444577242	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/aea	-rwxr-xr-x 	502	20	954857442	2026-12-10 22:42:20	public.unix-executable	NULL	aea(1)	NULL
+/usr/bin/afclip	-rwxr-xr-x 	502	20	2483491288	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/afconvert	-rwxr-xr-x 	502	20	1245964099	2026-12-10 22:42:20	public.unix-executable	NULL	afconvert(1)	NULL
+/usr/bin/afhash	-rwxr-xr-x 	502	20	2584198517	2026-12-10 22:42:20	public.unix-executable	NULL	afhash(1)	NULL
+/usr/bin/afida	-rwxr-xr-x 	502	20	875938482	2026-12-10 22:42:20	public.unix-executable	NULL	afida(1)	NULL
+/usr/bin/afinfo	-rwxr-xr-x 	502	20	757736055	2026-12-10 22:42:20	public.unix-executable	NULL	afinfo(1)	NULL
+/usr/bin/afktool	-rwxr-xr-x 	502	20	698527548	2026-12-10 22:42:20	public.unix-executable	NULL	afktool(1)	NULL
+/usr/bin/afplay	-rwxr-xr-x 	502	20	2313437533	2026-12-10 22:42:20	public.unix-executable	NULL	afplay(1)	NULL
+/usr/bin/afscexpand	-rwxr-xr-x 	502	20	2517325738	2026-12-10 22:42:20	public.unix-executable	NULL	afscexpand(1)	NULL
+/usr/bin/agentxtrap	-rwxr-xr-x 	502	20	2531811106	2026-12-10 22:42:20	public.unix-executable	NULL	agentxtrap(1)	NULL
+/usr/bin/agvtool	-rwxr-xr-x 	502	20	444577242	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/alias	-rwxr-xr-x 	502	20	1793532981	2026-12-10 22:42:20	public.shell-script	NULL	aliases(5)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/app-sso	-rwxr-xr-x 	502	20	2728464993	2026-12-10 22:42:20	public.unix-executable	643.60.14	app-sso(1)	NULL
+/usr/bin/applesingle	-rwxr-xr-x 	502	20	216117194	2026-12-10 22:42:20	public.unix-executable	NULL	applesingle(1)	NULL
+/usr/bin/apply	-rwxr-xr-x 	502	20	3819361412	2026-12-10 22:42:20	public.unix-executable	336.40.1	apply(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/apropos	-r-xr-xr-x 	502	20	2607425890	2026-12-10 22:42:20	unknown	NULL		NULL
+/usr/bin/ar	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/arch	-rwxr-xr-x 	502	20	573859130	2026-12-10 22:42:20	public.unix-executable	1071.40.9	arch(1)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/archiveutil	-rwxr-xr-x 	502	20	386113056	2026-12-10 22:42:20	public.unix-executable	NULL	archiveutil(1)	NULL
+/usr/bin/as	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/asa	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/assetutil	-rwxr-xr-x 	502	20	3346413824	2026-12-10 22:42:20	public.unix-executable	1011.5	assetutil(1)	NULL
+/usr/bin/at	-r-sr-xr-x 	502	20	4290974948	2026-12-10 22:42:20	public.unix-executable	1071.40.9	at(1)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/atos	-rwxr-xr-x 	502	20	392541384	2026-12-10 22:42:20	public.unix-executable	64578.81.1	atos(1)	NULL
+/usr/bin/atq	-r-sr-xr-x 	502	20	3091459030	2026-12-10 22:42:20	public.unix-executable	1071.40.9		NULL
+/usr/bin/atrm	-r-sr-xr-x 	502	20	3091459030	2026-12-10 22:42:20	public.unix-executable	1071.40.9		NULL
+/usr/bin/atsutil	-rwxr-xr-x 	502	20	1617560251	2026-12-10 22:42:20	public.unix-executable	NULL	atsutil(8)	NULL
+/usr/bin/automationmodetool	-rwxr-xr-x 	502	20	3343856366	2026-12-10 22:42:20	public.unix-executable	NULL	automationmodetool(1)	NULL
+/usr/bin/automator	-rwxr-xr-x 	502	20	2234439286	2026-12-10 22:42:20	public.unix-executable	NULL	automator(1)	NULL
+/usr/bin/auvaltool	-rwxr-xr-x 	502	20	647271833	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/avbanalyse	-rwxr-xr-x 	502	20	2361647188	2026-12-10 22:42:20	public.unix-executable	NULL	avbanalyse(1)	NULL
+/usr/bin/avbcapture	-rwxr-xr-x 	502	20	1119249333	2026-12-10 22:42:20	public.unix-executable	NULL	avbcapture(1)	NULL
+/usr/bin/avbdiagnose	-rwxr-xr-x 	502	20	3494621737	2026-12-10 22:42:20	public.unix-executable	NULL	avbdiagnose(1)	NULL
+/usr/bin/avbutil	-rwxr-xr-x 	502	20	163141710	2026-12-10 22:42:20	public.unix-executable	NULL	avbutil(1)	NULL
+/usr/bin/avconvert	-rwxr-xr-x 	502	20	4091240706	2026-12-10 22:42:20	public.unix-executable	NULL	avconvert(1)	NULL
+/usr/bin/avmediainfo	-rwxr-xr-x 	502	20	1903336775	2026-12-10 22:42:20	public.unix-executable	NULL	avmediainfo(1)	NULL
+/usr/bin/avmetareadwrite	-rwxr-xr-x 	502	20	3269927452	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/awk	-rwxr-xr-x 	502	20	3379895871	2026-12-10 22:42:20	public.unix-executable	42	awk(1)	https://github.com/apple-oss-distributions/awk
+/usr/bin/b64decode	-rwxr-xr-x 	502	20	1572085320	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/usr/bin/b64encode	-rwxr-xr-x 	502	20	2239958458	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/usr/bin/banner	-rwxr-xr-x 	502	20	3051212293	2026-12-10 22:42:20	public.unix-executable	201	banner(6)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/base64	-rwxr-xr-x 	502	20	1572085320	2026-12-10 22:42:20	public.unix-executable	201	base64(n)	NULL
+/usr/bin/basename	-rwxr-xr-x 	502	20	3841508793	2026-12-10 22:42:20	public.unix-executable	336.40.1	basename(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/bashbug	-r-xr-xr-x 	502	20	1206450635	2026-12-10 22:42:20	public.shell-script	NULL	bashbug(1)	NULL
+/usr/bin/batch	-r-sr-xr-x 	502	20	3091459030	2026-12-10 22:42:20	public.unix-executable	1071.40.9		NULL
+/usr/bin/bc	-rwxr-xr-x 	502	20	882232265	2026-12-10 22:42:20	public.unix-executable	37	bc(1)	https://github.com/apple-oss-distributions/bc
+/usr/bin/bg	-rwxr-xr-x 	502	20	1793532981	2026-12-10 22:42:20	public.shell-script	NULL		NULL
+/usr/bin/binhex	-rwxr-xr-x 	502	20	189039099	2026-12-10 22:42:20	public.unix-executable	NULL	binhex.pl(1)	NULL
+/usr/bin/binhex.pl	-r-xr-xr-x 	502	20	3610818893	2026-12-10 22:42:20	public.perl-script	NULL	binhex.pl(1)	NULL
+/usr/bin/binhex5.34.pl	-r-xr-xr-x 	502	20	3610818893	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/bintrans	-rwxr-xr-x 	502	20	2239958458	2026-12-10 22:42:20	public.unix-executable	201	bintrans(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/bioutil	-rwxr-xr-x 	502	20	4211737256	2026-12-10 22:42:20	public.unix-executable	NULL	bioutil(1)	NULL
+/usr/bin/bison	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/bitesize.d	-rwxr-xr-x 	502	20	2785413119	2026-12-10 22:42:20	public.dtrace-script	NULL	bitesize.d(1m)	NULL
+/usr/bin/bm4	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/bputil	-rwxr-xr-x 	502	20	2594225713	2026-12-10 22:42:20	public.unix-executable	304.40.3	bputil(1)	NULL
+/usr/bin/brctl	-rwxr-xr-x 	502	20	765980271	2026-12-10 22:42:20	public.unix-executable	5168.60.18	brctl(1)	NULL
+/usr/bin/bsdtar	-rwxr-xr-x 	502	20	3756434517	2026-12-10 22:42:20	public.unix-executable	182.60.2		NULL
+/usr/bin/bspatch	-rwxr-xr-x 	502	20	3874236372	2026-12-10 22:42:20	public.unix-executable	NULL	bspatch(1)	NULL
+/usr/bin/btmdiagnose	-rwxr-xr-x 	502	20	1584588354	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/bundle	-r-xr-xr-x 	502	20	3728052642	2026-12-10 22:42:20	unknown	NULL	bundle(1)	https://github.com/apple-oss-distributions/ruby
+/usr/bin/bundler	-r-xr-xr-x 	502	20	76725755	2026-12-10 22:42:20	unknown	NULL		https://github.com/apple-oss-distributions/ruby
+/usr/bin/bunzip2	-rwxr-xr-x 	502	20	2680025402	2026-12-10 22:42:20	public.unix-executable	49		NULL
+/usr/bin/bzcat	-rwxr-xr-x 	502	20	2680025402	2026-12-10 22:42:20	public.unix-executable	49		NULL
+/usr/bin/bzdiff	-rwxr-xr-x 	502	20	4048025944	2026-12-10 22:42:20	public.shell-script	NULL		https://github.com/apple-oss-distributions/bzip
+/usr/bin/bzegrep	-rwxr-xr-x 	502	20	3231286624	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/usr/bin/bzfgrep	-rwxr-xr-x 	502	20	3231286624	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/usr/bin/bzgrep	-rwxr-xr-x 	502	20	3231286624	2026-12-10 22:42:20	public.unix-executable	201		https://github.com/apple-oss-distributions/bzip
+/usr/bin/bzip2	-rwxr-xr-x 	502	20	2680025402	2026-12-10 22:42:20	public.unix-executable	49	bzip2(1)	https://github.com/apple-oss-distributions/bzip
+/usr/bin/bzip2recover	-rwxr-xr-x 	502	20	3391584063	2026-12-10 22:42:20	public.unix-executable	49		NULL
+/usr/bin/bzmore	-rwxr-xr-x 	502	20	1955931330	2026-12-10 22:42:20	public.shell-script	NULL	bzmore(1)	https://github.com/apple-oss-distributions/bzip
+/usr/bin/c++	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/c++filt	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/c89	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/c99	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/caffeinate	-rwxr-xr-x 	502	20	52817437	2026-12-10 22:42:20	public.unix-executable	NULL	caffeinate(8)	https://github.com/apple-oss-distributions/PowerManagement
+/usr/bin/cal	-r-xr-xr-x 	502	20	3897257974	2026-12-10 22:42:20	public.unix-executable	47	cal(1)	NULL
+/usr/bin/calendar	-r-xr-xr-x 	502	20	391964428	2026-12-10 22:42:20	public.unix-executable	47	calendar(1)	https://github.com/apple-oss-distributions/misc_cmds
+/usr/bin/cancel	-r-xr-xr-x 	502	20	351437011	2026-12-10 22:42:20	public.unix-executable	NULL	cancel(1)	https://github.com/apple-oss-distributions/cups
+/usr/bin/cap_mkdb	-rwxr-xr-x 	502	20	1602945003	2026-12-10 22:42:20	public.unix-executable	241.40.1	cap_mkdb(1)	https://github.com/apple-oss-distributions/adv_cmds
+/usr/bin/cc	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/cd	-rwxr-xr-x 	502	20	1793532981	2026-12-10 22:42:20	public.shell-script	NULL	cd(ntcl)	NULL
+/usr/bin/certtool	-rwxr-xr-x 	502	20	2879720821	2026-12-10 22:42:20	public.unix-executable	55122.40.1	certtool(1)	https://github.com/apple-oss-distributions/security_certtool
+/usr/bin/chflags	-rwxr-xr-x 	502	20	578837830	2026-12-10 22:42:20	public.unix-executable	487.60.2	chflags(1)	https://github.com/apple-oss-distributions/file_cmds
+/usr/bin/chfn	-rwxr-xr-x 	502	20	536018091	2026-12-10 22:42:20	public.unix-executable	1071.40.9		NULL
+/usr/bin/chgrp	-rwxr-xr-x 	502	20	3815410873	2026-12-10 22:42:20	public.unix-executable	487.60.2	chgrp(1)	NULL
+/usr/bin/chpass	-rwxr-xr-x 	502	20	2039616678	2026-12-10 22:42:20	public.unix-executable	1071.40.9	chpass(1)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/chsh	-rwxr-xr-x 	502	20	2445455856	2026-12-10 22:42:20	public.unix-executable	1071.40.9		NULL
+/usr/bin/cksum	-rwxr-xr-x 	502	20	327812924	2026-12-10 22:42:20	public.unix-executable	487.60.2	cksum(1)	https://github.com/apple-oss-distributions/file_cmds
+/usr/bin/clang	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/clang++	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/clangd	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/clear	-rwxr-xr-x 	502	20	3455693809	2026-12-10 22:42:20	public.unix-executable	85	clear(1)	https://github.com/apple-oss-distributions/ncurses
+/usr/bin/cmp	-rwxr-xr-x 	502	20	2414428290	2026-12-10 22:42:20	public.unix-executable	79	cmp(1)	https://github.com/apple-oss-distributions/patch_cmds
+/usr/bin/cmpdylib	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/codecctl	-rwxr-xr-x 	502	20	3409932683	2026-12-10 22:42:20	public.unix-executable	620.3		NULL
+/usr/bin/codesign	-rwxr-xr-x 	502	20	1397699210	2026-12-10 22:42:20	public.unix-executable	135.40.5	codesign(1)	NULL
+/usr/bin/codesign_allocate	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/col	-rwxr-xr-x 	502	20	2101677159	2026-12-10 22:42:20	public.unix-executable	201	col(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/colrm	-rwxr-xr-x 	502	20	3360816956	2026-12-10 22:42:20	public.unix-executable	201	colrm(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/column	-rwxr-xr-x 	502	20	2305130884	2026-12-10 22:42:20	public.unix-executable	201	column(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/comm	-rwxr-xr-x 	502	20	501055772	2026-12-10 22:42:20	public.unix-executable	201	comm(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/command	-rwxr-xr-x 	502	20	1793532981	2026-12-10 22:42:20	public.shell-script	NULL		https://github.com/apple-oss-distributions/adv_cmds
+adv_cmds
+adv_cmds
+adv_cmds
+adv_cmds
+adv_cmds
+adv_cmds
+adv_cmds
+adv_cmds
+adv_cmds
+adv_cmds
+adv_cmds
+adv_cmds
+adv_cmds
+adv_cmds
+apr
+awk
+bash
+basic_cmds
+basic_cmds
+bc
+bless
+bzip
+bzip
+bzip
+bzip
+configd
+configd
+cron
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+cups
+curl
+diskdev_cmds
+diskdev_cmds
+diskdev_cmds
+diskdev_cmds
+diskdev_cmds
+diskdev_cmds
+diskdev_cmds
+diskdev_cmds
+diskdev_cmds
+diskdev_cmds
+diskdev_cmds
+diskdev_cmds
+diskdev_cmds
+diskdev_cmds
+diskdev_cmds
+diskdev_cmds
+diskdev_cmds
+diskdev_cmds
+doc_cmds
+dtrace
+dtrace
+dtrace
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file_cmds
+file
+gpt
+gssd
+hfs
+hfs
+kext_tools
+kext_tools
+kext_tools
+kext_tools
+kext_tools
+kext_tools
+kext_tools
+kext_tools
+ksh
+less
+lsof
+mail_cmds
+mail_cmds
+man
+man
+man
+mDNSResponder
+misc_cmds
+misc_cmds
+misc_cmds
+misc_cmds
+misc_cmds
+ncurses
+ncurses
+ncurses
+ncurses
+ncurses
+netcat
+network_cmds
+network_cmds
+network_cmds
+network_cmds
+network_cmds
+network_cmds
+network_cmds
+network_cmds
+network_cmds
+network_cmds
+network_cmds
+network_cmds
+network_cmds
+NFS
+NFS
+NFS
+NFS
+NFS
+NFS
+NFS
+NFS
+NFS
+ntfs
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenLDAP
+OpenSSH
+OpenSSH
+OpenSSH
+OpenSSH
+OpenSSH
+OpenSSH
+patch_cmds
+patch_cmds
+patch_cmds
+patch_cmds
+patch_cmds
+patch_cmds
+pdisk
+perl
+postfix
+postfix
+postfix
+postfix
+postfix
+postfix
+postfix
+postfix
+postfix
+postfix
+postfix
+postfix
+postfix
+postfix
+postfix
+PowerManagement
+PowerManagement
+python
+remote_cmds
+remote_cmds
+remote_cmds
+remote_cmds
+rsync
+ruby
+ruby
+ruby
+ruby
+ruby
+ruby
+ruby
+ruby
+screen
+security_certtool
+security_crlrefresh
+security_ocspd
+security_systemkeychain
+Security
+Security
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+shell_cmds
+SMBClient
+SMBClient
+SMBClient
+ssh-copy-id
+sudo
+sudo
+syslog
+syslog
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+system_cmds
+tcl
+tcl
+tcl
+tcpdump
+tcsh
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+text_cmds
+tidy
+top
+tsch
+uucp
+uucp
+uucp
+uucp
+uucp
+uucp
+uucp
+uucp
+uucp
+uucp
+uucp
+uucp
+uucp
+vim
+vim
+vim
+vim
+xar
+xar
+zip
+zip
+zip
+zip
+zip
+zsh
+/usr/bin/compress	-rwxr-xr-x 	502	20	1365804526	2026-12-10 22:42:20	public.unix-executable	487.60.2	compress(1)	https://github.com/apple-oss-distributions/file_cmds
+/usr/bin/compression_tool	-rwxr-xr-x 	502	20	2281140991	2026-12-10 22:42:20	public.unix-executable	NULL	compression_tool(1)	NULL
+/usr/bin/config_data	-r-xr-xr-x 	502	20	3839563230	2026-12-10 22:42:20	unknown	NULL	config_data(1)	NULL
+/usr/bin/config_data5.34	-r-xr-xr-x 	502	20	3839563230	2026-12-10 22:42:20	unknown			NULL
+/usr/bin/corelist	-rwxr-xr-x 	502	20	2027861086	2026-12-10 22:42:20	public.perl-script	NULL	corelist(1)	NULL
+/usr/bin/corelist5.34	-rwxr-xr-x 	502	20	2027861086	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/cpan	-rwxr-xr-x 	502	20	2611760929	2026-12-10 22:42:20	public.perl-script	NULL	cpan(1)	NULL
+/usr/bin/cpan5.34	-rwxr-xr-x 	502	20	2611760929	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/cpio	-rwxr-xr-x 	502	20	317859608	2026-12-10 22:42:20	public.unix-executable	182.60.2	cpio(1)	NULL
+/usr/bin/cpp	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/cpu_profiler.d	-rwxr-xr-x 	502	20	379992851	2026-12-10 22:42:20	public.dtrace-script	NULL		NULL
+/usr/bin/cpuctl	-rwxr-xr-x 	502	20	1902531143	2026-12-10 22:42:20	public.unix-executable	1071.40.9	cpuctl(8)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/cpuwalk.d	-rwxr-xr-x 	502	20	1028691942	2026-12-10 22:42:20	public.dtrace-script	NULL	cpuwalk.d(1m)	NULL
+/usr/bin/crc32	-r-xr-xr-x 	502	20	3376000334	2026-12-10 22:42:20	public.perl-script	NULL	crc32(n)	NULL
+/usr/bin/crc325.34	-r-xr-xr-x 	502	20	3376000334	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/creatbyproc.d	-rwxr-xr-x 	502	20	3894406630	2026-12-10 22:42:20	public.dtrace-script	NULL	creatbyproc.d(1m)	NULL
+/usr/bin/crlrefresh	-rwxr-xr-x 	502	20	1285119154	2026-12-10 22:42:20	public.unix-executable	55103	crlrefresh(1)	https://github.com/apple-oss-distributions/security_crlrefresh
+/usr/bin/crontab	-rwsr-xr-x 	502	20	1084317414	2026-12-10 22:42:20	public.unix-executable	54	crontab(1)	NULL
+/usr/bin/csfdiagnose	-rwxr-xr-x 	502	20	1875968167	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/bin/csplit	-rwxr-xr-x 	502	20	1555360280	2026-12-10 22:42:20	public.unix-executable	201	csplit(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/csreq	-rwxr-xr-x 	502	20	3979381915	2026-12-10 22:42:20	public.unix-executable	135.40.5	csreq(1)	NULL
+/usr/bin/csrutil	-rwxr-xr-x 	502	20	2950891798	2026-12-10 22:42:20	public.unix-executable	NULL	csrutil(8)	NULL
+/usr/bin/ctags	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/ctf_insert	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/cu	-r-xr-xr-x 	502	20	2126119641	2026-12-10 22:42:20	public.unix-executable	NULL	cu(1)	https://github.com/apple-oss-distributions/uucp
+/usr/bin/cups-config	-r-xr-xr-x 	502	20	4214695710	2026-12-10 22:42:20	public.shell-script	NULL	cups-config(1)	https://github.com/apple-oss-distributions/cups
+/usr/bin/cupstestppd	-r-xr-xr-x 	502	20	2659626544	2026-12-10 22:42:20	public.unix-executable	NULL	cupstestppd(1)	NULL
+/usr/bin/curl	-rwxr-xr-x 	502	20	4101812044	2026-12-10 22:42:20	public.unix-executable	168.61.1	curl(1)	https://github.com/apple-oss-distributions/curl
+/usr/bin/curl-config	-rwxr-xr-x 	502	20	2930163567	2026-12-10 22:42:20	public.shell-script	NULL	curl-config(1)	NULL
+/usr/bin/curlinfo	-rwxr-xr-x 	502	20	1629211817	2026-12-10 22:42:20	public.unix-executable	168.61.1		NULL
+/usr/bin/cut	-rwxr-xr-x 	502	20	4239134934	2026-12-10 22:42:20	public.unix-executable	201	cut(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/dappprof	-rwxr-xr-x 	502	20	387645630	2026-12-10 22:42:20	public.shell-script	NULL	dappprof(1m)	NULL
+/usr/bin/dapptrace	-rwxr-xr-x 	502	20	3686457917	2026-12-10 22:42:20	public.shell-script	NULL	dapptrace(1m)	NULL
+/usr/bin/db_archive	-r-xr-xr-x 	502	20	2412756887	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/db_checkpoint	-r-xr-xr-x 	502	20	3807557208	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/db_codegen	-r-xr-xr-x 	502	20	1067781526	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/db_deadlock	-r-xr-xr-x 	502	20	3359005447	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/db_dump	-r-xr-xr-x 	502	20	3841763985	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/db_hotbackup	-r-xr-xr-x 	502	20	4259877066	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/db_load	-r-xr-xr-x 	502	20	1621942598	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/db_printlog	-r-xr-xr-x 	502	20	2376525298	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/db_recover	-r-xr-xr-x 	502	20	1354334208	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/db_stat	-r-xr-xr-x 	502	20	3670660326	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/db_upgrade	-r-xr-xr-x 	502	20	2131515680	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/db_verify	-r-xr-xr-x 	502	20	911362160	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/dbicadmin	-r-xr-xr-x 	502	20	1699005392	2026-12-10 22:42:20	unknown	NULL	dbicadmin(1)	NULL
+/usr/bin/dbicadmin5.34	-r-xr-xr-x 	502	20	1699005392	2026-12-10 22:42:20	unknown			NULL
+/usr/bin/dbilogstrip	-r-xr-xr-x 	502	20	651775093	2026-12-10 22:42:20	public.perl-script	NULL	dbilogstrip(1)	NULL
+/usr/bin/dbilogstrip5.34	-r-xr-xr-x 	502	20	651775093	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/dbiprof	-r-xr-xr-x 	502	20	2066908004	2026-12-10 22:42:20	public.perl-script	NULL	dbiprof(1)	NULL
+/usr/bin/dbiprof5.34	-r-xr-xr-x 	502	20	2066908004	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/dbiproxy	-r-xr-xr-x 	502	20	3302723674	2026-12-10 22:42:20	public.perl-script	NULL	dbiproxy(1)	NULL
+/usr/bin/dbiproxy5.34	-r-xr-xr-x 	502	20	3302723674	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/dc	-rwxr-xr-x 	502	20	3693442029	2026-12-10 22:42:20	public.unix-executable	37	dc(1)	NULL
+/usr/bin/dddiagnose	-rwxr-xr-x 	502	20	581891891	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/debinhex.pl	-r-xr-xr-x 	502	20	1966675664	2026-12-10 22:42:20	public.perl-script	NULL	debinhex.pl(1)	NULL
+/usr/bin/debinhex5.34.pl	-r-xr-xr-x 	502	20	1966675664	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/defaults	-rwxr-xr-x 	502	20	3414387545	2026-12-10 22:42:20	public.unix-executable	5027.2.9	defaults(1)	NULL
+/usr/bin/delv	-rwxr-xr-x 	502	20	3681289135	2026-12-10 22:42:20	public.unix-executable	NULL	delv(1)	NULL
+/usr/bin/demandoc	-r-xr-xr-x 	502	20	4127367610	2026-12-10 22:42:20	public.unix-executable	NULL	demandoc(1)	NULL
+/usr/bin/derq	-rwxr-xr-x 	502	20	2433938954	2026-12-10 22:42:20	public.unix-executable	NULL	derq(1)	NULL
+/usr/bin/desdp	-rwxr-xr-x 	502	20	444577242	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/devicectl	-rwxr-xr-x 	502	20	2903107885	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/devmodectl	-rwxr-xr-x 	502	20	983917441	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/diff	-rwxr-xr-x 	502	20	389413844	2026-12-10 22:42:20	public.unix-executable	79	diff(1)	https://github.com/apple-oss-distributions/patch_cmds
+/usr/bin/diff3	-rwxr-xr-x 	502	20	922493428	2026-12-10 22:42:20	public.unix-executable	79	diff3(1)	https://github.com/apple-oss-distributions/patch_cmds
+/usr/bin/diffstat	-rwxr-xr-x 	502	20	2462409485	2026-12-10 22:42:20	public.unix-executable	79	diffstat(1)	https://github.com/apple-oss-distributions/patch_cmds
+/usr/bin/dig	-rwxr-xr-x 	502	20	3305461448	2026-12-10 22:42:20	public.unix-executable	NULL	dig(1)	NULL
+/usr/bin/dirname	-rwxr-xr-x 	502	20	624962892	2026-12-10 22:42:20	public.unix-executable	336.40.1		https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/dispqlen.d	-rwxr-xr-x 	502	20	1017198540	2026-12-10 22:42:20	public.dtrace-script	NULL	dispqlen.d(1m)	NULL
+/usr/bin/dist_package_tool	-rwxr-xr-x 	502	20	4034059758	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/ditto	-rwxr-xr-x 	502	20	2562090168	2026-12-10 22:42:20	public.unix-executable	NULL	ditto(1)	NULL
+/usr/bin/dmc	-rwxr-xr-x 	502	20	4259603861	2026-12-10 22:42:20	public.unix-executable	NULL	dmc(1)	NULL
+/usr/bin/dns-sd	-rwxr-xr-x 	502	20	3121869067	2026-12-10 22:42:20	public.unix-executable	NULL	dns-sd(1)	NULL
+/usr/bin/drutil	-rwxr-xr-x 	502	20	1097472930	2026-12-10 22:42:20	public.unix-executable	NULL	drutil(1)	NULL
+/usr/bin/dscacheutil	-rwxr-xr-x 	502	20	397519510	2026-12-10 22:42:20	public.unix-executable	191	dscacheutil(1)	NULL
+/usr/bin/dscl	-rwxr-xr-x 	502	20	3027402440	2026-12-10 22:42:20	public.unix-executable	191	dscl(1)	NULL
+/usr/bin/dserr	-rwxr-xr-x 	502	20	2937584139	2026-12-10 22:42:20	public.unix-executable	191	dserr(8)	NULL
+/usr/bin/dsexport	-rwxr-xr-x 	502	20	1893899051	2026-12-10 22:42:20	public.unix-executable	NULL	dsexport(1)	NULL
+/usr/bin/dsimport	-rwxr-xr-x 	502	20	303039271	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/dsmemberutil	-rwxr-xr-x 	502	20	2982171292	2026-12-10 22:42:20	public.unix-executable	191	dsmemberutil(1)	NULL
+/usr/bin/dsymutil	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/dtruss	-rwxr-xr-x 	502	20	2714934223	2026-12-10 22:42:20	public.shell-script	NULL	dtruss(1m)	NULL
+/usr/bin/du	-rwxr-xr-x 	502	20	309322165	2026-12-10 22:42:20	public.unix-executable	487.60.2	du(1)	https://github.com/apple-oss-distributions/file_cmds
+/usr/bin/dwarfdump	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/dyld_info	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL	dyld_info(1)	NULL
+/usr/bin/dyld_usage	-rwxr-xr-x 	502	20	3216107713	2026-12-10 22:42:20	public.unix-executable	27200.1	dyld_usage(1)	NULL
+/usr/bin/egrep	-rwxr-xr-x 	502	20	1248214366	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/usr/bin/enc2xs	-rwxr-xr-x 	502	20	3958094867	2026-12-10 22:42:20	public.perl-script	NULL	enc2xs(1)	NULL
+/usr/bin/enc2xs5.34	-rwxr-xr-x 	502	20	3958094867	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/encguess	-rwxr-xr-x 	502	20	118368073	2026-12-10 22:42:20	public.perl-script	NULL	encguess(1)	NULL
+/usr/bin/encguess5.34	-rwxr-xr-x 	502	20	118368073	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/encode_keychange	-rwxr-xr-x 	502	20	664674316	2026-12-10 22:42:20	public.unix-executable	NULL	encode_keychange(1)	NULL
+/usr/bin/env	-rwxr-xr-x 	502	20	1460745062	2026-12-10 22:42:20	public.unix-executable	336.40.1	env(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/erb	-r-xr-xr-x 	502	20	1581527151	2026-12-10 22:42:20	unknown	NULL	erb(1)	https://github.com/apple-oss-distributions/ruby
+/usr/bin/errinfo	-rwxr-xr-x 	502	20	2053596082	2026-12-10 22:42:20	public.perl-script	NULL	errinfo(1m)	NULL
+/usr/bin/eslogger	-rwxr-xr-x 	502	20	1040623071	2026-12-10 22:42:20	public.unix-executable	NULL	eslogger(1)	NULL
+/usr/bin/execsnoop	-rwxr-xr-x 	502	20	50351494	2026-12-10 22:42:20	public.shell-script	NULL	execsnoop(1m)	NULL
+/usr/bin/expand	-rwxr-xr-x 	502	20	3562940907	2026-12-10 22:42:20	public.unix-executable	201	expand(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/expect	-r-xr-xr-x 	502	20	3188892921	2026-12-10 22:42:20	public.unix-executable	NULL	expect(1)	NULL
+/usr/bin/eyapp	-r-xr-xr-x 	502	20	1013119763	2026-12-10 22:42:20	public.perl-script	NULL	eyapp(1)	NULL
+/usr/bin/eyapp5.34	-r-xr-xr-x 	502	20	1013119763	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/false	-rwxr-xr-x 	502	20	275187187	2026-12-10 22:42:20	public.unix-executable	336.40.1	false(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/fc	-rwxr-xr-x 	502	20	1793532981	2026-12-10 22:42:20	public.shell-script	NULL		NULL
+/usr/bin/fddist	-rwxr-xr-x 	502	20	697209869	2026-12-10 22:42:20	public.shell-script	NULL	fddist(1m)	NULL
+/usr/bin/fdesetup	-rwxr-xr-x 	502	20	1802122081	2026-12-10 22:42:20	public.unix-executable	NULL	fdesetup(8)	NULL
+/usr/bin/fg	-rwxr-xr-x 	502	20	1793532981	2026-12-10 22:42:20	public.shell-script	NULL		NULL
+/usr/bin/fgrep	-rwxr-xr-x 	502	20	1248214366	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/usr/bin/file	-rwxr-xr-x 	502	20	1122923492	2026-12-10 22:42:20	public.unix-executable	110.40.2	file(1)	https://github.com/apple-oss-distributions/file
+/usr/bin/filebyproc.d	-rwxr-xr-x 	502	20	557062129	2026-12-10 22:42:20	public.dtrace-script	NULL	filebyproc.d(1m)	NULL
+/usr/bin/fileproviderctl	-rwxr-xr-x 	502	20	764644300	2026-12-10 22:42:20	public.unix-executable	4838.60.56	fileproviderctl(1)	NULL
+/usr/bin/filtercalltree	-rwxr-xr-x 	502	20	2346068695	2026-12-10 22:42:20	public.unix-executable	64578.81.1	filtercalltree(1)	NULL
+/usr/bin/find	-rwxr-xr-x 	502	20	2718324695	2026-12-10 22:42:20	public.unix-executable	336.40.1	find(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/findrule	-r-xr-xr-x 	502	20	3945354370	2026-12-10 22:42:20	public.perl-script	NULL	findrule(1)	NULL
+/usr/bin/findrule5.34	-r-xr-xr-x 	502	20	3945354370	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/finger	-rwxr-xr-x 	502	20	1051763523	2026-12-10 22:42:20	public.unix-executable	241.40.1	finger(1)	https://github.com/apple-oss-distributions/adv_cmds
+/usr/bin/fixproc	-rwxr-xr-x 	502	20	1269684995	2026-12-10 22:42:20	public.perl-script	NULL	fixproc(1)	NULL
+/usr/bin/flex	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/flex++	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/fm	-rwxr-xr-x 	502	20	3148616246	2026-12-10 22:42:20	public.unix-executable	2.2.12.2	fm(1)	NULL
+/usr/bin/fmt	-rwxr-xr-x 	502	20	360263282	2026-12-10 22:42:20	public.unix-executable	201	fmt(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/fold	-rwxr-xr-x 	502	20	1170025743	2026-12-10 22:42:20	public.unix-executable	201	fold(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/footprint	-rwxr-xr-x 	502	20	1980366662	2026-12-10 22:42:20	public.unix-executable	NULL	footprint(1)	NULL
+/usr/bin/fping	-rwxr-xr-x 	502	20	2464329272	2026-12-10 22:42:20	public.unix-executable	NULL	fping(8)	NULL
+/usr/bin/fs_usage	-rwxr-xr-x 	502	20	3879913349	2026-12-10 22:42:20	public.unix-executable	1071.40.9	fs_usage(1)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/funzip	-rwxr-xr-x 	502	20	3344784231	2026-12-10 22:42:20	public.unix-executable	NULL	funzip(1)	NULL
+/usr/bin/fuser	-r-xr-xr-x 	502	20	1258353541	2026-12-10 22:42:20	public.perl-script	in	fuser(1)	https://github.com/apple-oss-distributions/diskdev_cmds
+/usr/bin/g++	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/gatherheaderdoc	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/gcc	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/gcore	-rwxr-xr-x 	502	20	3149822554	2026-12-10 22:42:20	public.unix-executable	1071.40.9	gcore(1)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/gcov	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/gem	-r-xr-xr-x 	502	20	86802130	2026-12-10 22:42:20	unknown	NULL	gem(1)	https://github.com/apple-oss-distributions/ruby
+/usr/bin/gen_bridge_metadata	-r-xr-xr-x 	502	20	2920324064	2026-12-10 22:42:20	public.ruby-script	NULL	gen_bridge_metadata(1)	NULL
+/usr/bin/gencat	-rwxr-xr-x 	502	20	411967343	2026-12-10 22:42:20	public.unix-executable	241.40.1	gencat(1)	https://github.com/apple-oss-distributions/adv_cmds
+/usr/bin/genstrings	-rwxr-xr-x 	502	20	444577242	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/getconf	-rwxr-xr-x 	502	20	2667734196	2026-12-10 22:42:20	public.unix-executable	1071.40.9	getconf(1)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/getopt	-rwxr-xr-x 	502	20	3391355243	2026-12-10 22:42:20	public.unix-executable	336.40.1	getopt(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/getopts	-rwxr-xr-x 	502	20	1793532981	2026-12-10 22:42:20	public.shell-script	NULL		NULL
+/usr/bin/git	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/git-receive-pack	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/git-shell	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/git-upload-archive	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/git-upload-pack	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/gktool	-rwxr-xr-x 	502	20	1988189176	2026-12-10 22:42:20	public.unix-executable	823.60.4	gktool(8)	NULL
+/usr/bin/gm4	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/gnumake	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/gperf	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/gpucapture	-rwxr-xr-x 	502	20	55075634	2026-12-10 22:42:20	public.unix-executable	2027.2.5	gpucapture(1)	NULL
+/usr/bin/gpudebug	-rwxr-xr-x 	502	20	1228626414	2026-12-10 22:42:20	public.unix-executable	2027.2.5	gpudebug(1)	NULL
+/usr/bin/grep	-rwxr-xr-x 	502	20	1248214366	2026-12-10 22:42:20	public.unix-executable	201	grep(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/groups	-rwxr-xr-x 	502	20	46061187	2026-12-10 22:42:20	public.unix-executable	336.40.1	groups(1)	NULL
+/usr/bin/gunzip	-rwxr-xr-x 	502	20	1348072329	2026-12-10 22:42:20	public.unix-executable	487.60.2		NULL
+/usr/bin/gzcat	-rwxr-xr-x 	502	20	1348072329	2026-12-10 22:42:20	public.unix-executable	487.60.2		NULL
+/usr/bin/gzexe	-rwxr-xr-x 	502	20	2971643413	2026-12-10 22:42:20	public.shell-script	NULL	gzexe(1)	NULL
+/usr/bin/gzip	-rwxr-xr-x 	502	20	3995111078	2026-12-10 22:42:20	public.unix-executable	487.60.2	gzip(1)	https://github.com/apple-oss-distributions/file_cmds
+/usr/bin/h2ph	-rwxr-xr-x 	502	20	3494753569	2026-12-10 22:42:20	public.perl-script	NULL	h2ph(1)	NULL
+/usr/bin/h2ph5.34	-rwxr-xr-x 	502	20	3494753569	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/h2xs	-rwxr-xr-x 	502	20	216414578	2026-12-10 22:42:20	public.perl-script	NULL	h2xs(1)	NULL
+/usr/bin/h2xs5.34	-rwxr-xr-x 	502	20	216414578	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/hash	-rwxr-xr-x 	502	20	1793532981	2026-12-10 22:42:20	public.shell-script	NULL		NULL
+/usr/bin/hdid	-rwxr-xr-x 	502	20	1462428095	2026-12-10 22:42:20	public.unix-executable	NULL	hdid(8)	NULL
+/usr/bin/hdiutil	-rwxr-xr-x 	502	20	3102099270	2026-12-10 22:42:20	public.unix-executable	NULL	hdiutil(1)	NULL
+/usr/bin/hdxml2manxml	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/head	-rwxr-xr-x 	502	20	33920150	2026-12-10 22:42:20	public.unix-executable	201	head(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/headerdoc2html	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/heap	-rwxr-xr-x 	502	20	550335199	2026-12-10 22:42:20	public.unix-executable	64578.81.1	heap(1)	NULL
+/usr/bin/hexdump	-rwxr-xr-x 	502	20	896650255	2026-12-10 22:42:20	public.unix-executable	336.40.1	hexdump(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/hidutil	-rwxr-xr-x 	502	20	904383038	2026-12-10 22:42:20	public.unix-executable	NULL	hidutil(1)	NULL
+/usr/bin/hiutil	-rwxr-xr-x 	502	20	3185614885	2026-12-10 22:42:20	public.unix-executable	NULL	hiutil(1)	NULL
+/usr/bin/host	-rwxr-xr-x 	502	20	785253577	2026-12-10 22:42:20	public.unix-executable	NULL	host(1)	NULL
+/usr/bin/hostinfo	-rwxr-xr-x 	502	20	1502405716	2026-12-10 22:42:20	public.unix-executable	1071.40.9	hostinfo(8)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/hotspot.d	-rwxr-xr-x 	502	20	4167124387	2026-12-10 22:42:20	public.dtrace-script	NULL	hotspot.d(1m)	NULL
+/usr/bin/hpmdiagnose	-rwxr-xr-x 	502	20	3874759051	2026-12-10 22:42:20	public.unix-executable	NULL	hpmdiagnose(1)	NULL
+/usr/bin/htmltree	-r-xr-xr-x 	502	20	2484785735	2026-12-10 22:42:20	unknown	NULL	htmltree(1)	NULL
+/usr/bin/htmltree5.34	-r-xr-xr-x 	502	20	2484785735	2026-12-10 22:42:20	unknown			NULL
+/usr/bin/ibtool	-rwxr-xr-x 	502	20	444577242	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/ibv_ctl	-rwxr-xr-x 	502	20	1014463523	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/ibv_devices	-rwxr-xr-x 	502	20	1424136273	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/ibv_devinfo	-rwxr-xr-x 	502	20	4032589418	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/ibv_uc_pingpong	-rwxr-xr-x 	502	20	1397089167	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/iconutil	-rwxr-xr-x 	502	20	2580595872	2026-12-10 22:42:20	public.unix-executable	NULL	iconutil(1)	NULL
+/usr/bin/iconv	-rwxr-xr-x 	502	20	1475657186	2026-12-10 22:42:20	public.unix-executable	NULL	iconv(1)	NULL
+/usr/bin/ictool	-rwxr-xr-x 	502	20	444577242	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/id	-rwxr-xr-x 	502	20	2972020357	2026-12-10 22:42:20	public.unix-executable	336.40.1	id(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/imptrace	-rwxr-xr-x 	502	20	2054400242	2026-12-10 22:42:20	public.bash-script	NULL	imptrace(1)	NULL
+/usr/bin/indent	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/infocmp	-rwxr-xr-x 	502	20	3940068704	2026-12-10 22:42:20	public.unix-executable	85	infocmp(1m)	NULL
+/usr/bin/install	-rwxr-xr-x 	502	20	1909028981	2026-12-10 22:42:20	public.unix-executable	487.60.2	install(1)	https://github.com/apple-oss-distributions/file_cmds
+/usr/bin/install_name_tool	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/instmodsh	-rwxr-xr-x 	502	20	2824555690	2026-12-10 22:42:20	public.perl-script	NULL	instmodsh(1)	NULL
+/usr/bin/instmodsh5.34	-rwxr-xr-x 	502	20	2824555690	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/iofile.d	-rwxr-xr-x 	502	20	3547497481	2026-12-10 22:42:20	public.dtrace-script	NULL	iofile.d(1m)	NULL
+/usr/bin/iofileb.d	-rwxr-xr-x 	502	20	3657854879	2026-12-10 22:42:20	public.dtrace-script	NULL	iofileb.d(1m)	NULL
+/usr/bin/iopattern	-rwxr-xr-x 	502	20	4140267876	2026-12-10 22:42:20	public.bash-script	NULL	iopattern(1m)	NULL
+/usr/bin/iopending	-rwxr-xr-x 	502	20	352073175	2026-12-10 22:42:20	public.shell-script	NULL	iopending(1m)	NULL
+/usr/bin/iosnoop	-rwxr-xr-x 	502	20	2965099363	2026-12-10 22:42:20	public.shell-script	NULL	iosnoop(1m)	NULL
+/usr/bin/iotop	-rwxr-xr-x 	502	20	4072934925	2026-12-10 22:42:20	public.shell-script	NULL	iotop(1m)	NULL
+/usr/bin/ip2cc	-r-xr-xr-x 	502	20	1730625559	2026-12-10 22:42:20	public.perl-script	NULL	ip2cc(1)	NULL
+/usr/bin/ip2cc5.34	-r-xr-xr-x 	502	20	1730625559	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/ipcount	-r-xr-xr-x 	502	20	2422590443	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/ipcount5.34	-r-xr-xr-x 	502	20	2422590443	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/ipcrm	-rwxr-xr-x 	502	20	686540487	2026-12-10 22:42:20	public.unix-executable	487.60.2	ipcrm(1)	https://github.com/apple-oss-distributions/file_cmds
+/usr/bin/ipcs	-rwxr-xr-x 	502	20	3438858752	2026-12-10 22:42:20	public.unix-executable	487.60.2	ipcs(1)	https://github.com/apple-oss-distributions/file_cmds
+/usr/bin/iperf3-darwin	-rwxr-xr-x 	502	20	1125863624	2026-12-10 22:42:20	public.unix-executable	NULL	iperf3-darwin(1)	NULL
+/usr/bin/ippeveprinter	-r-xr-xr-x 	502	20	1413962640	2026-12-10 22:42:20	public.unix-executable	NULL	ippeveprinter(1)	https://github.com/apple-oss-distributions/cups
+/usr/bin/ippfind	-r-xr-xr-x 	502	20	426166307	2026-12-10 22:42:20	public.unix-executable	NULL	ippfind(1)	https://github.com/apple-oss-distributions/cups
+/usr/bin/ipptool	-r-xr-xr-x 	502	20	2614028028	2026-12-10 22:42:20	public.unix-executable	NULL	ipptool(1)	https://github.com/apple-oss-distributions/cups
+/usr/bin/iptab	-r-xr-xr-x 	502	20	2886945620	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/iptab5.34	-r-xr-xr-x 	502	20	2886945620	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/irb	-r-xr-xr-x 	502	20	1476581261	2026-12-10 22:42:20	unknown	NULL	irb(1)	https://github.com/apple-oss-distributions/ruby
+/usr/bin/jar	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jarsigner	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/java	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326	javascript(n)	NULL
+/usr/bin/javac	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/javadoc	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/javap	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/javaws	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jcmd	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jconsole	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jcontrol	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jdb	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jdeps	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jhsdb	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jimage	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jinfo	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jjs	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jlink	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jmap	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jobs	-rwxr-xr-x 	502	20	1793532981	2026-12-10 22:42:20	public.shell-script	NULL		NULL
+/usr/bin/join	-rwxr-xr-x 	502	20	554643018	2026-12-10 22:42:20	public.unix-executable	201	join(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/jot	-rwxr-xr-x 	502	20	1665309752	2026-12-10 22:42:20	public.unix-executable	336.40.1	jot(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/jpackage	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jps	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jq	-rwxr-xr-x 	502	20	1976770885	2026-12-10 22:42:20	public.unix-executable	201	jq(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/jrunscript	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jshell	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/json_pp	-rwxr-xr-x 	502	20	1754136354	2026-12-10 22:42:20	public.perl-script	NULL	json_pp(1)	NULL
+/usr/bin/json_pp5.34	-rwxr-xr-x 	502	20	1754136354	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/json_xs	-r-xr-xr-x 	502	20	2710962496	2026-12-10 22:42:20	public.perl-script	NULL	json_xs(1)	NULL
+/usr/bin/json_xs5.34	-r-xr-xr-x 	502	20	2710962496	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/jstack	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jstat	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/jstatd	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/kcc	-rwxr-xr-x 	502	20	1169744917	2026-12-10 22:42:20	public.unix-executable	725.60.2	kcc(1)	NULL
+/usr/bin/kdestroy	-rwxr-xr-x 	502	20	3453037951	2026-12-10 22:42:20	public.unix-executable	725.60.2	kdestroy(1)	NULL
+/usr/bin/kextutil	-rwxr-xr-x 	502	20	2431969988	2026-12-10 22:42:20	public.unix-executable	NULL	kextutil(8)	https://github.com/apple-oss-distributions/kext_tools
+/usr/bin/keychain-access	-rwxr-xr-x 	502	20	2203694827	2026-12-10 22:42:20	public.shell-script	NULL		NULL
+/usr/bin/keytool	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/kgetcred	-rwxr-xr-x 	502	20	1643543277	2026-12-10 22:42:20	public.unix-executable	725.60.2	kgetcred(1)	NULL
+/usr/bin/kill.d	-rwxr-xr-x 	502	20	2472279820	2026-12-10 22:42:20	public.dtrace-script	NULL	kill.d(1m)	NULL
+/usr/bin/killall	-rwxr-xr-x 	502	20	1679531854	2026-12-10 22:42:20	public.unix-executable	336.40.1	killall(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/kinit	-rwxr-xr-x 	502	20	3239659187	2026-12-10 22:42:20	public.unix-executable	725.60.2	kinit(1)	NULL
+/usr/bin/kmutil	-rwxr-xr-x 	502	20	3935925209	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/kpasswd	-rwxr-xr-x 	502	20	1752335227	2026-12-10 22:42:20	public.unix-executable	725.60.2	kpasswd(1)	NULL
+/usr/bin/krb5-config	-rwxr-xr-x 	502	20	1624844673	2026-12-10 22:42:20	public.shell-script	NULL	krb5-config(1)	NULL
+/usr/bin/ktrace	-rwxr-xr-x 	502	20	3768540124	2026-12-10 22:42:20	public.unix-executable	706.40.6	ktrace(1)	NULL
+/usr/bin/lam	-rwxr-xr-x 	502	20	2398986545	2026-12-10 22:42:20	public.unix-executable	201	lam(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/last	-rwxr-xr-x 	502	20	2052793435	2026-12-10 22:42:20	public.unix-executable	241.40.1	last(1)	https://github.com/apple-oss-distributions/adv_cmds
+/usr/bin/lastcomm	-rwxr-xr-x 	502	20	3199313211	2026-12-10 22:42:20	public.unix-executable	336.40.1	lastcomm(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/lastwords	-rwxr-xr-x 	502	20	4076035281	2026-12-10 22:42:20	public.ksh-script	NULL	lastwords(1m)	NULL
+/usr/bin/latency	-rwxr-xr-x 	502	20	3162571632	2026-12-10 22:42:20	public.unix-executable	1071.40.9	latency(1)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/layerutil	-rwxr-xr-x 	502	20	43047092	2026-12-10 22:42:20	public.unix-executable	1011.5	layerutil(1)	NULL
+/usr/bin/ld	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/ldapcompare	-rwxr-xr-x 	502	20	3392182658	2026-12-10 22:42:20	public.unix-executable	NULL	ldapcompare(1)	https://github.com/apple-oss-distributions/OpenLDAP
+/usr/bin/ldapdelete	-rwxr-xr-x 	502	20	2930968037	2026-12-10 22:42:20	public.unix-executable	NULL	ldapdelete(1)	https://github.com/apple-oss-distributions/OpenLDAP
+/usr/bin/ldapexop	-rwxr-xr-x 	502	20	2870432372	2026-12-10 22:42:20	public.unix-executable	NULL	ldapexop(1)	https://github.com/apple-oss-distributions/OpenLDAP
+/usr/bin/ldapmodify	-rwxr-xr-x 	502	20	2529956535	2026-12-10 22:42:20	public.unix-executable	NULL	ldapmodify(1)	https://github.com/apple-oss-distributions/OpenLDAP
+/usr/bin/ldapmodrdn	-rwxr-xr-x 	502	20	2307410687	2026-12-10 22:42:20	public.unix-executable	NULL	ldapmodrdn(1)	https://github.com/apple-oss-distributions/OpenLDAP
+/usr/bin/ldappasswd	-rwxr-xr-x 	502	20	2566789885	2026-12-10 22:42:20	public.unix-executable	NULL	ldappasswd(1)	https://github.com/apple-oss-distributions/OpenLDAP
+/usr/bin/ldapsearch	-rwxr-xr-x 	502	20	1828011272	2026-12-10 22:42:20	public.unix-executable	NULL	ldapsearch(1)	https://github.com/apple-oss-distributions/OpenLDAP
+/usr/bin/ldapurl	-rwxr-xr-x 	502	20	309216332	2026-12-10 22:42:20	public.unix-executable	NULL	ldapurl(1)	https://github.com/apple-oss-distributions/OpenLDAP
+/usr/bin/ldapwhoami	-rwxr-xr-x 	502	20	750159389	2026-12-10 22:42:20	public.unix-executable	NULL	ldapwhoami(1)	https://github.com/apple-oss-distributions/OpenLDAP
+/usr/bin/leaks	-rwxr-xr-x 	502	20	699805415	2026-12-10 22:42:20	public.unix-executable	64578.81.1	leaks(1)	NULL
+/usr/bin/leave	-r-xr-xr-x 	502	20	1929377505	2026-12-10 22:42:20	public.unix-executable	47	leave(1)	https://github.com/apple-oss-distributions/misc_cmds
+/usr/bin/less	-rwxr-xr-x 	502	20	3190982800	2026-12-10 22:42:20	public.unix-executable	54	less(1)	https://github.com/apple-oss-distributions/less
+/usr/bin/lessecho	-rwxr-xr-x 	502	20	431172425	2026-12-10 22:42:20	public.unix-executable	54	lessecho(1)	NULL
+/usr/bin/lesskey	-rwxr-xr-x 	502	20	3581166400	2026-12-10 22:42:20	public.unix-executable	54	lesskey(1)	NULL
+/usr/bin/lex	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/libnetcfg	-rwxr-xr-x 	502	20	2905516652	2026-12-10 22:42:20	public.perl-script	NULL	libnetcfg(1)	NULL
+/usr/bin/libnetcfg5.34	-rwxr-xr-x 	502	20	2905516652	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/libtool	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/lipo	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/lldb	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/llvm-g++	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/llvm-gcc	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/loads.d	-rwxr-xr-x 	502	20	23135594	2026-12-10 22:42:20	public.dtrace-script	NULL	loads.d(1m)	NULL
+/usr/bin/locale	-rwxr-xr-x 	502	20	1459640650	2026-12-10 22:42:20	public.unix-executable	241.40.1	locale(1)	https://github.com/apple-oss-distributions/adv_cmds
+/usr/bin/localedef	-rwxr-xr-x 	502	20	115053446	2026-12-10 22:42:20	public.unix-executable	241.40.1	localedef(1)	https://github.com/apple-oss-distributions/adv_cmds
+/usr/bin/locate	-rwxr-xr-x 	502	20	908188541	2026-12-10 22:42:20	public.unix-executable	336.40.1	locate(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/lockf	-rwxr-xr-x 	502	20	455658941	2026-12-10 22:42:20	public.unix-executable	336.40.1	lockf(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/lockstat	-rwxr-xr-x 	502	20	2334033404	2026-12-10 22:42:20	public.unix-executable	NULL	lockstat(1)	https://github.com/apple-oss-distributions/dtrace
+/usr/bin/log	-rwxr-xr-x 	502	20	2303066207	2026-12-10 22:42:20	public.unix-executable	1966.60.8	log(1)	NULL
+/usr/bin/logger	-rwxr-xr-x 	502	20	2666945922	2026-12-10 22:42:20	public.unix-executable	310	logger(1)	https://github.com/apple-oss-distributions/remote_cmds
+/usr/bin/login	-r-sr-xr-x 	502	20	367643767	2026-12-10 22:42:20	public.unix-executable	1071.40.9	login(1)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/logname	-rwxr-xr-x 	502	20	1630694752	2026-12-10 22:42:20	public.unix-executable	336.40.1	logname(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/look	-rwxr-xr-x 	502	20	4029665353	2026-12-10 22:42:20	public.unix-executable	201	look(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/lorder	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/lp	-r-xr-xr-x 	502	20	1347187349	2026-12-10 22:42:20	public.unix-executable	NULL	lp(1)	https://github.com/apple-oss-distributions/cups
+/usr/bin/lpoptions	-r-xr-xr-x 	502	20	4128227213	2026-12-10 22:42:20	public.unix-executable	NULL	lpoptions(1)	https://github.com/apple-oss-distributions/cups
+/usr/bin/lpq	-r-xr-xr-x 	502	20	2255415146	2026-12-10 22:42:20	public.unix-executable	NULL	lpq(1)	https://github.com/apple-oss-distributions/cups
+/usr/bin/lpr	-r-xr-xr-x 	502	20	26103359	2026-12-10 22:42:20	public.unix-executable	NULL	lpr(1)	https://github.com/apple-oss-distributions/cups
+/usr/bin/lprm	-r-xr-xr-x 	502	20	329492428	2026-12-10 22:42:20	public.unix-executable	NULL	lprm(1)	https://github.com/apple-oss-distributions/cups
+/usr/bin/lpstat	-r-xr-xr-x 	502	20	1452089812	2026-12-10 22:42:20	public.unix-executable	NULL	lpstat(1)	https://github.com/apple-oss-distributions/cups
+/usr/bin/lsappinfo	-rwxr-xr-x 	502	20	1730046617	2026-12-10 22:42:20	public.unix-executable	NULL	lsappinfo(8)	NULL
+/usr/bin/lsbom	-rwxr-xr-x 	502	20	1733243367	2026-12-10 22:42:20	public.unix-executable	NULL	lsbom(8)	NULL
+/usr/bin/lskq	-rwxr-xr-x 	502	20	171968359	2026-12-10 22:42:20	public.unix-executable	1071.40.9	lskq(1)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/lsm	-rwxr-xr-x 	502	20	780677198	2026-12-10 22:42:20	public.unix-executable	NULL	lsm(1)	NULL
+/usr/bin/lsmp	-rwxr-xr-x 	502	20	500534954	2026-12-10 22:42:20	public.unix-executable	1071.40.9	lsmp(1)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/lsvfs	-rwxr-xr-x 	502	20	210048375	2026-12-10 22:42:20	public.unix-executable	241.40.1	lsvfs(1)	https://github.com/apple-oss-distributions/adv_cmds
+/usr/bin/lwp-download	-r-xr-xr-x 	502	20	2837927978	2026-12-10 22:42:20	public.perl-script	NULL	lwp-download(1)	NULL
+/usr/bin/lwp-download5.34	-r-xr-xr-x 	502	20	2837927978	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/lwp-dump	-r-xr-xr-x 	502	20	3635634798	2026-12-10 22:42:20	public.perl-script	NULL	lwp-dump(1)	NULL
+/usr/bin/lwp-dump5.34	-r-xr-xr-x 	502	20	3635634798	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/lwp-mirror	-r-xr-xr-x 	502	20	294994727	2026-12-10 22:42:20	public.perl-script	NULL	lwp-mirror(1)	NULL
+/usr/bin/lwp-mirror5.34	-r-xr-xr-x 	502	20	294994727	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/lwp-request	-r-xr-xr-x 	502	20	1201259761	2026-12-10 22:42:20	public.perl-script	NULL	lwp-request(1)	NULL
+/usr/bin/lwp-request5.34	-r-xr-xr-x 	502	20	1201259761	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/m4	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/macbinary	-rwxr-xr-x 	502	20	2106037359	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/macerror	-r-xr-xr-x 	502	20	2280974910	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/macerror5.34	-r-xr-xr-x 	502	20	2280974910	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/machine	-rwxr-xr-x 	502	20	121565903	2026-12-10 22:42:20	public.unix-executable	1071.40.9	machine(1)	NULL
+/usr/bin/macoserror	-rwxr-xr-x 	502	20	1795615581	2026-12-10 22:42:20	public.unix-executable	1406.2.2		NULL
+/usr/bin/mail	-rwxr-xr-x 	502	20	231724757	2026-12-10 22:42:20	public.unix-executable	43.40.2	mail(1)	https://github.com/apple-oss-distributions/mail_cmds
+/usr/bin/mailx	-rwxr-xr-x 	502	20	231724757	2026-12-10 22:42:20	public.unix-executable	43.40.2		https://github.com/apple-oss-distributions/mail_cmds
+/usr/bin/make	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/malloc_history	-rwxr-xr-x 	502	20	2098473940	2026-12-10 22:42:20	public.unix-executable	64578.81.1	malloc_history(1)	NULL
+/usr/bin/man	-r-xr-xr-x 	502	20	2607425890	2026-12-10 22:42:20	unknown	NULL	man(1)	https://github.com/apple-oss-distributions/man
+/usr/bin/mandoc	-r-xr-xr-x 	502	20	1950428061	2026-12-10 22:42:20	public.unix-executable	NULL	mandoc(1)	NULL
+/usr/bin/manpath	-r-xr-xr-x 	502	20	2607425890	2026-12-10 22:42:20	unknown	NULL	manpath(1)	https://github.com/apple-oss-distributions/man
+/usr/bin/mcxquery	-rwxr-xr-x 	502	20	2784652076	2026-12-10 22:42:20	public.unix-executable	NULL	mcxquery(1)	NULL
+/usr/bin/mcxrefresh	-rwxr-xr-x 	502	20	4000485670	2026-12-10 22:42:20	public.unix-executable	NULL	mcxrefresh(1)	NULL
+/usr/bin/mddiagnose	-rwxr-xr-x 	502	20	783486389	2026-12-10 22:42:20	public.unix-executable	2465.2.13.400	mddiagnose(8)	NULL
+/usr/bin/mdfind	-rwxr-xr-x 	502	20	3961260358	2026-12-10 22:42:20	public.unix-executable	2465.2.13.400	mdfind(1)	NULL
+/usr/bin/mdimport	-rwxr-xr-x 	502	20	4107672319	2026-12-10 22:42:20	public.unix-executable	2465.2.13.400	mdimport(1)	NULL
+/usr/bin/mdls	-rwxr-xr-x 	502	20	219797193	2026-12-10 22:42:20	public.unix-executable	2465.2.13.400	mdls(1)	NULL
+/usr/bin/mdschema	-rwxr-xr-x 	502	20	4178932218	2026-12-10 22:42:20	public.unix-executable	2465.2.13.400	mdschema(1)	NULL
+/usr/bin/mdutil	-rwxr-xr-x 	502	20	2521427515	2026-12-10 22:42:20	public.unix-executable	2465.2.13.400	mdutil(1)	NULL
+/usr/bin/memacct	-rwxr-xr-x 	502	20	3985493115	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/meminfo	-rwxr-xr-x 	502	20	3494430128	2026-12-10 22:42:20	public.unix-executable	1071.40.9	meminfo(1)	NULL
+/usr/bin/memory_pressure	-rwxr-xr-x 	502	20	4204602224	2026-12-10 22:42:20	public.unix-executable	1071.40.9	memory_pressure(1)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/mesg	-r-xr-xr-x 	502	20	2574654673	2026-12-10 22:42:20	public.unix-executable	72	mesg(1)	https://github.com/apple-oss-distributions/basic_cmds
+/usr/bin/metalperftrace	-rwxr-xr-x 	502	20	3365018207	2026-12-10 22:42:20	public.unix-executable	NULL	metalperftrace(1)	NULL
+/usr/bin/mg	-rwxr-xr-x 	502	20	3338687941	2026-12-10 22:42:20	public.unix-executable	NULL	mg(1)	NULL
+/usr/bin/mib2c	-rwxr-xr-x 	502	20	1978613978	2026-12-10 22:42:20	public.perl-script	NULL	mib2c(1)	NULL
+/usr/bin/mib2c-update	-rwxr-xr-x 	502	20	1564431045	2026-12-10 22:42:20	public.shell-script	NULL	mib2c-update(1)	NULL
+/usr/bin/mig	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/mkbom	-rwxr-xr-x 	502	20	2326821178	2026-12-10 22:42:20	public.unix-executable	NULL	mkbom(8)	NULL
+/usr/bin/mkfifo	-rwxr-xr-x 	502	20	4043400223	2026-12-10 22:42:20	public.unix-executable	487.60.2	mkfifo(1)	https://github.com/apple-oss-distributions/file_cmds
+/usr/bin/mktemp	-rwxr-xr-x 	502	20	3922194041	2026-12-10 22:42:20	public.unix-executable	336.40.1	mktemp(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/modelcatalogdump	-rwxr-xr-x 	502	20	3502164460	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/modelmanagerdump	-rwxr-xr-x 	502	20	800066506	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/bin/moose-outdated	-r-xr-xr-x 	502	20	237047897	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/moose-outdated5.34	-r-xr-xr-x 	502	20	237047897	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/more	-rwxr-xr-x 	502	20	3190982800	2026-12-10 22:42:20	public.unix-executable	54		NULL
+/usr/bin/mp2bug	-r-xr-xr-x 	502	20	680674328	2026-12-10 22:42:20	public.perl-script	NULL	mp2bug(1)	NULL
+/usr/bin/mpsgraphtool	-rwxr-xr-x 	502	20	1377422757	2026-12-10 22:42:20	public.unix-executable	1		NULL
+/usr/bin/nbdst	-rwxr-xr-x 	502	20	350784101	2026-12-10 22:42:20	public.unix-executable	NULL	nbdst(8)	NULL
+/usr/bin/nc	-r-xr-xr-x 	502	20	205743658	2026-12-10 22:42:20	public.unix-executable	56	nc(1)	https://github.com/apple-oss-distributions/netcat
+/usr/bin/ncal	-r-xr-xr-x 	502	20	64785934	2026-12-10 22:42:20	public.unix-executable	47		https://github.com/apple-oss-distributions/misc_cmds
+/usr/bin/ncctl	-rwxr-xr-x 	502	20	3185864931	2026-12-10 22:42:20	public.unix-executable	NULL	ncctl(1)	https://github.com/apple-oss-distributions/NFS
+/usr/bin/ncurses5.4-config	-rwxr-xr-x 	502	20	3413144946	2026-12-10 22:42:20	public.shell-script		ncurses5.4-config(1)	NULL
+/usr/bin/net-server	-r-xr-xr-x 	502	20	4149537413	2026-12-10 22:42:20	unknown	NULL	net-server(1)	NULL
+/usr/bin/net-server5.34	-r-xr-xr-x 	502	20	4149537413	2026-12-10 22:42:20	unknown			NULL
+/usr/bin/net-snmp-cert	-rwxr-xr-x 	502	20	3214096314	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/net-snmp-config	-rwxr-xr-x 	502	20	1692378513	2026-12-10 22:42:20	public.shell-script	NULL	net-snmp-config(1)	NULL
+/usr/bin/net-snmp-create-v3-user	-rwxr-xr-x 	502	20	4062216518	2026-12-10 22:42:20	public.shell-script	NULL	net-snmp-create-v3-user(1)	NULL
+/usr/bin/nettop	-rwxr-xr-x 	502	20	2380948953	2026-12-10 22:42:20	public.unix-executable	NULL	nettop(1)	NULL
+/usr/bin/networkQuality	-rwxr-xr-x 	502	20	3507647383	2026-12-10 22:42:20	public.unix-executable	227	networkQuality(8)	NULL
+/usr/bin/newgrp	-r-sr-xr-x 	502	20	841774745	2026-12-10 22:42:20	public.unix-executable	1071.40.9	newgrp(1)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/newproc.d	-rwxr-xr-x 	502	20	2626005794	2026-12-10 22:42:20	public.dtrace-script	NULL	newproc.d(1m)	NULL
+/usr/bin/nfsstat	-rwxr-xr-x 	502	20	1322758602	2026-12-10 22:42:20	public.unix-executable	NULL	nfsstat(1)	https://github.com/apple-oss-distributions/NFS
+/usr/bin/nice	-rwxr-xr-x 	502	20	1837371244	2026-12-10 22:42:20	public.unix-executable	336.40.1	nice(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/nl	-rwxr-xr-x 	502	20	28342077	2026-12-10 22:42:20	public.unix-executable	201	nl(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/nm	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/nmedit	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/nohup	-rwxr-xr-x 	502	20	191993032	2026-12-10 22:42:20	public.unix-executable	336.40.1	nohup(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/notifyutil	-rwxr-xr-x 	502	20	3018026926	2026-12-10 22:42:20	public.unix-executable	368.40.2	notifyutil(1)	NULL
+/usr/bin/nscurl	-rwxr-xr-x 	502	20	2930479134	2026-12-10 22:42:20	public.unix-executable	3896.300.71.1.4		NULL
+/usr/bin/nslookup	-rwxr-xr-x 	502	20	3375642193	2026-12-10 22:42:20	public.unix-executable	NULL	nslookup(1)	NULL
+/usr/bin/nsupdate	-rwxr-xr-x 	502	20	1817054064	2026-12-10 22:42:20	public.unix-executable	NULL	nsupdate(1)	NULL
+/usr/bin/objdump	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/ocspcheck	-rwxr-xr-x 	502	20	138465824	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/od	-rwxr-xr-x 	502	20	2450878058	2026-12-10 22:42:20	public.unix-executable	336.40.1	od(1)	NULL
+/usr/bin/odutil	-rwxr-xr-x 	502	20	3155156992	2026-12-10 22:42:20	public.unix-executable	NULL	odutil(1)	NULL
+/usr/bin/open	-rwxr-xr-x 	502	20	1273959190	2026-12-10 22:42:20	public.unix-executable	350	open(1)	NULL
+/usr/bin/opendiff	-rwxr-xr-x 	502	20	444577242	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/opensnoop	-rwxr-xr-x 	502	20	617609448	2026-12-10 22:42:20	public.shell-script	NULL	opensnoop(1m)	NULL
+/usr/bin/openssl	-rwxr-xr-x 	502	20	4012093326	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/orbd	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/osacompile	-rwxr-xr-x 	502	20	1312070184	2026-12-10 22:42:20	public.unix-executable	NULL	osacompile(1)	NULL
+/usr/bin/osadecompile	-rwxr-xr-x 	502	20	1239574217	2026-12-10 22:42:20	public.unix-executable	NULL	osadecompile(1)	NULL
+/usr/bin/osalang	-rwxr-xr-x 	502	20	881631036	2026-12-10 22:42:20	public.unix-executable	NULL	osalang(1)	NULL
+/usr/bin/osascript	-rwxr-xr-x 	502	20	388419358	2026-12-10 22:42:20	public.unix-executable	NULL	osascript(1)	NULL
+/usr/bin/otool	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/pack200	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/package-stash-conflicts	-r-xr-xr-x 	502	20	2207956585	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/package-stash-conflicts5.34	-r-xr-xr-x 	502	20	2207956585	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/pagesize	-rwxr-xr-x 	502	20	3119374353	2026-12-10 22:42:20	public.shell-script	NULL	pagesize(1)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/pagestuff	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/par.pl	-r-xr-xr-x 	502	20	1242066412	2026-12-10 22:42:20	public.perl-script	NULL	par.pl(1)	NULL
+/usr/bin/par5.34.pl	-r-xr-xr-x 	502	20	1242066412	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/parl	-r-xr-xr-x 	502	20	3388526688	2026-12-10 22:42:20	public.unix-executable	NULL	parl(1)	NULL
+/usr/bin/parl5.34	-r-xr-xr-x 	502	20	2735554630	2026-12-10 22:42:20	public.unix-executable			NULL
+/usr/bin/parldyn	-r-xr-xr-x 	502	20	847592465	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/parldyn5.34	-r-xr-xr-x 	502	20	778265035	2026-12-10 22:42:20	public.unix-executable			NULL
+/usr/bin/passwd	-rwxr-xr-x 	502	20	3546073222	2026-12-10 22:42:20	public.unix-executable	1071.40.9	passwd(1)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/paste	-rwxr-xr-x 	502	20	3441125177	2026-12-10 22:42:20	public.unix-executable	201	paste(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/patch	-rwxr-xr-x 	502	20	713622560	2026-12-10 22:42:20	public.unix-executable	79	patch(1)	https://github.com/apple-oss-distributions/patch_cmds
+/usr/bin/pathchk	-rwxr-xr-x 	502	20	1909211164	2026-12-10 22:42:20	public.unix-executable	487.60.2	pathchk(1)	https://github.com/apple-oss-distributions/file_cmds
+/usr/bin/pathopens.d	-rwxr-xr-x 	502	20	3144374234	2026-12-10 22:42:20	public.dtrace-script	NULL	pathopens.d(1m)	NULL
+/usr/bin/pbcopy	-rwxr-xr-x 	502	20	3202839027	2026-12-10 22:42:20	public.unix-executable	350	pbcopy(1)	NULL
+/usr/bin/pbpaste	-rwxr-xr-x 	502	20	3778990464	2026-12-10 22:42:20	public.unix-executable	350		NULL
+/usr/bin/pcap-config	-rwxr-xr-x 	502	20	242635553	2026-12-10 22:42:20	unknown	NULL	pcap-config(1)	NULL
+/usr/bin/pcsctest	-rwxr-xr-x 	502	20	1906459269	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/perl	-rwxr-xr-x 	502	20	2509566053	2026-12-10 22:42:20	public.unix-executable	NULL	perl(1)	https://github.com/apple-oss-distributions/perl
+/usr/bin/perl5.34	-rwxr-xr-x 	502	20	219303647	2026-12-10 22:42:20	public.unix-executable			NULL
+/usr/bin/perlbug	-rwxr-xr-x 	502	20	411938408	2026-12-10 22:42:20	public.perl-script	NULL	perlbug(1)	NULL
+/usr/bin/perlbug5.34	-rwxr-xr-x 	502	20	411938408	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/perldoc	-rwxr-xr-x 	502	20	3941375989	2026-12-10 22:42:20	public.perl-script	NULL	perldoc(1)	NULL
+/usr/bin/perldoc5.34	-rwxr-xr-x 	502	20	3941375989	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/perlivp	-rwxr-xr-x 	502	20	3127257094	2026-12-10 22:42:20	public.perl-script	NULL	perlivp(1)	NULL
+/usr/bin/perlivp5.34	-rwxr-xr-x 	502	20	3127257094	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/perlthanks	-rwxr-xr-x 	502	20	411938408	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/perlthanks5.34	-rwxr-xr-x 	502	20	411938408	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/pgrep	-rwxr-xr-x 	502	20	673413914	2026-12-10 22:42:20	public.unix-executable	241.40.1	pgrep(1)	NULL
+/usr/bin/pico	-rwxr-xr-x 	502	20	727973975	2026-12-10 22:42:20	public.unix-executable	NULL	pico(1)	NULL
+/usr/bin/piconv	-rwxr-xr-x 	502	20	2236031344	2026-12-10 22:42:20	public.perl-script	NULL	piconv(1)	NULL
+/usr/bin/piconv5.34	-rwxr-xr-x 	502	20	2236031344	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/pidpersec.d	-rwxr-xr-x 	502	20	1216861574	2026-12-10 22:42:20	public.dtrace-script	NULL	pidpersec.d(1m)	NULL
+/usr/bin/pip3	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/pkgbuild	-rwxr-xr-x 	502	20	3957491011	2026-12-10 22:42:20	public.unix-executable	883	pkgbuild(1)	NULL
+/usr/bin/pkill	-rwxr-xr-x 	502	20	673413914	2026-12-10 22:42:20	public.unix-executable	241.40.1		https://github.com/apple-oss-distributions/adv_cmds
+/usr/bin/pl	-rwxr-xr-x 	502	20	1028257405	2026-12-10 22:42:20	public.unix-executable	5027.2.9	pl(1)	NULL
+/usr/bin/pl2pm	-rwxr-xr-x 	502	20	3871075068	2026-12-10 22:42:20	public.perl-script	NULL	pl2pm(1)	NULL
+/usr/bin/pl2pm5.34	-rwxr-xr-x 	502	20	3871075068	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/plockstat	-rwxr-xr-x 	502	20	2499322909	2026-12-10 22:42:20	public.unix-executable	NULL	plockstat(1)	https://github.com/apple-oss-distributions/dtrace
+/usr/bin/pluginkit	-rwxr-xr-x 	502	20	3079372867	2026-12-10 22:42:20	public.unix-executable	NULL	pluginkit(8)	NULL
+/usr/bin/plutil	-rwxr-xr-x 	502	20	470548125	2026-12-10 22:42:20	public.unix-executable	5027.2.9	plutil(1)	NULL
+/usr/bin/pmset	-rwxr-xr-x 	502	20	3349779664	2026-12-10 22:42:20	public.unix-executable	NULL	pmset(1)	https://github.com/apple-oss-distributions/PowerManagement
+/usr/bin/pod2html	-rwxr-xr-x 	502	20	3168997398	2026-12-10 22:42:20	public.perl-script	NULL	pod2html(1)	NULL
+/usr/bin/pod2html5.34	-rwxr-xr-x 	502	20	3168997398	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/pod2man	-rwxr-xr-x 	502	20	3830524340	2026-12-10 22:42:20	public.perl-script	NULL	pod2man(1)	NULL
+/usr/bin/pod2man5.34	-rwxr-xr-x 	502	20	3830524340	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/pod2readme	-r-xr-xr-x 	502	20	2152599891	2026-12-10 22:42:20	unknown	NULL	pod2readme(1)	NULL
+/usr/bin/pod2readme5.34	-r-xr-xr-x 	502	20	2152599891	2026-12-10 22:42:20	unknown			NULL
+/usr/bin/pod2text	-rwxr-xr-x 	502	20	1608526403	2026-12-10 22:42:20	public.perl-script	NULL	pod2text(1)	NULL
+/usr/bin/pod2text5.34	-rwxr-xr-x 	502	20	1608526403	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/pod2usage	-rwxr-xr-x 	502	20	1067298011	2026-12-10 22:42:20	public.perl-script	NULL	pod2usage(1)	NULL
+/usr/bin/pod2usage5.34	-rwxr-xr-x 	502	20	1067298011	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/podchecker	-rwxr-xr-x 	502	20	622857791	2026-12-10 22:42:20	public.perl-script	NULL	podchecker(1)	NULL
+/usr/bin/podchecker5.34	-rwxr-xr-x 	502	20	622857791	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/policytool	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/power_report.sh	-rwxr-xr-x 	502	20	4121419167	2026-12-10 22:42:20	public.shell-script			NULL
+/usr/bin/powermetrics	-rwxr-xr-x 	502	20	3183491003	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/pp	-r-xr-xr-x 	502	20	3902524003	2026-12-10 22:42:20	public.perl-script	NULL	pp(1)	NULL
+/usr/bin/pp5.34	-r-xr-xr-x 	502	20	3902524003	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/ppdc	-r-xr-xr-x 	502	20	3025241228	2026-12-10 22:42:20	public.unix-executable	NULL	ppdc(1)	https://github.com/apple-oss-distributions/cups
+/usr/bin/ppdhtml	-r-xr-xr-x 	502	20	3542455198	2026-12-10 22:42:20	public.unix-executable	NULL	ppdhtml(1)	https://github.com/apple-oss-distributions/cups
+/usr/bin/ppdi	-r-xr-xr-x 	502	20	1695439853	2026-12-10 22:42:20	public.unix-executable	NULL	ppdi(1)	https://github.com/apple-oss-distributions/cups
+/usr/bin/ppdmerge	-r-xr-xr-x 	502	20	1777616989	2026-12-10 22:42:20	public.unix-executable	NULL	ppdmerge(1)	https://github.com/apple-oss-distributions/cups
+/usr/bin/ppdpo	-r-xr-xr-x 	502	20	141235951	2026-12-10 22:42:20	public.unix-executable	NULL	ppdpo(1)	https://github.com/apple-oss-distributions/cups
+/usr/bin/pr	-rwxr-xr-x 	502	20	558799112	2026-12-10 22:42:20	public.unix-executable	201	pr(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/priclass.d	-rwxr-xr-x 	502	20	1320827558	2026-12-10 22:42:20	public.dtrace-script	NULL	priclass.d(1m)	NULL
+/usr/bin/pridist.d	-rwxr-xr-x 	502	20	2326545159	2026-12-10 22:42:20	public.dtrace-script	NULL	pridist.d(1m)	NULL
+/usr/bin/printenv	-rwxr-xr-x 	502	20	4074341714	2026-12-10 22:42:20	public.unix-executable	336.40.1	printenv(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/printf	-rwxr-xr-x 	502	20	856282050	2026-12-10 22:42:20	public.unix-executable	336.40.1	printf(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/procsystime	-rwxr-xr-x 	502	20	2288389190	2026-12-10 22:42:20	public.shell-script	NULL	procsystime(1m)	NULL
+/usr/bin/productbuild	-rwxr-xr-x 	502	20	3990188431	2026-12-10 22:42:20	public.unix-executable	883	productbuild(1)	NULL
+/usr/bin/productsign	-rwxr-xr-x 	502	20	830709328	2026-12-10 22:42:20	public.unix-executable	883	productsign(1)	NULL
+/usr/bin/profiles	-rwxr-xr-x 	502	20	36576762	2026-12-10 22:42:20	public.unix-executable	NULL	profiles(1)	NULL
+/usr/bin/prove	-rwxr-xr-x 	502	20	3915556151	2026-12-10 22:42:20	public.perl-script	NULL	prove(1)	NULL
+/usr/bin/prove5.34	-rwxr-xr-x 	502	20	3915556151	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/psm	-rwxr-xr-x 	502	20	2959959787	2026-12-10 22:42:20	public.unix-executable	NULL	psm(1)	NULL
+/usr/bin/ptar	-rwxr-xr-x 	502	20	3196006602	2026-12-10 22:42:20	public.perl-script	NULL	ptar(1)	NULL
+/usr/bin/ptar5.34	-rwxr-xr-x 	502	20	3196006602	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/ptardiff	-rwxr-xr-x 	502	20	2842821294	2026-12-10 22:42:20	public.perl-script	NULL	ptardiff(1)	NULL
+/usr/bin/ptardiff5.34	-rwxr-xr-x 	502	20	2842821294	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/ptargrep	-rwxr-xr-x 	502	20	307368187	2026-12-10 22:42:20	public.perl-script	NULL	ptargrep(1)	NULL
+/usr/bin/ptargrep5.34	-rwxr-xr-x 	502	20	307368187	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/pwpolicy	-rwxr-xr-x 	502	20	1961561445	2026-12-10 22:42:20	public.unix-executable	191	pwpolicy(8)	NULL
+/usr/bin/python3	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		https://github.com/apple-oss-distributions/python
+/usr/bin/quota	-r-sr-xr-x 	502	20	4030948009	2026-12-10 22:42:20	public.unix-executable	NULL	quota(1)	https://github.com/apple-oss-distributions/diskdev_cmds
+/usr/bin/rails	-r-xr-xr-x 	502	20	3329841447	2026-12-10 22:42:20	public.ruby-script	NULL		NULL
+/usr/bin/rake	-r-xr-xr-x 	502	20	2064388230	2026-12-10 22:42:20	unknown	NULL		NULL
+/usr/bin/ranlib	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/rdma_ctl	-rwxr-xr-x 	502	20	1819290125	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/rdoc	-r-xr-xr-x 	502	20	1601126120	2026-12-10 22:42:20	unknown	NULL		https://github.com/apple-oss-distributions/ruby
+/usr/bin/read	-rwxr-xr-x 	502	20	1793532981	2026-12-10 22:42:20	public.shell-script	NULL	read(ntcl)	NULL
+/usr/bin/readlink	-rwxr-xr-x 	502	20	3713417982	2026-12-10 22:42:20	public.unix-executable	487.60.2		NULL
+/usr/bin/renice	-rwxr-xr-x 	502	20	2278151471	2026-12-10 22:42:20	public.unix-executable	336.40.1	renice(8)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/resolveLinks	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/rev	-rwxr-xr-x 	502	20	3294189522	2026-12-10 22:42:20	public.unix-executable	201	rev(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/ri	-r-xr-xr-x 	502	20	3691221668	2026-12-10 22:42:20	unknown	NULL	ri(1)	https://github.com/apple-oss-distributions/ruby
+/usr/bin/rmic	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/rmid	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/rmiregistry	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/rpcgen	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/rs	-rwxr-xr-x 	502	20	3778890466	2026-12-10 22:42:20	public.unix-executable	201	rs(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/rsync	-rwxr-xr-x 	502	20	3905699442	2026-12-10 22:42:20	public.unix-executable	189.61.1	rsync(5)	https://github.com/apple-oss-distributions/rsync
+/usr/bin/ruby	-r-xr-xr-x 	502	20	761716778	2026-12-10 22:42:20	public.unix-executable	NULL	ruby(1)	https://github.com/apple-oss-distributions/ruby
+/usr/bin/rwbypid.d	-rwxr-xr-x 	502	20	2689666795	2026-12-10 22:42:20	public.dtrace-script	NULL	rwbypid.d(1m)	NULL
+/usr/bin/rwbytype.d	-rwxr-xr-x 	502	20	1858718775	2026-12-10 22:42:20	public.dtrace-script	NULL	rwbytype.d(1m)	NULL
+/usr/bin/rwsnoop	-rwxr-xr-x 	502	20	2533237215	2026-12-10 22:42:20	public.shell-script	NULL	rwsnoop(1m)	NULL
+/usr/bin/sample	-rwxr-xr-x 	502	20	2860191456	2026-12-10 22:42:20	public.unix-executable	64578.81.1	sample(1)	NULL
+/usr/bin/sampleproc	-rwxr-xr-x 	502	20	2779119093	2026-12-10 22:42:20	public.bash-script	NULL	sampleproc(1m)	NULL
+/usr/bin/sandbox-exec	-rwxr-xr-x 	502	20	3213351415	2026-12-10 22:42:20	public.unix-executable	NULL	sandbox-exec(1)	NULL
+/usr/bin/say	-rwxr-xr-x 	502	20	3999934584	2026-12-10 22:42:20	public.unix-executable	NULL	say(1)	NULL
+/usr/bin/sc_usage	-rwxr-xr-x 	502	20	3720743692	2026-12-10 22:42:20	public.unix-executable	1071.40.9	sc_usage(1)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/scandeps.pl	-r-xr-xr-x 	502	20	2908069913	2026-12-10 22:42:20	public.perl-script	NULL	scandeps.pl(1)	NULL
+/usr/bin/scandeps5.34.pl	-r-xr-xr-x 	502	20	2908069913	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/scp	-rwxr-xr-x 	502	20	1996088498	2026-12-10 22:42:20	public.unix-executable	369.61.1	scp(1)	NULL
+/usr/bin/screen	-rwxr-xr-x 	502	20	3323544493	2026-12-10 22:42:20	public.unix-executable	29	screen(1)	https://github.com/apple-oss-distributions/screen
+/usr/bin/script	-rwxr-xr-x 	502	20	571960995	2026-12-10 22:42:20	public.unix-executable	336.40.1	script(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/sdef	-rwxr-xr-x 	502	20	444577242	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/sdiff	-rwxr-xr-x 	502	20	3273560207	2026-12-10 22:42:20	public.unix-executable	79	sdiff(1)	https://github.com/apple-oss-distributions/patch_cmds
+/usr/bin/sdp	-rwxr-xr-x 	502	20	444577242	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/searchdiagnose	-rwxr-xr-x 	502	20	141466941	2026-12-10 22:42:20	public.unix-executable	2465.2.13.400	searchdiagnose(8)	NULL
+/usr/bin/security	-rwxr-xr-x 	502	20	3303299230	2026-12-10 22:42:20	public.unix-executable	62460.61.3	security(1)	https://github.com/apple-oss-distributions/Security
+/usr/bin/sed	-rwxr-xr-x 	502	20	1997678055	2026-12-10 22:42:20	public.unix-executable	201	sed(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/seeksize.d	-rwxr-xr-x 	502	20	2733820319	2026-12-10 22:42:20	public.dtrace-script	NULL	seeksize.d(1m)	NULL
+/usr/bin/segedit	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/seq	-rwxr-xr-x 	502	20	310433193	2026-12-10 22:42:20	public.unix-executable	336.40.1	seq(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/serialver	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/servertool	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/setregion	-r-xr-xr-x 	502	20	3724733132	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/setuids.d	-rwxr-xr-x 	502	20	2504948580	2026-12-10 22:42:20	public.dtrace-script	NULL	setuids.d(1m)	NULL
+/usr/bin/sfltool	-rwxr-xr-x 	502	20	2455580151	2026-12-10 22:42:20	public.unix-executable	NULL	sfltool(1)	NULL
+/usr/bin/sftp	-rwxr-xr-x 	502	20	3692987638	2026-12-10 22:42:20	public.unix-executable	369.61.1	sftp(1)	NULL
+/usr/bin/shar	-rwxr-xr-x 	502	20	3132076941	2026-12-10 22:42:20	public.shell-script	NULL	shar(1)	https://github.com/apple-oss-distributions/file_cmds
+/usr/bin/shasum	-rwxr-xr-x 	502	20	4072626115	2026-12-10 22:42:20	public.perl-script	NULL	shasum(1)	NULL
+/usr/bin/shasum5.34	-rwxr-xr-x 	502	20	4072626115	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/shazam	-rwxr-xr-x 	502	20	586753507	2026-12-10 22:42:20	public.unix-executable	1	shazam(1)	NULL
+/usr/bin/shlock	-rwxr-xr-x 	502	20	1783294598	2026-12-10 22:42:20	public.unix-executable	336.40.1	shlock(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/shortcuts	-rwxr-xr-x 	502	20	329936799	2026-12-10 22:42:20	public.unix-executable	NULL	shortcuts(1)	NULL
+/usr/bin/showmount	-rwxr-xr-x 	502	20	1644394651	2026-12-10 22:42:20	public.unix-executable	NULL	showmount(8)	https://github.com/apple-oss-distributions/NFS
+/usr/bin/sigdist.d	-rwxr-xr-x 	502	20	2415833900	2026-12-10 22:42:20	public.dtrace-script	NULL	sigdist.d(1m)	NULL
+/usr/bin/sips	-rwxr-xr-x 	502	20	2744501378	2026-12-10 22:42:20	public.unix-executable	316	sips(1)	NULL
+/usr/bin/size	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/smbutil	-r-xr-xr-x 	502	20	1369691194	2026-12-10 22:42:20	public.unix-executable	NULL	smbutil(1)	https://github.com/apple-oss-distributions/SMBClient
+/usr/bin/snmp-bridge-mib	-rwxr-xr-x 	502	20	1370520355	2026-12-10 22:42:20	public.perl-script	NULL	snmp-bridge-mib(1)	NULL
+/usr/bin/snmpbulkget	-rwxr-xr-x 	502	20	3179940165	2026-12-10 22:42:20	public.unix-executable	NULL	snmpbulkget(1)	NULL
+/usr/bin/snmpbulkwalk	-rwxr-xr-x 	502	20	4125406806	2026-12-10 22:42:20	public.unix-executable	NULL	snmpbulkwalk(1)	NULL
+/usr/bin/snmpconf	-rwxr-xr-x 	502	20	1558753806	2026-12-10 22:42:20	public.perl-script	NULL	snmpconf(1)	NULL
+/usr/bin/snmpdelta	-rwxr-xr-x 	502	20	1313433815	2026-12-10 22:42:20	public.unix-executable	NULL	snmpdelta(1)	NULL
+/usr/bin/snmpdf	-rwxr-xr-x 	502	20	3542583996	2026-12-10 22:42:20	public.unix-executable	NULL	snmpdf(1)	NULL
+/usr/bin/snmpget	-rwxr-xr-x 	502	20	3057255219	2026-12-10 22:42:20	public.unix-executable	NULL	snmpget(1)	NULL
+/usr/bin/snmpgetnext	-rwxr-xr-x 	502	20	4169911403	2026-12-10 22:42:20	public.unix-executable	NULL	snmpgetnext(1)	NULL
+/usr/bin/snmpnetstat	-rwxr-xr-x 	502	20	2599170253	2026-12-10 22:42:20	public.unix-executable	NULL	snmpnetstat(1)	NULL
+/usr/bin/snmpset	-rwxr-xr-x 	502	20	250709272	2026-12-10 22:42:20	public.unix-executable	NULL	snmpset(1)	NULL
+/usr/bin/snmpstatus	-rwxr-xr-x 	502	20	4061023062	2026-12-10 22:42:20	public.unix-executable	NULL	snmpstatus(1)	NULL
+/usr/bin/snmptable	-rwxr-xr-x 	502	20	4131096610	2026-12-10 22:42:20	public.unix-executable	NULL	snmptable(1)	NULL
+/usr/bin/snmptest	-rwxr-xr-x 	502	20	3114118722	2026-12-10 22:42:20	public.unix-executable	NULL	snmptest(1)	NULL
+/usr/bin/snmptranslate	-rwxr-xr-x 	502	20	1695153994	2026-12-10 22:42:20	public.unix-executable	NULL	snmptranslate(1)	NULL
+/usr/bin/snmptrap	-rwxr-xr-x 	502	20	1973159214	2026-12-10 22:42:20	public.unix-executable	NULL	snmptrap(1)	NULL
+/usr/bin/snmpusm	-rwxr-xr-x 	502	20	1811814826	2026-12-10 22:42:20	public.unix-executable	NULL	snmpusm(1)	NULL
+/usr/bin/snmpvacm	-rwxr-xr-x 	502	20	1258282001	2026-12-10 22:42:20	public.unix-executable	NULL	snmpvacm(1)	NULL
+/usr/bin/snmpwalk	-rwxr-xr-x 	502	20	1588190134	2026-12-10 22:42:20	public.unix-executable	NULL	snmpwalk(1)	NULL
+/usr/bin/sntp	-rwxr-xr-x 	502	20	1334778532	2026-12-10 22:42:20	public.unix-executable	NULL	sntp(1)	NULL
+/usr/bin/soelim	-r-xr-xr-x 	502	20	2153501421	2026-12-10 22:42:20	public.unix-executable	NULL	soelim(1)	NULL
+/usr/bin/sort	-rwxr-xr-x 	502	20	713841556	2026-12-10 22:42:20	public.unix-executable	201	sort(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/sourcekit-lsp	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/spfd	-r-xr-xr-x 	502	20	1245834843	2026-12-10 22:42:20	public.perl-script	NULL	spfd(1)	NULL
+/usr/bin/spfd5.34	-r-xr-xr-x 	502	20	1245834843	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/spfquery	-r-xr-xr-x 	502	20	1937278850	2026-12-10 22:42:20	unknown	NULL	spfquery(1)	NULL
+/usr/bin/spfquery5.34	-r-xr-xr-x 	502	20	1937278850	2026-12-10 22:42:20	unknown			NULL
+/usr/bin/splain	-rwxr-xr-x 	502	20	6181461	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/splain5.34	-rwxr-xr-x 	502	20	6181461	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/split	-rwxr-xr-x 	502	20	2102439193	2026-12-10 22:42:20	public.unix-executable	201	split(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/sqlite3	-rwxr-xr-x 	502	20	165288912	2026-12-10 22:42:20	public.unix-executable	408	sqlite3(1)	NULL
+/usr/bin/ssh	-rwxr-xr-x 	502	20	2941609524	2026-12-10 22:42:20	public.unix-executable	369.61.1	ssh(1)	https://github.com/apple-oss-distributions/OpenSSH
+/usr/bin/ssh-add	-rwxr-xr-x 	502	20	2834040254	2026-12-10 22:42:20	public.unix-executable	369.61.1	ssh-add(1)	https://github.com/apple-oss-distributions/OpenSSH
+/usr/bin/ssh-agent	-rwxr-xr-x 	502	20	968618573	2026-12-10 22:42:20	public.unix-executable	369.61.1	ssh-agent(1)	https://github.com/apple-oss-distributions/OpenSSH
+/usr/bin/ssh-copy-id	-rwxr-xr-x 	502	20	2223347024	2026-12-10 22:42:20	public.shell-script	NULL	ssh-copy-id(1)	https://github.com/apple-oss-distributions/ssh-copy-id
+/usr/bin/ssh-keygen	-rwxr-xr-x 	502	20	708235029	2026-12-10 22:42:20	public.unix-executable	369.61.1	ssh-keygen(1)	https://github.com/apple-oss-distributions/OpenSSH
+/usr/bin/ssh-keyscan	-rwxr-xr-x 	502	20	2135265528	2026-12-10 22:42:20	public.unix-executable	369.61.1	ssh-keyscan(1)	https://github.com/apple-oss-distributions/OpenSSH
+/usr/bin/stapler	-rwxr-xr-x 	502	20	444577242	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/stat	-rwxr-xr-x 	502	20	3713417982	2026-12-10 22:42:20	public.unix-executable	487.60.2	stat(1)	https://github.com/apple-oss-distributions/file_cmds
+/usr/bin/stdbuf	-rwxr-xr-x 	502	20	1524024861	2026-12-10 22:42:20	public.unix-executable	336.40.1	stdbuf(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/streamzip	-rwxr-xr-x 	502	20	963925831	2026-12-10 22:42:20	public.perl-script	NULL	streamzip(1)	NULL
+/usr/bin/streamzip5.34	-rwxr-xr-x 	502	20	963925831	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/stringdups	-rwxr-xr-x 	502	20	3050605136	2026-12-10 22:42:20	public.unix-executable	64578.81.1	stringdups(1)	NULL
+/usr/bin/strings	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/strip	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/stz	-rwxr-xr-x 	502	20	551997549	2026-12-10 22:42:20	public.unix-executable	NULL	stz(1)	NULL
+/usr/bin/su	-rwsr-xr-x 	502	20	4169010615	2026-12-10 22:42:20	public.unix-executable	336.40.1	su(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/sudo	-r-s--x--x 	502	20	1182163470	2026-12-10 22:42:20	public.unix-executable	NULL	sudo(8)	https://github.com/apple-oss-distributions/sudo
+/usr/bin/sum	-rwxr-xr-x 	502	20	327812924	2026-12-10 22:42:20	public.unix-executable	487.60.2	sum(n)	NULL
+/usr/bin/sw_vers	-rwxr-xr-x 	502	20	3992574156	2026-12-10 22:42:20	public.unix-executable	NULL	sw_vers(1)	NULL
+/usr/bin/swift	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/swift-inspect	-rwxr-xr-x 	502	20	1303455648	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/swiftc	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/symbols	-rwxr-xr-x 	502	20	1163304011	2026-12-10 22:42:20	public.unix-executable	64578.81.1	symbols(1)	NULL
+/usr/bin/symbolscache	-rwxr-xr-x 	502	20	1762736585	2026-12-10 22:42:20	public.unix-executable	64578.104.1	symbolscache(1)	NULL
+/usr/bin/syscallbypid.d	-rwxr-xr-x 	502	20	757143645	2026-12-10 22:42:20	public.dtrace-script	NULL	syscallbypid.d(1m)	NULL
+/usr/bin/syscallbyproc.d	-rwxr-xr-x 	502	20	722846648	2026-12-10 22:42:20	public.dtrace-script	NULL	syscallbyproc.d(1m)	NULL
+/usr/bin/syscallbysysc.d	-rwxr-xr-x 	502	20	3842642367	2026-12-10 22:42:20	public.dtrace-script	NULL	syscallbysysc.d(1m)	NULL
+/usr/bin/sysdiagnose	-rwxr-xr-x 	502	20	2378444327	2026-12-10 22:42:20	public.unix-executable	1598.60.7	sysdiagnose(1)	NULL
+/usr/bin/syslog	-rwxr-xr-x 	502	20	1892441234	2026-12-10 22:42:20	public.unix-executable	409.60.2	syslog(1)	https://github.com/apple-oss-distributions/syslog
+/usr/bin/syspolicy_check	-rwxr-xr-x 	502	20	100528112	2026-12-10 22:42:20	public.unix-executable	823.60.4	syspolicy_check(1)	NULL
+/usr/bin/system-override	-rwxr-xr-x 	502	20	643457380	2026-12-10 22:42:20	public.unix-executable	NULL	system-override(8)	NULL
+/usr/bin/systemextensionsctl	-rwxr-xr-x 	502	20	3627703716	2026-12-10 22:42:20	public.unix-executable	224.40.5	systemextensionsctl(8)	NULL
+/usr/bin/tab2space	-rwxr-xr-x 	502	20	2391034269	2026-12-10 22:42:20	public.unix-executable	NULL	tab2space(1)	NULL
+/usr/bin/tabs	-rwxr-xr-x 	502	20	193636757	2026-12-10 22:42:20	public.unix-executable	241.40.1	tabs(1)	https://github.com/apple-oss-distributions/adv_cmds
+ncurses
+/usr/bin/tail	-rwxr-xr-x 	502	20	301196575	2026-12-10 22:42:20	public.unix-executable	201	tail(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/tailspin	-rwxr-xr-x 	502	20	2468084581	2026-12-10 22:42:20	public.unix-executable	268.1	tailspin(1)	NULL
+/usr/bin/talk	-rwxr-xr-x 	502	20	2759256625	2026-12-10 22:42:20	public.unix-executable	310	talk(1)	https://github.com/apple-oss-distributions/remote_cmds
+/usr/bin/taskinfo	-rwxr-xr-x 	502	20	2817269557	2026-12-10 22:42:20	public.unix-executable	10353	taskinfo(1)	NULL
+/usr/bin/tbtdiagnose	-rwxr-xr-x 	502	20	1547377963	2026-12-10 22:42:20	public.unix-executable	NULL	tbtdiagnose(1)	NULL
+/usr/bin/tccutil	-rwxr-xr-x 	502	20	2275545714	2026-12-10 22:42:20	public.unix-executable	NULL	tccutil(1)	NULL
+/usr/bin/tee	-rwxr-xr-x 	502	20	193840421	2026-12-10 22:42:20	public.unix-executable	336.40.1	tee(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/test-yaml	-r-xr-xr-x 	502	20	1392293963	2026-12-10 22:42:20	unknown	NULL		NULL
+/usr/bin/test-yaml5.34	-r-xr-xr-x 	502	20	1392293963	2026-12-10 22:42:20	unknown			NULL
+/usr/bin/textutil	-rwxr-xr-x 	502	20	1999906458	2026-12-10 22:42:20	public.unix-executable	350	textutil(1)	NULL
+/usr/bin/tftp	-rwxr-xr-x 	502	20	623918624	2026-12-10 22:42:20	public.unix-executable	310	tftp(1)	https://github.com/apple-oss-distributions/remote_cmds
+/usr/bin/tic	-rwxr-xr-x 	502	20	1085128751	2026-12-10 22:42:20	public.unix-executable	85	tic(1m)	NULL
+/usr/bin/tidy	-rwxr-xr-x 	502	20	3204019032	2026-12-10 22:42:20	public.unix-executable	NULL	tidy(1)	https://github.com/apple-oss-distributions/tidy
+/usr/bin/tidy_changelog	-r-xr-xr-x 	502	20	1395746940	2026-12-10 22:42:20	public.perl-script	NULL	tidy_changelog(1)	NULL
+/usr/bin/tidy_changelog5.34	-r-xr-xr-x 	502	20	1395746940	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/tiff2icns	-rwxr-xr-x 	502	20	1832660250	2026-12-10 22:42:20	public.unix-executable	350	tiff2icns(1)	NULL
+/usr/bin/tiffutil	-rwxr-xr-x 	502	20	3285764507	2026-12-10 22:42:20	public.unix-executable	350	tiffutil(1)	NULL
+/usr/bin/time	-rwxr-xr-x 	502	20	4230048200	2026-12-10 22:42:20	public.unix-executable	336.40.1	time(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/timeout	-rwxr-xr-x 	502	20	771970221	2026-12-10 22:42:20	public.unix-executable	336.40.1	timeout(1)	NULL
+/usr/bin/timer_analyser.d	-rwxr-xr-x 	502	20	3593609466	2026-12-10 22:42:20	public.dtrace-script	NULL		NULL
+/usr/bin/timerfires	-rwxr-xr-x 	502	20	2768924251	2026-12-10 22:42:20	public.shell-script	NULL	timerfires(1)	NULL
+/usr/bin/timesyncanalyse	-rwxr-xr-x 	502	20	2777938004	2026-12-10 22:42:20	public.unix-executable	NULL	timesyncanalyse(1)	NULL
+/usr/bin/tkmib	-rwxr-xr-x 	502	20	4124606360	2026-12-10 22:42:20	public.perl-script	NULL	tkmib(1)	NULL
+/usr/bin/tkpp	-r-xr-xr-x 	502	20	3715976999	2026-12-10 22:42:20	public.perl-script	NULL	tkpp(1)	NULL
+/usr/bin/tkpp5.34	-r-xr-xr-x 	502	20	3715976999	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/tmdiagnose	-rwxr-xr-x 	502	20	1947614921	2026-12-10 22:42:20	public.unix-executable	NULL	tmdiagnose(8)	NULL
+/usr/bin/tmutil	-rwxr-xr-x 	502	20	2360244502	2026-12-10 22:42:20	public.unix-executable	NULL	tmutil(8)	NULL
+/usr/bin/tnameserv	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/toe	-rwxr-xr-x 	502	20	1211716052	2026-12-10 22:42:20	public.unix-executable	85	toe(1m)	NULL
+/usr/bin/top	-r-sr-xr-x 	502	20	342007868	2026-12-10 22:42:20	public.unix-executable	144	top(1)	https://github.com/apple-oss-distributions/top
+/usr/bin/tops	-rwxr-xr-x 	502	20	1689352217	2026-12-10 22:42:20	public.unix-executable	350	tops(1)	NULL
+/usr/bin/topsyscall	-rwxr-xr-x 	502	20	7795152	2026-12-10 22:42:20	public.bash-script	NULL	topsyscall(1m)	NULL
+/usr/bin/topsysproc	-rwxr-xr-x 	502	20	1711250368	2026-12-10 22:42:20	public.shell-script	NULL	topsysproc(1m)	NULL
+/usr/bin/touch	-rwxr-xr-x 	502	20	3167244980	2026-12-10 22:42:20	public.unix-executable	487.60.2	touch(1)	https://github.com/apple-oss-distributions/file_cmds
+/usr/bin/tput	-rwxr-xr-x 	502	20	395763922	2026-12-10 22:42:20	public.unix-executable	85	tput(1)	https://github.com/apple-oss-distributions/ncurses
+/usr/bin/tr	-rwxr-xr-x 	502	20	3712047607	2026-12-10 22:42:20	public.unix-executable	201	tr(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/trace	-rwxr-xr-x 	502	20	1680318731	2026-12-10 22:42:20	public.unix-executable	706.40.6	trace(1)	NULL
+/usr/bin/traptoemail	-rwxr-xr-x 	502	20	3855066792	2026-12-10 22:42:20	public.perl-script	NULL	traptoemail(1)	NULL
+/usr/bin/trash	-rwxr-xr-x 	502	20	587352080	2026-12-10 22:42:20	public.unix-executable	1406.2.2	trash(8)	NULL
+/usr/bin/treereg	-r-xr-xr-x 	502	20	2492805350	2026-12-10 22:42:20	public.perl-script	NULL	treereg(1)	NULL
+/usr/bin/treereg5.34	-r-xr-xr-x 	502	20	2492805350	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/trimforce	-rwxr-xr-x 	502	20	419473866	2026-12-10 22:42:20	public.unix-executable	NULL	trimforce(8)	NULL
+/usr/bin/true	-rwxr-xr-x 	502	20	240135444	2026-12-10 22:42:20	public.unix-executable	336.40.1	true(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/truncate	-rwxr-xr-x 	502	20	2294439764	2026-12-10 22:42:20	public.unix-executable	487.60.2	truncate(1)	https://github.com/apple-oss-distributions/file_cmds
+/usr/bin/trustcachectl	-rwxr-xr-x 	502	20	784448750	2026-12-10 22:42:20	public.unix-executable	NULL	trustcachectl(1)	NULL
+/usr/bin/tset	-rwxr-xr-x 	502	20	1376521387	2026-12-10 22:42:20	public.unix-executable	85		https://github.com/apple-oss-distributions/ncurses
+/usr/bin/tsort	-r-xr-xr-x 	502	20	2785793821	2026-12-10 22:42:20	public.unix-executable	47	tsort(1)	https://github.com/apple-oss-distributions/misc_cmds
+/usr/bin/tty	-rwxr-xr-x 	502	20	102504904	2026-12-10 22:42:20	public.unix-executable	241.40.1	tty(1)	https://github.com/apple-oss-distributions/adv_cmds
+/usr/bin/type	-rwxr-xr-x 	502	20	1793532981	2026-12-10 22:42:20	public.shell-script	NULL		NULL
+/usr/bin/ul	-rwxr-xr-x 	502	20	4199649698	2026-12-10 22:42:20	public.unix-executable	201	ul(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/ulimit	-rwxr-xr-x 	502	20	1793532981	2026-12-10 22:42:20	public.shell-script	NULL		NULL
+/usr/bin/umask	-rwxr-xr-x 	502	20	1793532981	2026-12-10 22:42:20	public.shell-script	NULL		NULL
+/usr/bin/umtool	-rwxr-xr-x 	502	20	3837274745	2026-12-10 22:42:20	public.unix-executable	1	umtool(1)	NULL
+/usr/bin/unalias	-rwxr-xr-x 	502	20	1793532981	2026-12-10 22:42:20	public.shell-script	NULL		NULL
+/usr/bin/uname	-rwxr-xr-x 	502	20	3226226307	2026-12-10 22:42:20	public.unix-executable	336.40.1	uname(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/uncompress	-rwxr-xr-x 	502	20	1365804526	2026-12-10 22:42:20	public.unix-executable	487.60.2		NULL
+/usr/bin/unexpand	-rwxr-xr-x 	502	20	3426070228	2026-12-10 22:42:20	public.unix-executable	201		https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/unifdef	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/unifdefall	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/uniq	-rwxr-xr-x 	502	20	4086785542	2026-12-10 22:42:20	public.unix-executable	201	uniq(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/units	-r-xr-xr-x 	502	20	2672503198	2026-12-10 22:42:20	public.unix-executable	47	units(1)	https://github.com/apple-oss-distributions/misc_cmds
+/usr/bin/unpack200	-rwxr-xr-x 	502	20	1603839258	2026-12-10 22:42:20	public.unix-executable	326		NULL
+/usr/bin/unvis	-rwxr-xr-x 	502	20	485147235	2026-12-10 22:42:20	public.unix-executable	201	unvis(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/unzip	-rwxr-xr-x 	502	20	486467859	2026-12-10 22:42:20	public.unix-executable	NULL	unzip(1)	https://github.com/apple-oss-distributions/zip
+/usr/bin/unzipsfx	-rwxr-xr-x 	502	20	557823568	2026-12-10 22:42:20	public.unix-executable	NULL	unzipsfx(1)	NULL
+/usr/bin/update_dyld_shared_cache	-rwxr-xr-x 	502	20	2781182316	2026-12-10 22:42:20	public.unix-executable	27200.1		NULL
+/usr/bin/update_mcdp29xx	-rwxr-xr-x 	502	20	153577405	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/uptime	-rwxr-xr-x 	502	20	4036734901	2026-12-10 22:42:20	public.unix-executable	336.40.1	uptime(1)	NULL
+/usr/bin/usbcfwflasher	-rwxr-xr-x 	502	20	159593724	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/usbdiagnose	-rwxr-xr-x 	502	20	4235428279	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/usdcat	-rwxr-xr-x 	502	20	3509459445	2026-12-10 22:42:20	public.unix-executable	NULL	usdcat(1)	NULL
+/usr/bin/usdchecker	-rwxr-xr-x 	502	20	1189589178	2026-12-10 22:42:20	public.unix-executable	NULL	usdchecker(1)	NULL
+/usr/bin/usdcrush	-rwxr-xr-x 	502	20	1188974285	2026-12-10 22:42:20	public.unix-executable	NULL	usdcrush(1)	NULL
+/usr/bin/usdextract	-rwxr-xr-x 	502	20	3059781817	2026-12-10 22:42:20	public.unix-executable	NULL	usdextract(1)	NULL
+/usr/bin/usdrecord	-rwxr-xr-x 	502	20	2665385228	2026-12-10 22:42:20	public.unix-executable	NULL	usdrecord(1)	NULL
+/usr/bin/usdtree	-rwxr-xr-x 	502	20	3201607107	2026-12-10 22:42:20	public.unix-executable	NULL	usdtree(1)	NULL
+/usr/bin/usdzip	-rwxr-xr-x 	502	20	3918553688	2026-12-10 22:42:20	public.unix-executable	NULL	usdzip(1)	NULL
+/usr/bin/users	-rwxr-xr-x 	502	20	3047899503	2026-12-10 22:42:20	public.unix-executable	336.40.1	users(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/uttype	-rwxr-xr-x 	502	20	597934167	2026-12-10 22:42:20	public.unix-executable	709	uttype(1)	NULL
+/usr/bin/uucp	-r-xr-xr-x 	502	20	533241145	2026-12-10 22:42:20	public.unix-executable	NULL	uucp(1)	https://github.com/apple-oss-distributions/uucp
+/usr/bin/uudecode	-rwxr-xr-x 	502	20	2239958458	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/usr/bin/uuencode	-rwxr-xr-x 	502	20	2239958458	2026-12-10 22:42:20	public.unix-executable	201	uuencode(n)	NULL
+/usr/bin/uuidgen	-rwxr-xr-x 	502	20	643483183	2026-12-10 22:42:20	public.unix-executable	5027.2.9	uuidgen(1)	NULL
+/usr/bin/uulog	-rwxr-xr-x 	502	20	3871080605	2026-12-10 22:42:20	public.unix-executable	NULL	uulog(1)	https://github.com/apple-oss-distributions/uucp
+/usr/bin/uuname	-r-xr-xr-x 	502	20	2294052071	2026-12-10 22:42:20	public.unix-executable	NULL	uuname(1)	https://github.com/apple-oss-distributions/uucp
+/usr/bin/uupick	-rwxr-xr-x 	502	20	2602451234	2026-12-10 22:42:20	public.unix-executable	NULL	uupick(1)	https://github.com/apple-oss-distributions/uucp
+/usr/bin/uustat	-r-xr-xr-x 	502	20	2465443886	2026-12-10 22:42:20	public.unix-executable	NULL	uustat(1)	https://github.com/apple-oss-distributions/uucp
+/usr/bin/uuto	-rwxr-xr-x 	502	20	1525400703	2026-12-10 22:42:20	public.shell-script	NULL	uuto(1)	https://github.com/apple-oss-distributions/uucp
+/usr/bin/uux	-r-xr-xr-x 	502	20	1047223914	2026-12-10 22:42:20	public.unix-executable	NULL	uux(1)	https://github.com/apple-oss-distributions/uucp
+/usr/bin/viewdiagnostic	-rwxr-xr-x 	502	20	1847260971	2026-12-10 22:42:20	public.unix-executable	NULL	viewdiagnostic(1)	NULL
+/usr/bin/vim	-rwxr-xr-x 	502	20	2947640760	2026-12-10 22:42:20	public.unix-executable	170	vim(1)	https://github.com/apple-oss-distributions/vim
+/usr/bin/vimtutor	-rwxr-xr-x 	502	20	948009298	2026-12-10 22:42:20	public.shell-script	NULL	vimtutor(1)	https://github.com/apple-oss-distributions/vim
+/usr/bin/vis	-rwxr-xr-x 	502	20	4052287353	2026-12-10 22:42:20	public.unix-executable	201	vis(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/vm_stat	-rwxr-xr-x 	502	20	3506044072	2026-12-10 22:42:20	public.unix-executable	1071.40.9	vm_stat(1)	https://github.com/apple-oss-distributions/system_cmds
+/usr/bin/vmmap	-rwxr-xr-x 	502	20	1305775149	2026-12-10 22:42:20	public.unix-executable	64578.81.1	vmmap(1)	NULL
+/usr/bin/vtool	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/w	-rwxr-xr-x 	502	20	2835555993	2026-12-10 22:42:20	public.unix-executable	336.40.1	w(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/wait	-rwxr-xr-x 	502	20	1793532981	2026-12-10 22:42:20	public.shell-script	NULL	wait4path(1)	NULL
+/usr/bin/wall	-rwxr-xr-x 	502	20	3926791387	2026-12-10 22:42:20	public.unix-executable	310	wall(1)	https://github.com/apple-oss-distributions/remote_cmds
+/usr/bin/wc	-rwxr-xr-x 	502	20	4100221431	2026-12-10 22:42:20	public.unix-executable	201	wc(1)	https://github.com/apple-oss-distributions/text_cmds
+/usr/bin/wdutil	-rwxr-xr-x 	502	20	1405987030	2026-12-10 22:42:20	public.unix-executable	NULL	wdutil(8)	NULL
+/usr/bin/what	-rwxr-xr-x 	502	20	798805524	2026-12-10 22:42:20	public.unix-executable	336.40.1	what(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/whatis	-r-xr-xr-x 	502	20	2607425890	2026-12-10 22:42:20	unknown	NULL		https://github.com/apple-oss-distributions/man
+/usr/bin/whereis	-rwxr-xr-x 	502	20	685892529	2026-12-10 22:42:20	public.unix-executable	336.40.1	whereis(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/which	-rwxr-xr-x 	502	20	3811087434	2026-12-10 22:42:20	public.unix-executable	336.40.1	which(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/who	-rwxr-xr-x 	502	20	3347356635	2026-12-10 22:42:20	public.unix-executable	336.40.1	who(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/whoami	-rwxr-xr-x 	502	20	2972020357	2026-12-10 22:42:20	public.unix-executable	336.40.1	whoami(1)	NULL
+/usr/bin/whois	-rwxr-xr-x 	502	20	2922338634	2026-12-10 22:42:20	public.unix-executable	241.40.1	whois(1)	https://github.com/apple-oss-distributions/adv_cmds
+/usr/bin/wish8.5	-r-xr-xr-x 	502	20	2799126485	2026-12-10 22:42:20	public.shell-script			NULL
+/usr/bin/write	-r-xr-sr-x 	502	20	2811790278	2026-12-10 22:42:20	public.unix-executable	72	write(1)	https://github.com/apple-oss-distributions/basic_cmds
+/usr/bin/xar	-rwxr-xr-x 	502	20	1144424781	2026-12-10 22:42:20	public.unix-executable	516.60.2	xar(1)	https://github.com/apple-oss-distributions/xar
+/usr/bin/xargs	-rwxr-xr-x 	502	20	2947303533	2026-12-10 22:42:20	public.unix-executable	336.40.1	xargs(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/xattr	-rwxr-xr-x 	502	20	3373768627	2026-12-10 22:42:20	public.unix-executable	487.60.2	xattr(1)	https://github.com/apple-oss-distributions/file_cmds
+/usr/bin/xcdebug	-rwxr-xr-x 	502	20	444577242	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/xcode-select	-rwxr-xr-x 	502	20	2542119502	2026-12-10 22:42:20	public.unix-executable	NULL	xcode-select(1)	NULL
+/usr/bin/xcodebuild	-rwxr-xr-x 	502	20	444577242	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/xcrun	-rwxr-xr-x 	502	20	1658043220	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/xcscontrol	-rwxr-xr-x 	502	20	444577242	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/xcsdiagnose	-rwxr-xr-x 	502	20	444577242	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/xctrace	-rwxr-xr-x 	502	20	444577242	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/xed	-rwxr-xr-x 	502	20	444577242	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/xgettext.pl	-r-xr-xr-x 	502	20	2964109771	2026-12-10 22:42:20	public.perl-script	NULL	xgettext.pl(1)	NULL
+/usr/bin/xgettext5.34.pl	-r-xr-xr-x 	502	20	2964109771	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/xip	-rwxr-xr-x 	502	20	2279084415	2026-12-10 22:42:20	public.unix-executable	883	xip(1)	NULL
+/usr/bin/xml2-config	-rwxr-xr-x 	502	20	2988436452	2026-12-10 22:42:20	unknown	NULL	xml2-config(1)	NULL
+/usr/bin/xml2man	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/xmlcatalog	-rwxr-xr-x 	502	20	267673125	2026-12-10 22:42:20	public.unix-executable	NULL	xmlcatalog(1)	NULL
+/usr/bin/xmllint	-rwxr-xr-x 	502	20	1178976248	2026-12-10 22:42:20	public.unix-executable	NULL	xmllint(1)	NULL
+/usr/bin/xpath	-r-xr-xr-x 	502	20	2009415233	2026-12-10 22:42:20	public.perl-script	NULL	xpath(1)	NULL
+/usr/bin/xpath5.34	-r-xr-xr-x 	502	20	2009415233	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/xprotect	-rwxr-xr-x 	502	20	3705865854	2026-12-10 22:42:20	public.unix-executable	NULL	xprotect(1)	NULL
+/usr/bin/xslt-config	-rwxr-xr-x 	502	20	684954585	2026-12-10 22:42:20	unknown	NULL		NULL
+/usr/bin/xsltproc	-rwxr-xr-x 	502	20	3991770024	2026-12-10 22:42:20	public.unix-executable	NULL	xsltproc(1)	NULL
+/usr/bin/xsubpp	-rwxr-xr-x 	502	20	1225413219	2026-12-10 22:42:20	public.perl-script	NULL	xsubpp(1)	NULL
+/usr/bin/xsubpp5.34	-rwxr-xr-x 	502	20	1225413219	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/xxd	-rwxr-xr-x 	502	20	2864662402	2026-12-10 22:42:20	public.unix-executable	170	xxd(1)	https://github.com/apple-oss-distributions/vim
+/usr/bin/yacc	-rwxr-xr-x 	502	20	3507554572	2026-12-10 22:42:20	public.unix-executable	NULL		NULL
+/usr/bin/yamlpp-events	-r-xr-xr-x 	502	20	3485164829	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/yamlpp-events5.34	-r-xr-xr-x 	502	20	3485164829	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/yamlpp-highlight	-r-xr-xr-x 	502	20	2941610904	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/yamlpp-highlight5.34	-r-xr-xr-x 	502	20	2941610904	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/yamlpp-load	-r-xr-xr-x 	502	20	149984625	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/yamlpp-load-dump	-r-xr-xr-x 	502	20	4062200381	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/yamlpp-load-dump5.34	-r-xr-xr-x 	502	20	4062200381	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/yamlpp-load5.34	-r-xr-xr-x 	502	20	149984625	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/yamlpp-parse-emit	-r-xr-xr-x 	502	20	1023918009	2026-12-10 22:42:20	public.perl-script	NULL		NULL
+/usr/bin/yamlpp-parse-emit5.34	-r-xr-xr-x 	502	20	1023918009	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/yapp	-r-xr-xr-x 	502	20	2308654974	2026-12-10 22:42:20	public.perl-script	NULL	yapp(1)	NULL
+/usr/bin/yapp5.34	-r-xr-xr-x 	502	20	2308654974	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/yes	-rwxr-xr-x 	502	20	1037444413	2026-12-10 22:42:20	public.unix-executable	336.40.1	yes(1)	https://github.com/apple-oss-distributions/shell_cmds
+/usr/bin/zcat	-rwxr-xr-x 	502	20	1348072329	2026-12-10 22:42:20	public.unix-executable	487.60.2		NULL
+/usr/bin/zcmp	-rwxr-xr-x 	502	20	2983844828	2026-12-10 22:42:20	public.shell-script	NULL	zcmp(1)	NULL
+/usr/bin/zdiff	-rwxr-xr-x 	502	20	2983844828	2026-12-10 22:42:20	public.shell-script	NULL		NULL
+/usr/bin/zegrep	-rwxr-xr-x 	502	20	1248214366	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/usr/bin/zfgrep	-rwxr-xr-x 	502	20	1248214366	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/usr/bin/zforce	-rwxr-xr-x 	502	20	2697537071	2026-12-10 22:42:20	public.shell-script	NULL	zforce(1)	NULL
+/usr/bin/zgrep	-rwxr-xr-x 	502	20	3231286624	2026-12-10 22:42:20	public.unix-executable	201		NULL
+/usr/bin/zip	-rwxr-xr-x 	502	20	1503716848	2026-12-10 22:42:20	public.unix-executable	NULL	zip(1)	https://github.com/apple-oss-distributions/zip
+/usr/bin/zipcloak	-rwxr-xr-x 	502	20	2412381466	2026-12-10 22:42:20	public.unix-executable	NULL	zipcloak(1)	https://github.com/apple-oss-distributions/zip
+/usr/bin/zipdetails	-rwxr-xr-x 	502	20	3245396128	2026-12-10 22:42:20	public.perl-script	NULL	zipdetails(1)	NULL
+/usr/bin/zipdetails5.34	-rwxr-xr-x 	502	20	3245396128	2026-12-10 22:42:20	public.perl-script			NULL
+/usr/bin/zipgrep	-rwxr-xr-x 	502	20	435605744	2026-12-10 22:42:20	public.shell-script	NULL	zipgrep(1)	NULL
+/usr/bin/zipinfo	-rwxr-xr-x 	502	20	486467859	2026-12-10 22:42:20	public.unix-executable	NULL	zipinfo(1)	NULL
+/usr/bin/zipnote	-rwxr-xr-x 	502	20	3027987691	2026-12-10 22:42:20	public.unix-executable	NULL	zipnote(1)	https://github.com/apple-oss-distributions/zip
+/usr/bin/zipsplit	-rwxr-xr-x 	502	20	542109522	2026-12-10 22:42:20	public.unix-executable	NULL	zipsplit(1)	https://github.com/apple-oss-distributions/zip
+/usr/bin/zless	-rwxr-xr-x 	502	20	1544114530	2026-12-10 22:42:20	public.shell-script	NULL		NULL
+/usr/bin/zmore	-rwxr-xr-x 	502	20	1544114530	2026-12-10 22:42:20	public.shell-script	NULL	zmore(1)	NULL
+/usr/bin/znew	-rwxr-xr-x 	502	20	3696182634	2026-12-10 22:42:20	public.shell-script	NULL	znew(1)	NULL
+/usr/bin/zprint	-rwxr-xr-x 	502	20	734837897	2026-12-10 22:42:20	public.unix-executable	1071.40.9	zprint(1)	https://github.com/apple-oss-distributions/system_cmds
